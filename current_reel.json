@@ -1,67 +1,67 @@
 {
-  "topic": "How screen time affects sleep",
+  "topic": "Why do we wake up tired?",
   "category": "Sleep and recovery",
-  "hook": "Bed meedha phone chusthu nidra patakapovadam vala em jarugutundo telusa?",
-  "hook_title": "🚨 రాత్రి పూట ఫోన్ చూస్తున్నారా?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261129_133332.mp4",
-  "video_filename": "health_reel_20261129_133332.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1795959235/instagram_automation/ce8i1jwlwsm2vcmneq1u.mp4",
-  "caption": "Rాత్రి పూట ఫోన్ స్క్రీన్ చూస్తూ గడుపుతున్నారా? ఈ నీలి కాంతి మన మెదడును మోసం చేసి, మెలటోనిన్ హార్మోన్ ఉత్పత్తిని ఆపేస్తుంది. దీనివల్ల నిద్రలేమి సమస్య రావడమే కాకుండా, రోగనిరోధక శక్తి కూడా తగ్గుతుంది. ఇప్పుడే ఈ అలవాటు మార్చుకోండి! \n\nShare this video with someone who scrolls reels before bed! 🌙✨\n\n#ScreenTime #SleepHealth #BlueLight #HealthTipsTelugu #WellnessJourney #HealthySleep #TeluguReels #SelfCare",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1795959233.png",
-  "poster_filename": "poster_1795959233.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1795959236/instagram_automation/stco2ivvhiyhanpzkm4x.png",
-  "poster_caption": "Is your smartphone sabotaging your nights? 📱💤\n\nMost of us check our phones right before bed without realizing the hidden biological toll it takes on our recovery.\n\nHere is what happens when you scroll late into the night:\n• ❌ -90% Hormone Drop: Blue light halts your natural melatonin production.\n• ⏰ +2 Hours Delay: Your circadian rhythm shifts, ruining your internal clock.\n• 💤 -50% Restoration: Brain stimulation prevents you from reaching deep, restorative sleep.\n\n📌 Save this guide for your daily health routine!\n\n#SleepScience #BlueLight #CircadianRhythm #DeepSleep #HealthTips #RecoveryProtocol #DailyWellness #HubermanLab",
-  "poster_headline": "WHY YOUR PHONE RUINS SLEEP: THE BLUE LIGHT TRAP",
+  "hook": "8 గంటలు నిద్రపోయినా ఉదయాన్నే నీరసంగా ఉంటుందా? దీని అసలు రహస్యం ఏమిటో తెలుసుకోండి!",
+  "hook_title": "🚨 ఎనిమిది గంటలు నిద్రపోయినా నీరసమా?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261130_135151.mp4",
+  "video_filename": "health_reel_20261130_135151.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796046747/instagram_automation/vrfrxmw4ocjukhjhk7z0.mp4",
+  "caption": "8 gantaalu nidrapoyinaa udayam neerasamgaa untundaa? Ee chinnaporaapaatu valane mee sakthi antha raathranthaa karchayipotundi! \n\nEe tips paatichi roju udayam super energetic ga undandi. Ee video ni mee friends and family ki share cheyyandi, marchipokunda save chesukondi! ✨\n\n#SleepRecovery #MorningEnergy #TeluguHealthTips #HealthySleep #WellnessTelugu #HealthFacts #GoodSleep #TeluguReels",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1796046746.png",
+  "poster_filename": "poster_1796046746.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796046749/instagram_automation/ibniytfpnux8ptgqjytu.png",
+  "poster_caption": "Are you sleeping 8 hours but still waking up exhausted? The problem isn't sleep duration—it's sleep architecture.\n\nHere are 3 hidden reasons you wake up tired:\n• Late glucose spikes that disrupt deep slow-wave sleep\n• Evening blue light blocking natural melatonin production\n• Missing morning sunlight that sets your circadian clock\n\n📌 Save this guide for your daily health routine!\n\n#SleepRecovery #CircadianRhythm #SleepTips #HealthScience #Biohacking #DeepSleep #WellnessDaily #Arovia360",
+  "poster_headline": "WHY YOU WAKE UP TIRED: THE SLEEP ARCHITECTURE GUIDE",
   "scenes": [
     {
-      "telugu_speech": "రాత్రి పడుకునే ముందు ఫోన్ స్క్రీన్ చూస్తూ గంటలు గడుపుతున్నారా?",
+      "telugu_speech": "రాత్రి పూట ఎనిమిది గంటల పాటు హాయిగా నిద్రపోయినా కూడా, ఉదయం లేవగానే ఒళ్లంతా నొప్పులు, విపరీతమైన అలసటగా ఉంటుందా?",
       "subtitles": [
-        "పడుకునే ముందు *ఫోన్ చూస్తున్నారా*",
-        "గంటల తరబడి *సమయం వృధా*"
+        "*ఎనిమిది గంటలు* నిద్రపోయినా",
+        "ఉదయం లేవగానే *నీరసంగా* ఉందా?"
       ],
-      "visual_query": "using smartphone at night",
-      "visual_concept": "A person lying in bed in a dark room illuminated only by the bright blue light of a smartphone screen."
+      "visual_query": "tired woman morning",
+      "visual_concept": "A tired person waking up in bed looking exhausted and rubbing eyes in the morning light"
     },
     {
-      "telugu_speech": "ఈ నీలి కాంతి మీ మెదడును పగటి సమయం అని మోసం చేస్తుంది.",
+      "telugu_speech": "మనం పడుకునే ముందు మన శరీరంలో జరిగే ఒక చిన్న పొరపాటు, రాత్రంతా మన శక్తిని గుప్తంగా లాగేస్తుందనే విషయం మీకు తెలుసా?",
       "subtitles": [
-        "ఈ నీలి కాంతి *మెదడును మోసం* చేస్తుంది",
-        "పగలు అని *భ్రమింపజేస్తుంది*"
+        "నిద్రపోయే ముందు *చేసే పొరపాటు*",
+        "రాత్రంతా మన *శక్తిని లాగేస్తుంది*"
       ],
-      "visual_query": "brain anatomy glow",
-      "visual_concept": "Graphic or cinematic view of a human head with blue light entering the eyes and stimulating the brain."
+      "visual_query": "human brain sleep",
+      "visual_concept": "Close up of a person tossing and turning restlessly in bed at night"
     },
     {
-      "telugu_speech": "దీనివల్ల నిద్ర హార్మోన్ మెలటోనిన్ ఉత్పత్తి పూర్తిగా ఆగిపోతుంది.",
+      "telugu_speech": "అసలు సమస్య రాత్రి పూట తీసుకునే ఆహారం మరియు మన జీర్ణవ్యవస్థ విశ్రాంతి తీసుకోకపోవడం వల్ల, శరీరంలో ఇంధనం పూర్తిగా ఖర్చయిపోతుంది.",
       "subtitles": [
-        "నిద్ర హార్మోన్ *మెలటోనిన్ ఆగిపోతుంది*",
-        "నిద్ర లేమికి *దారితీస్తుంది*"
+        "జీర్ణవ్యవస్థ *విశ్రాంతి తీసుకోకపోతే*",
+        "శరీరంలో *శక్తి ఖర్చయిపోతుంది*"
       ],
-      "visual_query": "tired person in bed",
-      "visual_concept": "A person awake and tossing in bed, looking frustrated and unable to fall asleep."
+      "visual_query": "stomach anatomy",
+      "visual_concept": "Medical visualization of stomach and digestive system working hard at night"
     },
     {
-      "telugu_speech": "అది కాస్తా మరుసటి రోజు శక్తిని హరించి, రోగనిరోధక శక్తిని తగ్గిస్తుంది.",
+      "telugu_speech": "నిపుణుల ప్రకారం, పడుకోవడానికి కనీసం రెండు గంటల ముందే తేలికైన ఆహారం తీసుకుంటే, మెదడు మరియు కణాలు రాత్రంతా హాయిగా రీఛార్జ్ అవుతాయి.",
       "subtitles": [
-        "మరుసటి రోజు *శక్తి తగ్గిపోతుంది*",
-        "రోగనిరోధక శక్తికి *ముప్పు*"
+        "రెండు గంటల ముందే *తేలికైన ఆహారం*",
+        "కణాలు హాయిగా *రీఛార్జ్ అవుతాయి*"
       ],
-      "visual_query": "fatigue tired morning",
-      "visual_concept": "A tired person holding their head in the morning, feeling exhausted and lacking energy."
+      "visual_query": "healthy sleep habits",
+      "visual_concept": "Peaceful sleeping environment with soft warm lighting and calm breathing"
     },
     {
-      "telugu_speech": "నిద్రపోవడానికి అర్ధ గంట ముందు స్క్రీన్స్ ఆపేయండి, ప్రశాంతంగా ఉండండి.",
+      "telugu_speech": "ఇకపై రాత్రిపూట తేలికపాటి ఆహారం తిని చూడండి, ప్రతి ఉదయం సరికొత్త ఉత్సాహంతో శక్తివంతంగా మేల్కొంటారు! ఈ వీడియోను సేవ్ చేసుకోండి.",
       "subtitles": [
-        "నిద్రపోయే ముందు *ఫోన్స్ దూరంగా* పెట్టండి",
-        "ప్రశాంతమైన నిద్రను *సొంతం చేసుకోండి*",
-        "*ప్రశాంతంగా నిద్రపోండి | షేర్ చేయండి*"
+        "తేలికపాటి ఆహారంతో *కొత్త ఉత్సాహం*",
+        "ఇప్పుడే *సేవ్ & షేర్* చేయండి",
+        "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "peaceful sleep bedroom",
-      "visual_concept": "A cozy, dimly lit bedroom with a person sleeping peacefully without any screens around."
+      "visual_query": "energetic morning",
+      "visual_concept": "A person waking up fresh, smiling, and stretching happily with morning sunlight"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-11-29T13:33:57.076520"
+  "created_at": "2026-11-30T13:52:29.718959"
 }
