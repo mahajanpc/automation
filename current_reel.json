@@ -1,67 +1,67 @@
 {
-  "topic": "Benefits of a consistent sleep schedule",
+  "topic": "Caffeine and sleep",
   "category": "Sleep and recovery",
-  "hook": "Every night scrolling late? Your body pays the price for inconsistent sleep.",
-  "hook_title": "🚨 రోజూ వేళకు పడుకుంటున్నారా?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261201_144243.mp4",
-  "video_filename": "health_reel_20261201_144243.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796136210/instagram_automation/a7z3pufe2j71zlvpjnbl.mp4",
-  "caption": "Meeru kuda rojoo okate samayamlo nidrapothunnara? లేకపోతే మీ body clock debba tintundi! 🛌💤 Consistent sleep schedule valla hormones balance avuthayi, heart health peruguthundi, mariyu rojantha energetic ga undochu. Ee roje mee sleep routine marchandi! \n\nSave cheyandi, friends tho share cheyandi! 👇✨\n\n#TeluguHealth #SleepSchedule #HealthyHabits #SleepBetter #WellnessTelugu #HealthTipsTelugu #GoodSleep #SelfCareTelugu",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1796136209.png",
-  "poster_filename": "poster_1796136209.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796136212/instagram_automation/jqpdm4dgbdmma3dbkc4z.png",
-  "poster_caption": "Stop living in a state of permanent social jet lag. 🕒 Your body thrives on predictability, and mastering your sleep timing is the ultimate biohack for endless natural energy.\n\nHere is what happens when you anchor your sleep:\n• ⚡ Boosts stress resilience by optimizing your daily cortisol curve\n• 🧠 Enhances brain detoxification during deep slow-wave sleep\n• 🛡️ Protects your metabolic health and natural insulin sensitivity\n\n📌 Save this guide for your daily health routine!\n\n#SleepScience #CircadianRhythm #DeepSleep #Biohacking #HealthTips #DailyWellness #RestAndRecovery #Arovia360",
-  "poster_headline": "WHY YOU'RE ALWAYS TIRED: THE CIRCADIAN ANCHOR METHOD",
+  "hook": "Drinking coffee late ruins your deep sleep cycle without you realizing it.",
+  "hook_title": "☕ కాఫీ తాగి నిద్రపోలేకపోతున్నారా?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261202_145000.mp4",
+  "video_filename": "health_reel_20261202_145000.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796223021/instagram_automation/osl68qzgoyqlxeqfzvxm.mp4",
+  "caption": "Shaayanthram poata coffee tagite rathri nidra ela disturb avuthundo telusa? ☕💤 Caffeine brain lo sleep receptors ni block chesi deep sleep ni pada chestundi. Ee chinnari marpu tho mee health ni kapadandi! \n\nSave cheyandi mariyu mee coffee lover friends ki share cheyandi! ✨\n\n#CaffeineAwareness #SleepHealth #TeluguHealthTips #DeepSleep #HealthyHabits #WellnessTelugu #CoffeeLovers #GoodSleep",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1796223020.png",
+  "poster_filename": "poster_1796223020.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796223022/instagram_automation/hla6gc0a92fnedg91t7k.png",
+  "poster_caption": "Struggling to wake up rested even after 8 hours in bed? Your afternoon coffee habit might be the silent culprit. ☕💤\n\nHere is what caffeine is actually doing to your biology:\n• Blocks adenosine receptors so you don't feel tired when you should\n• Lingers in your system for hours with a 6-hour half-life\n• Truncates slow-wave sleep, reducing physical recovery by up to 30%\n\n📌 Save this guide for your daily health routine!\n\n#SleepScience #CaffeineReset #Biohacking #HubermanLab #DeepSleep #WellnessTips #HealthyHabits #Arovia360",
+  "poster_headline": "WHY YOU'RE WIDE AWAKE: THE CAFFEINE SLEEP TRAP",
   "scenes": [
     {
-      "telugu_speech": "రోజూ రాత్రి పూట ఫోన్ చూస్తూ లేట్ గా పడుకుంటున్నారా? అయితే ఈ నిజం మీరు ఖచ్చితంగా తెలుసుకోవాలి.",
+      "telugu_speech": "సాయంత్రం పూట ఒక కప్పు కాఫీ తాగి, రాత్రి పడక మీద పడుకున్నా నిద్ర పట్టడం లేదా?",
       "subtitles": [
-        "రాత్రి పూట *ఫోన్ చూస్తున్నారా*?",
-        "ఈ నిజం *తెలుసుకోవాలి*"
+        "సాయంత్రం ఒక *కప్పు కాఫీ*",
+        "రాత్రి పూట *నిద్ర పట్టడం లేదా?*"
       ],
-      "visual_query": "phone scrolling",
-      "visual_concept": "Person using smartphone in a dark room at night"
+      "visual_query": "drinking coffee",
+      "visual_concept": "A tired person tossing and turning in bed at night, looking at a clock."
     },
     {
-      "telugu_speech": "మీరు ప్రతిరోజూ వేర్వేరు సమయాల్లో నిద్రపోతే, మీ శరీరంలో ఉన్న అంతర్గత గడియారం పూర్తిగా గందరగోళానికి గురవుతుంది.",
+      "telugu_speech": "అసలు ఏం జరుగుతుందో తెలుసా? కాఫీలోని కెఫిన్ మీ మెదడులోని నిద్ర సంకేతాలను ఆపేస్తుంది.",
       "subtitles": [
-        "వేర్వేరు సమయాల్లో *నిద్రపోతే*?",
-        "శరీర గడియారం *గందరగోళం*"
+        "కాఫీలోని *కెఫిన్ ప్రభావం*",
+        "మెదడుకు అందిన *నిద్ర సంకేతాలు ఆగిపోతాయి*"
+      ],
+      "visual_query": "human brain",
+      "visual_concept": "Close up of a steaming coffee cup next to a sleeping mask, showing hidden stimulant effect."
+    },
+    {
+      "telugu_speech": "దీనివల్ల మీ శరీరం అలసిపోయినా, గాఢ నిద్రలోకి వెళ్లే అవకాశం పూర్తిగా కోల్పోతుంది.",
+      "subtitles": [
+        "శరీరం అలసిపోయినా *గాఢ నిద్ర ఉండదు*",
+        "మెదడు *విశ్రాంతి తీసుకోలేదు*"
+      ],
+      "visual_query": "exhausted person",
+      "visual_concept": "Visual representation of restless tossing in bed, showing lack of deep recovery."
+    },
+    {
+      "telugu_speech": "మీకు తెలుసా? కెఫిన్ ప్రభావం మీ రక్తంలో దాదాపు ఆరు గంటల పాటు అలాగే ఉంటుంది!",
+      "subtitles": [
+        "కెఫిన్ ప్రభావం *ఆరు గంటలు*",
+        "రక్తంలోనే *ఉండిపోతుంది*"
       ],
       "visual_query": "clock ticking",
-      "visual_concept": "A clock spinning fast next to a stressed tired person"
+      "visual_concept": "A ticking clock fading into a cup of coffee to show the long-lasting chemical effect."
     },
     {
-      "telugu_speech": "దీనివల్ల హార్మోన్ల అసమతుల్యత ఏర్పడి, రోజంతా అలసట, తలనొప్పి మరియు చిరాకు విపరీతంగా పెరిగిపోతాయి.",
+      "telugu_speech": "అందుకే మధ్యాహ్నం తర్వాత కాఫీకి బదులుగా హెర్బల్ టీ తాగండి. చక్కగా నిద్రపట్టండి!",
       "subtitles": [
-        "హార్మోన్ల *అసమతుల్యత*",
-        "విపరీతమైన *అలసట*"
+        "మధ్యాహ్నం తర్వాత *కాఫీ మానేయండి*",
+        "హెర్బల్ టీ తో *ప్రశాంత నిద్ర*",
+        "*ప్రశాంతంగా నిద్రపోండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "headache stress",
-      "visual_concept": "Stressed person holding head in hands feeling exhausted"
-    },
-    {
-      "telugu_speech": "పరిశోధనలు ఏం చెబుతున్నాయంటే, క్రమమైన నిద్ర వేళలు పాటించేవారికి గుండె జబ్బుల ముప్పు యాభై శాతం తక్కువగా ఉంటుంది.",
-      "subtitles": [
-        "క్రమమైన *నిద్ర వేళలు*",
-        "గుండె జబ్బుల *ముప్పు తక్కువ*"
-      ],
-      "visual_query": "healthy heart",
-      "visual_concept": "Doctor explaining healthy heart rhythm on a digital tablet"
-    },
-    {
-      "telugu_speech": "కనుక రోజూ ఒకే సమయానికి పడుకోవడం అలవాటు చేసుకోండి. ఆరోగ్యంగా, ఉత్సాహంగా జీవించండి!",
-      "subtitles": [
-        "రోజూ *ఒకే సమయానికి*",
-        "ఆరోగ్యంగా *ఉత్సాహంగా*",
-        "*ప్రశాంత నిద్ర | ఫాలో చేయండి*"
-      ],
-      "visual_query": "peaceful sleep",
-      "visual_concept": "Smiling person waking up refreshed in morning sunlight"
+      "visual_query": "herbal tea",
+      "visual_concept": "A warm cup of herbal tea being poured gently with calming soft background lighting."
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-01T14:43:32.775076"
+  "created_at": "2026-12-02T14:50:22.815802"
 }
