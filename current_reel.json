@@ -1,67 +1,67 @@
 {
-  "topic": "Caffeine and sleep",
+  "topic": "Understanding sleep cycles",
   "category": "Sleep and recovery",
-  "hook": "Drinking coffee late ruins your deep sleep cycle without you realizing it.",
-  "hook_title": "☕ కాఫీ తాగి నిద్రపోలేకపోతున్నారా?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261202_145000.mp4",
-  "video_filename": "health_reel_20261202_145000.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796223021/instagram_automation/osl68qzgoyqlxeqfzvxm.mp4",
-  "caption": "Shaayanthram poata coffee tagite rathri nidra ela disturb avuthundo telusa? ☕💤 Caffeine brain lo sleep receptors ni block chesi deep sleep ni pada chestundi. Ee chinnari marpu tho mee health ni kapadandi! \n\nSave cheyandi mariyu mee coffee lover friends ki share cheyandi! ✨\n\n#CaffeineAwareness #SleepHealth #TeluguHealthTips #DeepSleep #HealthyHabits #WellnessTelugu #CoffeeLovers #GoodSleep",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1796223020.png",
-  "poster_filename": "poster_1796223020.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796223022/instagram_automation/hla6gc0a92fnedg91t7k.png",
-  "poster_caption": "Struggling to wake up rested even after 8 hours in bed? Your afternoon coffee habit might be the silent culprit. ☕💤\n\nHere is what caffeine is actually doing to your biology:\n• Blocks adenosine receptors so you don't feel tired when you should\n• Lingers in your system for hours with a 6-hour half-life\n• Truncates slow-wave sleep, reducing physical recovery by up to 30%\n\n📌 Save this guide for your daily health routine!\n\n#SleepScience #CaffeineReset #Biohacking #HubermanLab #DeepSleep #WellnessTips #HealthyHabits #Arovia360",
-  "poster_headline": "WHY YOU'RE WIDE AWAKE: THE CAFFEINE SLEEP TRAP",
+  "hook": "Why waking up tired even after 8 hours? Understanding sleep cycles",
+  "hook_title": "🚨 8 గంటలు పడుకున్నా అలసటగా ఉందా?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261203_145232.mp4",
+  "video_filename": "health_reel_20261203_145232.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796309591/instagram_automation/kqcvgwotkmcd0gwe49el.mp4",
+  "caption": "8 గంటలు పడుకున్నా ఉదయం లేవగానే విపరీతమైన అలసటగా ఉంటోందా? 🛑 అసలు కారణం మీ స్లీప్ సైకిల్ మధ్యలో డిస్టర్బ్ కావడమే!\n\nనిద్ర కేవలం సేద తీరడం కాదు, అది శరీరానికి మరియు మెదడుకు ఒక రిపేర్ ప్రాసెస్. ఈ చిన్న అలవాట్లతో మీ నిద్ర నాణ్యతను మెరుగుపరుచుకోండి:\n1️⃣ ప్రతిరోజూ ఒకే సమయానికి నిద్రపోవడం.\n2️⃣ పడుకునే ముందు గ్యాడ్జెట్స్ దూరంగా ఉంచడం.\n\nఈ విలువైన సమాచారాన్ని మీ కుటుంబ సభ్యులతో మరియు స్నేహితులతో షేర్ చేయండి! 🌿✨\n\n#SleepCycles #HealthySleep #DeepSleep #WellnessTelugu #HealthTipsTelugu #GoodNight #SleepBetter #TeluguHealth",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1796309589.png",
+  "poster_filename": "poster_1796309589.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796309592/instagram_automation/zvxj6mzbbnmb5c7wivst.png",
+  "poster_caption": "Are you waking up tired even after 8 hours in bed? The problem isn't just sleep duration—it's sleep cycle interruption. 🛑\n\nHere is how your sleep architecture actually works:\n• ⏰ Your brain moves through 90-minute ultradian cycles.\n• ⚡ Deep sleep early in the night restores your physical body.\n• 🧠 REM sleep late in the night supercharges your brain and memory.\n\nStop waking up in the middle of a deep sleep phase and start timing your rest for ultimate daily energy!\n\n📌 Save this guide for your daily health routine!\n\n#SleepScience #CircadianRhythm #DeepSleep #RestAndRecovery #SleepOptimization #HealthyHabits #WellnessTips #Biohacking",
+  "poster_headline": "WHY YOU WAKE UP EXHAUSTED: THE SLEEP CYCLE BLUEPRINT",
   "scenes": [
     {
-      "telugu_speech": "సాయంత్రం పూట ఒక కప్పు కాఫీ తాగి, రాత్రి పడక మీద పడుకున్నా నిద్ర పట్టడం లేదా?",
+      "telugu_speech": "ఎనిమిది గంటలు హాయిగా పడుకుని లేచినా, ఒళ్ళంతా నొప్పులు మరియు విపరీతమైన అలసటగా అనిపిస్తోందా?",
       "subtitles": [
-        "సాయంత్రం ఒక *కప్పు కాఫీ*",
-        "రాత్రి పూట *నిద్ర పట్టడం లేదా?*"
+        "*ఎనిమిది గంటలు* పడుకున్నా",
+        "ఒళ్ళంతా నొప్పులు మరియు *అలసట*"
       ],
-      "visual_query": "drinking coffee",
-      "visual_concept": "A tired person tossing and turning in bed at night, looking at a clock."
+      "visual_query": "tired waking up",
+      "visual_concept": "Tired person waking up in bed looking exhausted and rubbing eyes"
     },
     {
-      "telugu_speech": "అసలు ఏం జరుగుతుందో తెలుసా? కాఫీలోని కెఫిన్ మీ మెదడులోని నిద్ర సంకేతాలను ఆపేస్తుంది.",
+      "telugu_speech": "అసలు సమస్య మీరు ఎంతసేపు పడుకున్నారు అన్నది కాదు, మీ మెదడు నిద్ర చక్రాలను ఎలా పూర్తి చేసిందనేది ముఖ్యం!",
       "subtitles": [
-        "కాఫీలోని *కెఫిన్ ప్రభావం*",
-        "మెదడుకు అందిన *నిద్ర సంకేతాలు ఆగిపోతాయి*"
+        "ఎంతసేపు పడుకున్నారు *కాదు*",
+        "నిద్ర చక్రాలు *ఎలా పూర్తి*"
       ],
-      "visual_query": "human brain",
-      "visual_concept": "Close up of a steaming coffee cup next to a sleeping mask, showing hidden stimulant effect."
+      "visual_query": "brain sleeping",
+      "visual_concept": "Close up of person sleeping peacefully with soft lighting"
     },
     {
-      "telugu_speech": "దీనివల్ల మీ శరీరం అలసిపోయినా, గాఢ నిద్రలోకి వెళ్లే అవకాశం పూర్తిగా కోల్పోతుంది.",
+      "telugu_speech": "మన నిద్రలో రకరకాల దశలు ఉంటాయి. గాఢ నిద్రలోకి వెళ్లేటప్పుడు శరీర కణాలన్నీ రిపేర్ అవుతాయి.",
       "subtitles": [
-        "శరీరం అలసిపోయినా *గాఢ నిద్ర ఉండదు*",
-        "మెదడు *విశ్రాంతి తీసుకోలేదు*"
+        "నిద్రలో రకరకాల *దశలు*",
+        "శరీర కణాల *రిపేర్*"
       ],
-      "visual_query": "exhausted person",
-      "visual_concept": "Visual representation of restless tossing in bed, showing lack of deep recovery."
+      "visual_query": "human cell",
+      "visual_concept": "Cinematic visual representing internal biological rest and recovery"
     },
     {
-      "telugu_speech": "మీకు తెలుసా? కెఫిన్ ప్రభావం మీ రక్తంలో దాదాపు ఆరు గంటల పాటు అలాగే ఉంటుంది!",
+      "telugu_speech": "అయితే మధ్యలో నిద్ర మెలకువ వచ్చిందంటే, మీరు ఆ సైకిల్ మధ్యలో ఆగిపోయినట్టే. దాంతో రోజంతా బద్ధకం కమ్ముకుంటుంది.",
       "subtitles": [
-        "కెఫిన్ ప్రభావం *ఆరు గంటలు*",
-        "రక్తంలోనే *ఉండిపోతుంది*"
+        "నిద్ర *మధ్యలో మెలకువ*",
+        "రోజంతా *బద్ధకం*"
       ],
-      "visual_query": "clock ticking",
-      "visual_concept": "A ticking clock fading into a cup of coffee to show the long-lasting chemical effect."
+      "visual_query": "alarm clock",
+      "visual_concept": "Person feeling sleepy and exhausted at office desk during work"
     },
     {
-      "telugu_speech": "అందుకే మధ్యాహ్నం తర్వాత కాఫీకి బదులుగా హెర్బల్ టీ తాగండి. చక్కగా నిద్రపట్టండి!",
+      "telugu_speech": "దీన్ని సరిదిద్దాలంటే ప్రతిరోజూ ఒకే సమయానికి పడుకోండి. ఈ అద్భుతమైన సమాచారాన్ని మీవారితో షేర్ చేయండి!",
       "subtitles": [
-        "మధ్యాహ్నం తర్వాత *కాఫీ మానేయండి*",
-        "హెర్బల్ టీ తో *ప్రశాంత నిద్ర*",
-        "*ప్రశాంతంగా నిద్రపోండి | సేవ్ & షేర్ చేయండి*"
+        "ఒకే సమయానికి *పడుకోండి*",
+        "*షేర్* చేయండి",
+        "*ఆరోగ్యంగా నిద్రపోండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "herbal tea",
-      "visual_concept": "A warm cup of herbal tea being poured gently with calming soft background lighting."
+      "visual_query": "peaceful night",
+      "visual_concept": "Peaceful bedroom setting with warm cozy night lamp lighting"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-02T14:50:22.815802"
+  "created_at": "2026-12-03T14:53:13.070943"
 }
