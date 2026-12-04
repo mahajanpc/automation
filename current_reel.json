@@ -1,67 +1,67 @@
 {
-  "topic": "Understanding sleep cycles",
+  "topic": "Napping: benefits and drawbacks",
   "category": "Sleep and recovery",
-  "hook": "Why waking up tired even after 8 hours? Understanding sleep cycles",
-  "hook_title": "🚨 8 గంటలు పడుకున్నా అలసటగా ఉందా?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261203_145232.mp4",
-  "video_filename": "health_reel_20261203_145232.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796309591/instagram_automation/kqcvgwotkmcd0gwe49el.mp4",
-  "caption": "8 గంటలు పడుకున్నా ఉదయం లేవగానే విపరీతమైన అలసటగా ఉంటోందా? 🛑 అసలు కారణం మీ స్లీప్ సైకిల్ మధ్యలో డిస్టర్బ్ కావడమే!\n\nనిద్ర కేవలం సేద తీరడం కాదు, అది శరీరానికి మరియు మెదడుకు ఒక రిపేర్ ప్రాసెస్. ఈ చిన్న అలవాట్లతో మీ నిద్ర నాణ్యతను మెరుగుపరుచుకోండి:\n1️⃣ ప్రతిరోజూ ఒకే సమయానికి నిద్రపోవడం.\n2️⃣ పడుకునే ముందు గ్యాడ్జెట్స్ దూరంగా ఉంచడం.\n\nఈ విలువైన సమాచారాన్ని మీ కుటుంబ సభ్యులతో మరియు స్నేహితులతో షేర్ చేయండి! 🌿✨\n\n#SleepCycles #HealthySleep #DeepSleep #WellnessTelugu #HealthTipsTelugu #GoodNight #SleepBetter #TeluguHealth",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1796309589.png",
-  "poster_filename": "poster_1796309589.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796309592/instagram_automation/zvxj6mzbbnmb5c7wivst.png",
-  "poster_caption": "Are you waking up tired even after 8 hours in bed? The problem isn't just sleep duration—it's sleep cycle interruption. 🛑\n\nHere is how your sleep architecture actually works:\n• ⏰ Your brain moves through 90-minute ultradian cycles.\n• ⚡ Deep sleep early in the night restores your physical body.\n• 🧠 REM sleep late in the night supercharges your brain and memory.\n\nStop waking up in the middle of a deep sleep phase and start timing your rest for ultimate daily energy!\n\n📌 Save this guide for your daily health routine!\n\n#SleepScience #CircadianRhythm #DeepSleep #RestAndRecovery #SleepOptimization #HealthyHabits #WellnessTips #Biohacking",
-  "poster_headline": "WHY YOU WAKE UP EXHAUSTED: THE SLEEP CYCLE BLUEPRINT",
+  "hook": "Do you feel lazy after a long afternoon nap?",
+  "hook_title": "🚨 మధ్యాహ్నం నిద్రపోతున్నారా?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261204_134812.mp4",
+  "video_filename": "health_reel_20261204_134812.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796392112/instagram_automation/wmnsgoqkv930kujjf3tt.mp4",
+  "caption": "Madhyanam nap cheyadam manchidena? Leda sleep inertia tho mood spoil avuthunda? Proper ga nap chese padhathi telusukondi! Ee info meeku nachithe like chesi, mee friends ki share cheyandi. \n\n#SleepTips #NapBenefits #HealthyLiving #TeluguHealth #WellnessTips #SleepInertia #HealthyHabits #SelfCareTelugu",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1796392111.png",
+  "poster_filename": "poster_1796392111.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796392113/instagram_automation/dfdbxsrasrqhwpf51pub.png",
+  "poster_caption": "Are you waking up from naps feeling more exhausted than before? You might be falling into the sleep inertia trap! 🛑\n\nHere is how to nap like a biological scientist:\n• ⏰ The 10-20 Minute Limit: Keeps you in light sleep for instant alertness.\n• ⚠️ The 30-60 Min Danger: Avoid mid-deep sleep to dodge brutal brain fog.\n• 🚫 No Naps After 3 PM: Protect your evening adenosine buildup for deep sleep.\n\n📌 Save this guide for your daily health routine!\n\n#SleepScience #Napping #RecoveryProtocol #Biohacking #SleepBetter #WellnessTips #CircadianRhythm #DailyWellness",
+  "poster_headline": "STOP RUINING YOUR DEEP SLEEP: THE ULTIMATE NAPPING GUIDE",
   "scenes": [
     {
-      "telugu_speech": "ఎనిమిది గంటలు హాయిగా పడుకుని లేచినా, ఒళ్ళంతా నొప్పులు మరియు విపరీతమైన అలసటగా అనిపిస్తోందా?",
+      "telugu_speech": "మధ్యాహ్నం పూట కాసేపు కునుకు తీస్తే చాలా ఫ్రెష్‌గా అనిపిస్తుంది కదా?",
       "subtitles": [
-        "*ఎనిమిది గంటలు* పడుకున్నా",
-        "ఒళ్ళంతా నొప్పులు మరియు *అలసట*"
+        "మధ్యాహ్నం పూట *కునుకు తీస్తే*",
+        "చాలా *ఫ్రెష్‌గా* అనిపిస్తుంది"
       ],
-      "visual_query": "tired waking up",
-      "visual_concept": "Tired person waking up in bed looking exhausted and rubbing eyes"
+      "visual_query": "person sleeping tired",
+      "visual_concept": "A tired person resting head on office desk in afternoon"
     },
     {
-      "telugu_speech": "అసలు సమస్య మీరు ఎంతసేపు పడుకున్నారు అన్నది కాదు, మీ మెదడు నిద్ర చక్రాలను ఎలా పూర్తి చేసిందనేది ముఖ్యం!",
+      "telugu_speech": "కానీ ఈ పగటి నిద్ర మెదడును మరింత గందరగోళంలోకి నెడుతుందని మీకు తెలుసా?",
       "subtitles": [
-        "ఎంతసేపు పడుకున్నారు *కాదు*",
-        "నిద్ర చక్రాలు *ఎలా పూర్తి*"
+        "పగటి నిద్ర *మెదడును*",
+        "గందరగోళంలోకి *నెడుతుంది*"
       ],
-      "visual_query": "brain sleeping",
-      "visual_concept": "Close up of person sleeping peacefully with soft lighting"
+      "visual_query": "brain fatigue",
+      "visual_concept": "Close up of person holding head feeling dizzy or groggy"
     },
     {
-      "telugu_speech": "మన నిద్రలో రకరకాల దశలు ఉంటాయి. గాఢ నిద్రలోకి వెళ్లేటప్పుడు శరీర కణాలన్నీ రిపేర్ అవుతాయి.",
+      "telugu_speech": "అది స్లీప్ ఇనర్షియా అనే స్థితిని తెచ్చి, రాత్రి నిద్రను పూర్తిగా నాశనం చేస్తుంది.",
       "subtitles": [
-        "నిద్రలో రకరకాల *దశలు*",
-        "శరీర కణాల *రిపేర్*"
+        "స్లీప్ ఇనర్షియా *స్థితిని తెచ్చి*",
+        "రాత్రి నిద్రను *నాశనం చేస్తుంది*"
       ],
-      "visual_query": "human cell",
-      "visual_concept": "Cinematic visual representing internal biological rest and recovery"
+      "visual_query": "clock ticking late",
+      "visual_concept": "Clock showing late hours and restless person in bed"
     },
     {
-      "telugu_speech": "అయితే మధ్యలో నిద్ర మెలకువ వచ్చిందంటే, మీరు ఆ సైకిల్ మధ్యలో ఆగిపోయినట్టే. దాంతో రోజంతా బద్ధకం కమ్ముకుంటుంది.",
+      "telugu_speech": "కేవలం ఇరవై నిమిషాల పవర్ నాప్ మాత్రమే శక్తినిస్తుంది, ఎక్కువ సేపు పడుకుంటే ప్రమాదమే.",
       "subtitles": [
-        "నిద్ర *మధ్యలో మెలకువ*",
-        "రోజంతా *బద్ధకం*"
+        "20 నిమిషాల *పవర్ నాప్*",
+        "శక్తినిస్తుంది *ఎక్కువైతే ప్రమాదం*"
       ],
-      "visual_query": "alarm clock",
-      "visual_concept": "Person feeling sleepy and exhausted at office desk during work"
+      "visual_query": "alarm clock morning",
+      "visual_concept": "Setting a short timer on phone for a quick nap"
     },
     {
-      "telugu_speech": "దీన్ని సరిదిద్దాలంటే ప్రతిరోజూ ఒకే సమయానికి పడుకోండి. ఈ అద్భుతమైన సమాచారాన్ని మీవారితో షేర్ చేయండి!",
+      "telugu_speech": "అందుకే పగటిపూట ఇరవై నిమిషాలకంటే ఎక్కువ అస్సలు పడుకోవద్దు!",
       "subtitles": [
-        "ఒకే సమయానికి *పడుకోండి*",
-        "*షేర్* చేయండి",
-        "*ఆరోగ్యంగా నిద్రపోండి | సేవ్ & షేర్ చేయండి*"
+        "పగటిపూట *20 నిమిషాలకంటే*",
+        "ఎక్కువ *అస్సలు పడుకోవద్దు*",
+        "*ఆరోగ్యంగా ఉండండి | షేర్ చేయండి*"
       ],
-      "visual_query": "peaceful night",
-      "visual_concept": "Peaceful bedroom setting with warm cozy night lamp lighting"
+      "visual_query": "healthy lifestyle",
+      "visual_concept": "Smiling healthy person stretching and staying active during day"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-03T14:53:13.070943"
+  "created_at": "2026-12-04T13:48:34.193657"
 }
