@@ -1,67 +1,67 @@
 {
-  "topic": "Napping: benefits and drawbacks",
+  "topic": "Snoring and when to seek medical advice",
   "category": "Sleep and recovery",
-  "hook": "Do you feel lazy after a long afternoon nap?",
-  "hook_title": "🚨 మధ్యాహ్నం నిద్రపోతున్నారా?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261204_134812.mp4",
-  "video_filename": "health_reel_20261204_134812.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796392112/instagram_automation/wmnsgoqkv930kujjf3tt.mp4",
-  "caption": "Madhyanam nap cheyadam manchidena? Leda sleep inertia tho mood spoil avuthunda? Proper ga nap chese padhathi telusukondi! Ee info meeku nachithe like chesi, mee friends ki share cheyandi. \n\n#SleepTips #NapBenefits #HealthyLiving #TeluguHealth #WellnessTips #SleepInertia #HealthyHabits #SelfCareTelugu",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1796392111.png",
-  "poster_filename": "poster_1796392111.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796392113/instagram_automation/dfdbxsrasrqhwpf51pub.png",
-  "poster_caption": "Are you waking up from naps feeling more exhausted than before? You might be falling into the sleep inertia trap! 🛑\n\nHere is how to nap like a biological scientist:\n• ⏰ The 10-20 Minute Limit: Keeps you in light sleep for instant alertness.\n• ⚠️ The 30-60 Min Danger: Avoid mid-deep sleep to dodge brutal brain fog.\n• 🚫 No Naps After 3 PM: Protect your evening adenosine buildup for deep sleep.\n\n📌 Save this guide for your daily health routine!\n\n#SleepScience #Napping #RecoveryProtocol #Biohacking #SleepBetter #WellnessTips #CircadianRhythm #DailyWellness",
-  "poster_headline": "STOP RUINING YOUR DEEP SLEEP: THE ULTIMATE NAPPING GUIDE",
+  "hook": "Do you or your partner suffer from heavy snoring? It might be more than just annoying.",
+  "hook_title": "🚨 గురక సాధారణమేనా? డాక్టర్ ను ఎప్పుడు కలవాలి?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261205_133927.mp4",
+  "video_filename": "health_reel_20261205_133927.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796477993/instagram_automation/k2jrmhmnslxhjka0wh4t.mp4",
+  "caption": "Rathri padukunappudu guraka ravatam mamule anukuntunara? Idi sleep apnea lanti serious health condition ki lakshanam kavachu. Meekaina, meeku telisina varikiaina ee lakshanam unte entha twaraga aithe antha twaraga doctor ni consult cheyandi. \n\nShare this video with someone who snores loudly!\n\n#SnoringAwareness #SleepApnea #TeluguHealth #HealthTips #DoctorAdvice #HealthySleep #WellnessTelugu #ICMRGuidelines",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1796477992.png",
+  "poster_filename": "poster_1796477992.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796477994/instagram_automation/li35ke3siaksvr0c7t0v.png",
+  "poster_caption": "Is your snoring just annoying, or is it a silent danger? 🛑 Loud snoring is often more than just a nuisance—it can be a sign of obstructive sleep apnea, robbing your brain of vital oxygen.\n\nHere are 3 critical signs to watch out for:\n• Gasping or choking sensations that wake you up\n• Waking up exhausted despite a full night in bed\n• Partner reports of breathing pauses during sleep\n\nIgnoring these signs can lead to chronic fatigue, high blood pressure, and cardiovascular strain.\n\n📌 Save this guide to protect your sleep health!\n\n#SleepApnea #SnoringSolution #SleepHealth #RestorativeSleep #HealthTips #WellnessScience #DailyRecovery #BetterSleep",
+  "poster_headline": "STOP IGNORING LOUD SNORING: THE SLEEP APNEA CHECKLIST",
   "scenes": [
     {
-      "telugu_speech": "మధ్యాహ్నం పూట కాసేపు కునుకు తీస్తే చాలా ఫ్రెష్‌గా అనిపిస్తుంది కదా?",
+      "telugu_speech": "రాత్రి పడుకున్నప్పుడు వచ్చే గురక మామూలే అనుకుంటున్నారా? ఇది కేవలం శబ్దం మాత్రమే కాదు.",
       "subtitles": [
-        "మధ్యాహ్నం పూట *కునుకు తీస్తే*",
-        "చాలా *ఫ్రెష్‌గా* అనిపిస్తుంది"
+        "రాత్రి పడుకున్నప్పుడు *వచ్చే గురక*",
+        "మామూలే అనుకుంటున్నారా?"
       ],
-      "visual_query": "person sleeping tired",
-      "visual_concept": "A tired person resting head on office desk in afternoon"
+      "visual_query": "sleeping man snoring",
+      "visual_concept": "A person sleeping soundly in bed at night while snoring slightly."
     },
     {
-      "telugu_speech": "కానీ ఈ పగటి నిద్ర మెదడును మరింత గందరగోళంలోకి నెడుతుందని మీకు తెలుసా?",
+      "telugu_speech": "నిద్రపోతున్నప్పుడు గొంతు కండరాలు సడలి, గాలి వెళ్లే దారి తాత్కాలికంగా మూసుకుపోతుంది.",
       "subtitles": [
-        "పగటి నిద్ర *మెదడును*",
-        "గందరగోళంలోకి *నెడుతుంది*"
+        "గొంతు కండరాలు *సడలిపోయి*",
+        "గాలి దారి మూసుకుపోతుంది"
       ],
-      "visual_query": "brain fatigue",
-      "visual_concept": "Close up of person holding head feeling dizzy or groggy"
+      "visual_query": "throat anatomy",
+      "visual_concept": "Medical animation concept of the human throat airway during sleep."
     },
     {
-      "telugu_speech": "అది స్లీప్ ఇనర్షియా అనే స్థితిని తెచ్చి, రాత్రి నిద్రను పూర్తిగా నాశనం చేస్తుంది.",
+      "telugu_speech": "దీనివల్ల శరీరానికి అందాల్సిన ఆక్సిజన్ తగ్గి, మెదడు అకస్మాత్తుగా మిమ్మల్ని నిద్రలోంచి మేల్కొపుతుంది.",
       "subtitles": [
-        "స్లీప్ ఇనర్షియా *స్థితిని తెచ్చి*",
-        "రాత్రి నిద్రను *నాశనం చేస్తుంది*"
+        "శరీరానికి *ఆక్సిజన్ తగ్గి*",
+        "మెదడు మేల్కొపుతుంది"
       ],
-      "visual_query": "clock ticking late",
-      "visual_concept": "Clock showing late hours and restless person in bed"
+      "visual_query": "tired waking up",
+      "visual_concept": "A person waking up suddenly at night feeling breathless and tired."
     },
     {
-      "telugu_speech": "కేవలం ఇరవై నిమిషాల పవర్ నాప్ మాత్రమే శక్తినిస్తుంది, ఎక్కువ సేపు పడుకుంటే ప్రమాదమే.",
+      "telugu_speech": "గురకతో పాటు పగటిపూట విపరీతమైన నిద్ర, లేదా ఉదయం తలనొప్పి ఉంటే అది స్లీప్ అప్నియా కావొచ్చు.",
       "subtitles": [
-        "20 నిమిషాల *పవర్ నాప్*",
-        "శక్తినిస్తుంది *ఎక్కువైతే ప్రమాదం*"
+        "పగటిపూట *విపరీతమైన నిద్ర*",
+        "స్లీప్ అప్నియా కావొచ్చు"
       ],
-      "visual_query": "alarm clock morning",
-      "visual_concept": "Setting a short timer on phone for a quick nap"
+      "visual_query": "daytime sleepiness",
+      "visual_concept": "A person struggling to stay awake and work during daytime hours."
     },
     {
-      "telugu_speech": "అందుకే పగటిపూట ఇరవై నిమిషాలకంటే ఎక్కువ అస్సలు పడుకోవద్దు!",
+      "telugu_speech": "ఈ లక్షణాలు ఉంటే ఆలస్యం చేయకుండా వెంటనే ఈఎన్టీ లేదా స్లీప్ స్పెషలిస్ట్ డాక్టర్‌ను కలవండి.",
       "subtitles": [
-        "పగటిపూట *20 నిమిషాలకంటే*",
-        "ఎక్కువ *అస్సలు పడుకోవద్దు*",
-        "*ఆరోగ్యంగా ఉండండి | షేర్ చేయండి*"
+        "ఆలస్యం చేయకుండా *డాక్టర్‌ను*",
+        "వెంటనే కలవండి",
+        "*ఆరోగ్యంగా ఉండండి | డాక్టర్ ను సంప్రదించండి*"
       ],
-      "visual_query": "healthy lifestyle",
-      "visual_concept": "Smiling healthy person stretching and staying active during day"
+      "visual_query": "doctor consultation",
+      "visual_concept": "Friendly doctor explaining diagnosis to a patient in a clinic."
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-04T13:48:34.193657"
+  "created_at": "2026-12-05T13:39:55.463805"
 }
