@@ -1,67 +1,67 @@
 {
-  "topic": "Snoring and when to seek medical advice",
+  "topic": "Sleep hygiene tips",
   "category": "Sleep and recovery",
-  "hook": "Do you or your partner suffer from heavy snoring? It might be more than just annoying.",
-  "hook_title": "🚨 గురక సాధారణమేనా? డాక్టర్ ను ఎప్పుడు కలవాలి?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261205_133927.mp4",
-  "video_filename": "health_reel_20261205_133927.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796477993/instagram_automation/k2jrmhmnslxhjka0wh4t.mp4",
-  "caption": "Rathri padukunappudu guraka ravatam mamule anukuntunara? Idi sleep apnea lanti serious health condition ki lakshanam kavachu. Meekaina, meeku telisina varikiaina ee lakshanam unte entha twaraga aithe antha twaraga doctor ni consult cheyandi. \n\nShare this video with someone who snores loudly!\n\n#SnoringAwareness #SleepApnea #TeluguHealth #HealthTips #DoctorAdvice #HealthySleep #WellnessTelugu #ICMRGuidelines",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1796477992.png",
-  "poster_filename": "poster_1796477992.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796477994/instagram_automation/li35ke3siaksvr0c7t0v.png",
-  "poster_caption": "Is your snoring just annoying, or is it a silent danger? 🛑 Loud snoring is often more than just a nuisance—it can be a sign of obstructive sleep apnea, robbing your brain of vital oxygen.\n\nHere are 3 critical signs to watch out for:\n• Gasping or choking sensations that wake you up\n• Waking up exhausted despite a full night in bed\n• Partner reports of breathing pauses during sleep\n\nIgnoring these signs can lead to chronic fatigue, high blood pressure, and cardiovascular strain.\n\n📌 Save this guide to protect your sleep health!\n\n#SleepApnea #SnoringSolution #SleepHealth #RestorativeSleep #HealthTips #WellnessScience #DailyRecovery #BetterSleep",
-  "poster_headline": "STOP IGNORING LOUD SNORING: THE SLEEP APNEA CHECKLIST",
+  "hook": "Are you struggling to fall asleep and waking up tired? Your bedtime routine might be ruining your sleep cycle.",
+  "hook_title": "🚨 గాఢమైన నిద్ర కోసం ఈ తప్పులు చేయకండి!",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261206_133200.mp4",
+  "video_filename": "health_reel_20261206_133200.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796563952/instagram_automation/bthsqzrhwhponbh0bqwr.mp4",
+  "caption": "Rathri padukune mundu phone chuse alavata? Idi mee nidra chakraanni ela nasanam chestundo telusa? Blue light manam nidra potre hormone meeda ela prabhavam chupistundo chudandi. Ee chinna marpu tho roju prashanthamaina nidra sontam chesukondi! 🌿✨\n\nSave cheyandi mariyu mee friends tho share cheyandi!\n\n#SleepHygiene #BetterSleep #HealthyHabits #TeluguHealthTips #SleepCycle #WellnessTelugu #DeepSleep #HealthyLifestyle",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1796563950.png",
+  "poster_filename": "poster_1796563950.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796563954/instagram_automation/l6sjxvj42df5dyu4vsvm.png",
+  "poster_caption": "Are you waking up tired even after 8 hours in bed? 🛑 The problem isn't just sleep duration—it's sleep architecture.\n\nHere is the science-backed blueprint to hack your circadian rhythm and wake up fully restored:\n\n• ☀️ Morning Sunlight: Trigger your internal clock early for perfect melatonin timing.\n• ⏱️ Caffeine Curfew: Clear adenosine blockers so deep sleep isn't chemically suppressed.\n• ❄️ Thermal Drop: Optimize your bedroom temperature for effortless physical recovery.\n\n📌 Save this guide for your daily health routine!\n\n#SleepHygiene #DeepSleep #CircadianRhythm #SleepOptimization #Biohacking #HealthScience #RestAndRecovery #DailyWellness",
+  "poster_headline": "WHY YOU'RE WAKING UP EXHAUSTED: THE DEEP SLEEP PROTOCOL",
   "scenes": [
     {
-      "telugu_speech": "రాత్రి పడుకున్నప్పుడు వచ్చే గురక మామూలే అనుకుంటున్నారా? ఇది కేవలం శబ్దం మాత్రమే కాదు.",
+      "telugu_speech": "రాత్రి పడుకునే ముందు ఫోన్ చూస్తున్నారా? ఈ చిన్న అలవాటు మీ నిద్రను పూర్తిగా నాశనం చేస్తుంది.",
       "subtitles": [
-        "రాత్రి పడుకున్నప్పుడు *వచ్చే గురక*",
-        "మామూలే అనుకుంటున్నారా?"
+        "రాత్రి *ఫోన్ చూస్తున్నారా*?",
+        "నిద్రను *నాశనం చేస్తుంది*"
       ],
-      "visual_query": "sleeping man snoring",
-      "visual_concept": "A person sleeping soundly in bed at night while snoring slightly."
+      "visual_query": "using phone at night",
+      "visual_concept": "Person lying in bed looking at glowing smartphone in a dark room"
     },
     {
-      "telugu_speech": "నిద్రపోతున్నప్పుడు గొంతు కండరాలు సడలి, గాలి వెళ్లే దారి తాత్కాలికంగా మూసుకుపోతుంది.",
+      "telugu_speech": "ఫోన్ స్క్రీన్ నుంచి వచ్చే బ్లూ లైట్, మీ మెదడును నిద్రపోనివ్వకుండా మెలకువగా ఉంచుతుంది.",
       "subtitles": [
-        "గొంతు కండరాలు *సడలిపోయి*",
-        "గాలి దారి మూసుకుపోతుంది"
+        "స్క్రీన్ నుంచి *బ్లూ లైట్*",
+        "మెదడుకు *విశ్రాంతి లేదు*"
       ],
-      "visual_query": "throat anatomy",
-      "visual_concept": "Medical animation concept of the human throat airway during sleep."
+      "visual_query": "blue light eyes",
+      "visual_concept": "Close-up of eyes reflecting blue light from a mobile screen"
     },
     {
-      "telugu_speech": "దీనివల్ల శరీరానికి అందాల్సిన ఆక్సిజన్ తగ్గి, మెదడు అకస్మాత్తుగా మిమ్మల్ని నిద్రలోంచి మేల్కొపుతుంది.",
+      "telugu_speech": "దీనివల్ల శరీరంలో మెలటోనిన్ అనే హార్మోన్ ఉత్పత్తి తగ్గిపోతుంది, దాంతో నిద్ర జాడ ఉండదు.",
       "subtitles": [
-        "శరీరానికి *ఆక్సిజన్ తగ్గి*",
-        "మెదడు మేల్కొపుతుంది"
+        "తగ్గిపోతున్న *హార్మోన్లు*",
+        "నిద్ర లేమి *సమస్య*"
       ],
-      "visual_query": "tired waking up",
-      "visual_concept": "A person waking up suddenly at night feeling breathless and tired."
+      "visual_query": "human brain anatomy",
+      "visual_concept": "Restless person tossing and turning in bed unable to sleep"
     },
     {
-      "telugu_speech": "గురకతో పాటు పగటిపూట విపరీతమైన నిద్ర, లేదా ఉదయం తలనొప్పి ఉంటే అది స్లీప్ అప్నియా కావొచ్చు.",
+      "telugu_speech": "కానీ మీరు పడుకునే గంట ముందు స్క్రీన్ దూరంగా పెడితే, శరీరం సహజంగా విశ్రాంతి తీసుకుంటుంది.",
       "subtitles": [
-        "పగటిపూట *విపరీతమైన నిద్ర*",
-        "స్లీప్ అప్నియా కావొచ్చు"
+        "గంట ముందు *దూరంగా పెట్టండి*",
+        "సహజంగా *విశ్రాంతి*"
       ],
-      "visual_query": "daytime sleepiness",
-      "visual_concept": "A person struggling to stay awake and work during daytime hours."
+      "visual_query": "relaxing in bed",
+      "visual_concept": "Cozy bedroom with dim warm lighting and a book instead of a phone"
     },
     {
-      "telugu_speech": "ఈ లక్షణాలు ఉంటే ఆలస్యం చేయకుండా వెంటనే ఈఎన్టీ లేదా స్లీప్ స్పెషలిస్ట్ డాక్టర్‌ను కలవండి.",
+      "telugu_speech": "ఈ చిన్న మార్పు చేసుకోండి, ప్రతిరోజూ ప్రశాంతమైన గాఢమైన నిద్ర మీ సొంతం అవుతుంది!",
       "subtitles": [
-        "ఆలస్యం చేయకుండా *డాక్టర్‌ను*",
-        "వెంటనే కలవండి",
-        "*ఆరోగ్యంగా ఉండండి | డాక్టర్ ను సంప్రదించండి*"
+        "ఈ చిన్న *మార్పు చేసుకోండి*",
+        "ప్రశాంతమైన *నిద్ర మీ సొంతం*",
+        "*ప్రశాంతంగా నిద్రపోండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "doctor consultation",
-      "visual_concept": "Friendly doctor explaining diagnosis to a patient in a clinic."
+      "visual_query": "deep sleep peaceful",
+      "visual_concept": "Person waking up fresh and smiling happily in morning sunlight"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-05T13:39:55.463805"
+  "created_at": "2026-12-06T13:32:34.827603"
 }
