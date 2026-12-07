@@ -1,67 +1,67 @@
 {
-  "topic": "Sleep hygiene tips",
-  "category": "Sleep and recovery",
-  "hook": "Are you struggling to fall asleep and waking up tired? Your bedtime routine might be ruining your sleep cycle.",
-  "hook_title": "🚨 గాఢమైన నిద్ర కోసం ఈ తప్పులు చేయకండి!",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261206_133200.mp4",
-  "video_filename": "health_reel_20261206_133200.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796563952/instagram_automation/bthsqzrhwhponbh0bqwr.mp4",
-  "caption": "Rathri padukune mundu phone chuse alavata? Idi mee nidra chakraanni ela nasanam chestundo telusa? Blue light manam nidra potre hormone meeda ela prabhavam chupistundo chudandi. Ee chinna marpu tho roju prashanthamaina nidra sontam chesukondi! 🌿✨\n\nSave cheyandi mariyu mee friends tho share cheyandi!\n\n#SleepHygiene #BetterSleep #HealthyHabits #TeluguHealthTips #SleepCycle #WellnessTelugu #DeepSleep #HealthyLifestyle",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1796563950.png",
-  "poster_filename": "poster_1796563950.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796563954/instagram_automation/l6sjxvj42df5dyu4vsvm.png",
-  "poster_caption": "Are you waking up tired even after 8 hours in bed? 🛑 The problem isn't just sleep duration—it's sleep architecture.\n\nHere is the science-backed blueprint to hack your circadian rhythm and wake up fully restored:\n\n• ☀️ Morning Sunlight: Trigger your internal clock early for perfect melatonin timing.\n• ⏱️ Caffeine Curfew: Clear adenosine blockers so deep sleep isn't chemically suppressed.\n• ❄️ Thermal Drop: Optimize your bedroom temperature for effortless physical recovery.\n\n📌 Save this guide for your daily health routine!\n\n#SleepHygiene #DeepSleep #CircadianRhythm #SleepOptimization #Biohacking #HealthScience #RestAndRecovery #DailyWellness",
-  "poster_headline": "WHY YOU'RE WAKING UP EXHAUSTED: THE DEEP SLEEP PROTOCOL",
+  "topic": "Understanding everyday stress",
+  "category": "Mental health",
+  "hook": "Do you feel constantly exhausted even after sleeping? It's everyday stress changing your body.",
+  "hook_title": "🚨 రోజూ ఒత్తిడి మిమ్మల్ని ఇలా లాగేస్తోందా?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261207_135358.mp4",
+  "video_filename": "health_reel_20261207_135358.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796651660/instagram_automation/zf4foatd0wgxg74e6vpv.mp4",
+  "caption": "Roju vache chinna chinna tensions manam chala easy ga teskuntam. Kani avi lopala body ni ela effect chestunnayo telusa? Cortisol hormone perigi sleep disturb avvadam, immunity taggadam laganti chala problems ostay. Daily kochem time relaxation kosam kekondi!\n\n#MentalHealth #StressRelief #TeluguHealth #HealthyHabits #WellnessTips #StressManagement #MindfulLiving #SelfCareTelugu",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1796651659.png",
+  "poster_filename": "poster_1796651659.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796651662/instagram_automation/ruo3sery7zte47lgqevn.png",
+  "poster_caption": "Most of us think stress is just in our heads, but it’s a full-body biological cascade. When we stay plugged into micro-stressors all day, our nervous system forgets how to turn off.\n\nHere is what is happening underneath:\n• The Amygdala Hijack: Your brain treats minor emails like life-or-death threats.\n• Cortisol Depletion: Chronic activation leaves your battery permanently drained.\n• Vagus Nerve Activation: Simple breathing mechanics can instantly hack your state.\n\n📌 Save this guide for your daily health routine!\n\n#MentalHealth #StressRelief #NervousSystemRegulation #WellnessScience #DailyCalm #Mindfulness #Biohacking #StressManagement",
+  "poster_headline": "WHY YOU'RE ALWAYS BURNED OUT: THE EVERYDAY STRESS RESET",
   "scenes": [
     {
-      "telugu_speech": "రాత్రి పడుకునే ముందు ఫోన్ చూస్తున్నారా? ఈ చిన్న అలవాటు మీ నిద్రను పూర్తిగా నాశనం చేస్తుంది.",
+      "telugu_speech": "ప్రతిరోజూ ఉదయం లేవగానే చిరాగ్గా, ఎలాంటి పనీ చేయలేనంత అలసటగా అనిపిస్తోందా?",
       "subtitles": [
-        "రాత్రి *ఫోన్ చూస్తున్నారా*?",
-        "నిద్రను *నాశనం చేస్తుంది*"
+        "రోజూ ఉదయం *చిరాగ్గా* అనిపిస్తోందా?",
+        "అలసటగా ఉండి *పనిచేయలేకపోతున్నారా*?"
       ],
-      "visual_query": "using phone at night",
-      "visual_concept": "Person lying in bed looking at glowing smartphone in a dark room"
+      "visual_query": "tired person morning",
+      "visual_concept": "A person sitting on bed looking stressed and tired in the morning"
     },
     {
-      "telugu_speech": "ఫోన్ స్క్రీన్ నుంచి వచ్చే బ్లూ లైట్, మీ మెదడును నిద్రపోనివ్వకుండా మెలకువగా ఉంచుతుంది.",
+      "telugu_speech": "మనం పడే ఈ చిన్న టెన్షన్, మన లోపల కార్టిసోల్ హార్మోన్‌ను విపరీతంగా పెంచేస్తుంది.",
       "subtitles": [
-        "స్క్రీన్ నుంచి *బ్లూ లైట్*",
-        "మెదడుకు *విశ్రాంతి లేదు*"
+        "మనం పడే టెన్షన్ వల్ల *కార్టిసోల్ పెరిగి*",
+        "*శరీరం లోపల* అలజడి మొదలవుతుంది"
       ],
-      "visual_query": "blue light eyes",
-      "visual_concept": "Close-up of eyes reflecting blue light from a mobile screen"
+      "visual_query": "brain stress anatomy",
+      "visual_concept": "Abstract representation of stress affecting the body internally"
     },
     {
-      "telugu_speech": "దీనివల్ల శరీరంలో మెలటోనిన్ అనే హార్మోన్ ఉత్పత్తి తగ్గిపోతుంది, దాంతో నిద్ర జాడ ఉండదు.",
+      "telugu_speech": "దీనివల్ల రాత్రి సరిగ్గా నిద్రపట్టదు, జీర్ణశక్తి మందగించి రోగనిరోధక శక్తి పడిపోతుంది.",
       "subtitles": [
-        "తగ్గిపోతున్న *హార్మోన్లు*",
-        "నిద్ర లేమి *సమస్య*"
+        "రాత్రి *నిద్ర పట్టదు*",
+        "జీర్ణశక్తి మందగించి *రోగనిరోధక శక్తి* తగ్గుతుంది"
       ],
-      "visual_query": "human brain anatomy",
-      "visual_concept": "Restless person tossing and turning in bed unable to sleep"
+      "visual_query": "sleepless night clock",
+      "visual_concept": "Person tossing in bed unable to sleep due to racing thoughts"
     },
     {
-      "telugu_speech": "కానీ మీరు పడుకునే గంట ముందు స్క్రీన్ దూరంగా పెడితే, శరీరం సహజంగా విశ్రాంతి తీసుకుంటుంది.",
+      "telugu_speech": "ఎక్కువ రోజులు ఈ ఒత్తిడి ఉంటే, అది దీర్ఘకాలిక అనారోగ్యాలకు దారితీస్తుందని నిరూపితమైంది.",
       "subtitles": [
-        "గంట ముందు *దూరంగా పెట్టండి*",
-        "సహజంగా *విశ్రాంతి*"
+        "ఈ ఒత్తిడి అలాగే ఉంటే *పెద్ద సమస్యలు*",
+        "*దీర్ఘకాలిక అనారోగ్యాలు* వస్తాయి"
       ],
-      "visual_query": "relaxing in bed",
-      "visual_concept": "Cozy bedroom with dim warm lighting and a book instead of a phone"
+      "visual_query": "medical warning doctor",
+      "visual_concept": "Doctor explaining health risks from prolonged stress"
     },
     {
-      "telugu_speech": "ఈ చిన్న మార్పు చేసుకోండి, ప్రతిరోజూ ప్రశాంతమైన గాఢమైన నిద్ర మీ సొంతం అవుతుంది!",
+      "telugu_speech": "అందుకే రోజుకు పది నిమిషాలు ప్రాణాయామం చేయండి, ప్రశాంతమైన జీవితాన్ని సొంతం చేసుకోండి.",
       "subtitles": [
-        "ఈ చిన్న *మార్పు చేసుకోండి*",
-        "ప్రశాంతమైన *నిద్ర మీ సొంతం*",
-        "*ప్రశాంతంగా నిద్రపోండి | సేవ్ & షేర్ చేయండి*"
+        "రోజుకు *పది నిమిషాలు* ప్రాణాయామం",
+        "*ప్రశాంతమైన జీవితం* మీ సొంతం",
+        "*ప్రశాంతంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "deep sleep peaceful",
-      "visual_concept": "Person waking up fresh and smiling happily in morning sunlight"
+      "visual_query": "meditation breathing calm",
+      "visual_concept": "Person meditating peacefully in natural light"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-06T13:32:34.827603"
+  "created_at": "2026-12-07T13:54:22.566303"
 }
