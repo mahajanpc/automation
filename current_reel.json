@@ -1,67 +1,67 @@
 {
-  "topic": "Understanding everyday stress",
+  "topic": "Signs of burnout",
   "category": "Mental health",
-  "hook": "Do you feel constantly exhausted even after sleeping? It's everyday stress changing your body.",
-  "hook_title": "🚨 రోజూ ఒత్తిడి మిమ్మల్ని ఇలా లాగేస్తోందా?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261207_135358.mp4",
-  "video_filename": "health_reel_20261207_135358.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796651660/instagram_automation/zf4foatd0wgxg74e6vpv.mp4",
-  "caption": "Roju vache chinna chinna tensions manam chala easy ga teskuntam. Kani avi lopala body ni ela effect chestunnayo telusa? Cortisol hormone perigi sleep disturb avvadam, immunity taggadam laganti chala problems ostay. Daily kochem time relaxation kosam kekondi!\n\n#MentalHealth #StressRelief #TeluguHealth #HealthyHabits #WellnessTips #StressManagement #MindfulLiving #SelfCareTelugu",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1796651659.png",
-  "poster_filename": "poster_1796651659.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796651662/instagram_automation/ruo3sery7zte47lgqevn.png",
-  "poster_caption": "Most of us think stress is just in our heads, but it’s a full-body biological cascade. When we stay plugged into micro-stressors all day, our nervous system forgets how to turn off.\n\nHere is what is happening underneath:\n• The Amygdala Hijack: Your brain treats minor emails like life-or-death threats.\n• Cortisol Depletion: Chronic activation leaves your battery permanently drained.\n• Vagus Nerve Activation: Simple breathing mechanics can instantly hack your state.\n\n📌 Save this guide for your daily health routine!\n\n#MentalHealth #StressRelief #NervousSystemRegulation #WellnessScience #DailyCalm #Mindfulness #Biohacking #StressManagement",
-  "poster_headline": "WHY YOU'RE ALWAYS BURNED OUT: THE EVERYDAY STRESS RESET",
+  "hook": "Are you feeling constantly tired and irritated? It might be Burnout, not laziness!",
+  "hook_title": "🚨 ఇవి బర్నౌట్ సంకేతాలా?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261208_134827.mp4",
+  "video_filename": "health_reel_20261208_134827.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796737770/instagram_automation/qc8f1r9kap1ngawzdipe.mp4",
+  "caption": "Meeru eppudaina 8 hours nidrapoyina kuda constant exhaustion feel ayyara? 😴 That might not be laziness, it could be emotional BURNOUT! When chronic stress hits, high cortisol levels drain your brain energy.\n\nSimple fixes to bounce back:\n1️⃣ Take 15 mins daily digital detox 📵\n2️⃣ Practice deep breathing exercises 🧘\n3️⃣ Learn to set work boundaries 🛑\n\nShare this with someone who needs a mental break today! ✨\n\n#MentalHealthTelugu #BurnoutSigns #TeluguWellness #StressRelief #SelfCareTelugu #Mindfulness #TeluguHealthTips #HealthyMind",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1796737768.png",
+  "poster_filename": "poster_1796737768.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796737771/instagram_automation/y7mdplylse2vluj5ynyx.png",
+  "poster_caption": "Are you lazy, or is your nervous system completely overloaded? 🧠 fatigue isn't a character flaw—it's neurobiology.\n\nHere are the 3 major warning signs your body is in chronic burnout:\n\n1️⃣ Emotional Detachment: Prolonged high cortisol depletes dopamine baseline levels.\n2️⃣ Wired But Tired: Evening stress hormones block deep restorative sleep.\n3️⃣ Severe Brain Fog: Elevated neuroinflammation impairs executive functioning.\n\n📌 Save this guide for your daily health routine!\n\n#BurnoutRecovery #MentalHealthTips #Neuroscience #CortisolControl #StressManagement #BrainHealth #NervousSystemReset #DailyWellness #Arovia360",
+  "poster_headline": "MORE THAN JUST TIRED: THE BURNOUT SIGNAL GUIDE",
   "scenes": [
     {
-      "telugu_speech": "ప్రతిరోజూ ఉదయం లేవగానే చిరాగ్గా, ఎలాంటి పనీ చేయలేనంత అలసటగా అనిపిస్తోందా?",
+      "telugu_speech": "రోజంతా విశ్రాంతి తీసుకున్నా అలసటగా అనిపిస్తోందా? చిన్న చిన్న విషయాలకే కోపం వస్తోందా?",
       "subtitles": [
-        "రోజూ ఉదయం *చిరాగ్గా* అనిపిస్తోందా?",
-        "అలసటగా ఉండి *పనిచేయలేకపోతున్నారా*?"
+        "రోజంతా విశ్రాంతి ఉన్నా *అలసటగా* ఉందా?",
+        "చిన్న విషయాలకే *కోపం* వస్తోందా?"
       ],
-      "visual_query": "tired person morning",
-      "visual_concept": "A person sitting on bed looking stressed and tired in the morning"
+      "visual_query": "tired woman",
+      "visual_concept": "Tired person sitting at desk rubbing eyes and looking exhausted"
     },
     {
-      "telugu_speech": "మనం పడే ఈ చిన్న టెన్షన్, మన లోపల కార్టిసోల్ హార్మోన్‌ను విపరీతంగా పెంచేస్తుంది.",
+      "telugu_speech": "ఇది కేవలం సాధారణ అలసట కాదు. మీ మెదడులో కార్టిసోల్ హార్మోన్ హెచ్చుతగ్గుల వల్ల శరీరం అలసిపోతుంది.",
       "subtitles": [
-        "మనం పడే టెన్షన్ వల్ల *కార్టిసోల్ పెరిగి*",
-        "*శరీరం లోపల* అలజడి మొదలవుతుంది"
+        "ఇది సాధారణ *అలసట* కాదు!",
+        "*కార్టిసోల్ హార్మోన్* ఒత్తిడి ఫలితం"
       ],
-      "visual_query": "brain stress anatomy",
-      "visual_concept": "Abstract representation of stress affecting the body internally"
+      "visual_query": "brain animation",
+      "visual_concept": "Visual representation of brain stress and tension"
     },
     {
-      "telugu_speech": "దీనివల్ల రాత్రి సరిగ్గా నిద్రపట్టదు, జీర్ణశక్తి మందగించి రోగనిరోధక శక్తి పడిపోతుంది.",
+      "telugu_speech": "ఈ మానసిక ఒత్తిడి వల్ల మైండ్ ఫోకస్ తగ్గిపోతుంది, ఎంత నిద్రపోయినా రీఛార్జ్ అవ్వలేరు.",
       "subtitles": [
-        "రాత్రి *నిద్ర పట్టదు*",
-        "జీర్ణశక్తి మందగించి *రోగనిరోధక శక్తి* తగ్గుతుంది"
+        "మైండ్ *ఫోకస్* తగ్గిపోతుంది",
+        "ఎంత నిద్రపోయినా *రీఛార్జ్* అవ్వరు"
       ],
-      "visual_query": "sleepless night clock",
-      "visual_concept": "Person tossing in bed unable to sleep due to racing thoughts"
+      "visual_query": "insomnia bed",
+      "visual_concept": "Person lying awake in bed late at night feeling overwhelmed"
     },
     {
-      "telugu_speech": "ఎక్కువ రోజులు ఈ ఒత్తిడి ఉంటే, అది దీర్ఘకాలిక అనారోగ్యాలకు దారితీస్తుందని నిరూపితమైంది.",
+      "telugu_speech": "గుర్తుంచుకోండి, బర్నౌట్ అనేది సోమరితనం కాదు! శరీరం మనకి ఇచ్చే హెచ్చరిక సంకేతం.",
       "subtitles": [
-        "ఈ ఒత్తిడి అలాగే ఉంటే *పెద్ద సమస్యలు*",
-        "*దీర్ఘకాలిక అనారోగ్యాలు* వస్తాయి"
+        "బర్నౌట్ అంటే *సోమరితనం* కాదు!",
+        "శరీరం ఇచ్చే *హెచ్చరిక సంకేతం*!"
       ],
-      "visual_query": "medical warning doctor",
-      "visual_concept": "Doctor explaining health risks from prolonged stress"
+      "visual_query": "thoughtful person",
+      "visual_concept": "Close up of thoughtful person realizing the need to slow down"
     },
     {
-      "telugu_speech": "అందుకే రోజుకు పది నిమిషాలు ప్రాణాయామం చేయండి, ప్రశాంతమైన జీవితాన్ని సొంతం చేసుకోండి.",
+      "telugu_speech": "రోజుకి పదిహేను నిమిషాలు ఫోన్ పక్కన పెట్టి ధ్యానం చేయండి. మనశ్శాంతిని కాపాడుకోండి!",
       "subtitles": [
-        "రోజుకు *పది నిమిషాలు* ప్రాణాయామం",
-        "*ప్రశాంతమైన జీవితం* మీ సొంతం",
-        "*ప్రశాంతంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
+        "రోజుకి 15 నిమిషాలు *ఫోన్ పక్కన* పెట్టండి",
+        "*ధ్యానం* చేసి శాంతి పొందండి!",
+        "*మీ ఆరోగ్యాన్ని కాపాడుకోండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "meditation breathing calm",
-      "visual_concept": "Person meditating peacefully in natural light"
+      "visual_query": "meditation nature",
+      "visual_concept": "Person sitting peacefully in nature, taking deep calming breaths"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-07T13:54:22.566303"
+  "created_at": "2026-12-08T13:49:31.450182"
 }
