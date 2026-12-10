@@ -1,72 +1,67 @@
 {
-  "topic": "What is anxiety?",
+  "topic": "Importance of emotional wellbeing",
   "category": "Mental health",
-  "hook": "What is anxiety? gurinchi doctors cheppe real facts!",
-  "hook_title": "🌿 What is anxiety?: ముఖ్యమైన విషయాలు",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261209_141851.mp4",
-  "video_filename": "health_reel_20261209_141851.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796825961/instagram_automation/zbbxsdx3wdpngrucskom.mp4",
-  "caption": "🌿 What is anxiety? గురించి తెలుసుకోవాల్సిన ముఖ్యమైన హెల్త్ టిప్స్:\n\nఆరోగ్యమే మహాభాగ్యం! చిన్న చిన్న ఆరోగ్యకరమైన అలవాట్లతో మీ ఆరోగ్యాన్ని పదిలంగా కాపాడుకోండి.\n\nKey takeaways:\n1. Follow balanced nutrition daily.\n2. Drink enough clean water.\n3. Consult doctor for personalized health advice.\n\n#TeluguHealth #HealthTips #Arogyam #HealthyLiving #DoctorAdvice #NutritionTips",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1796825960.png",
-  "poster_filename": "poster_1796825960.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796825963/instagram_automation/xuntwp0mi0dxyi24iy15.png",
-  "poster_caption": "Ever feel like your body is reacting to a threat that isn't actually there? That’s anxiety in real-time.\n\nAnxiety isn't just a mental state—it is a physiological response driven by your autonomic nervous system. Here is what is happening inside your body:\n\n🧠 Amygdala Threat Hijack: Your brain's alarm system overreacts, releasing stress hormones.\n🫀 Vagus Nerve Depletion: Low vagal tone prevents your nervous system from returning to calm.\n⚡ Physiological Sigh Reset: A double inhale followed by an extended exhale instantly offloads CO2 and slows your heart rate.\n\n📌 Save this guide for your daily health routine!\n\n#MentalHealthScience #AnxietyRelief #Neuroscience #VagusNerve #HubermanLab #CalmYourMind #NervousSystemReset #Arovia360",
-  "poster_headline": "WHY YOUR BRAIN STAYS HIJACKED: THE ANXIETY MECHANISM EXPLAINED",
+  "hook": "Feeling constantly exhausted despite being physically healthy? Your emotional wellbeing might be suffering silently.",
+  "hook_title": "🚨 తరచూ నీసంగా అనిపిస్తోందా?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261210_142659.mp4",
+  "video_filename": "health_reel_20261210_142659.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796912843/instagram_automation/wh73rtm3dvxvncap7shd.mp4",
+  "caption": "Mee physical health entha mukhyamo, mee emotional health kooda anthe mukhyam! 🌿\n\nEkkuva stress aura persistent negative feelings mana body lo cortisol level penchi, immunity ni taggistayi. Regular mindfulness & self-care tho mee body mariyu mind ni healthy ga unchukoovachu.\n\n✨ 3 Simple Daily Habits:\n1. 5 mins deep breathing or meditation 🧘‍♀️\n2. Journaling your feelings ✍️\n3. Spending time in nature ☀️\n\nTag someone who needs to hear this today! ❤️\n\n#mentalhealth #emotionalwellbeing #teluguhealth #mindfulness #telugureels #healthytips #stressrelief #selfcare",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1796912842.png",
+  "poster_filename": "poster_1796912842.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796912844/instagram_automation/nf49bkv8rcrkxfwh9h2x.png",
+  "poster_caption": "Most people try to fix their focus and energy with supplements, ignoring the root cause: chronic emotional friction.\n\nHere is how emotional wellbeing physically transforms your brain:\n\n• Cortisol & Neurons: Unmanaged stress physically shrinks memory centers.\n• Vagal Nerve Reset: Breathwork acts as a biological remote control for calm.\n• Neuroplasticity Shift: Naming emotions instantly deactivates panic.\n\n📌 Save this guide for your daily health routine!\n\n#MentalHealth #EmotionalWellbeing #BrainHealth #NervousSystemRegulation #StressRelief #MindfulLiving #WellnessScience #Arovia360",
+  "poster_headline": "WHY STRESSED BRAINS AGE FASTER: THE EMOTIONAL WELLBEING BLUEPRINT",
   "scenes": [
     {
-      "telugu_speech": "రోజూ ఉదయాన్నే What is anxiety? గురించి తెలుసుకోవడం మనందరికీ ఎంతో అవసరం.",
+      "telugu_speech": "శారీరకంగా బాగున్నా, తరచూ అలసటగా నీసంగా అనిపిస్తోందా?",
       "subtitles": [
-        "*What is anxiety?* నిజాలు!",
-        "రోజూ ఉదయాన్నే *ముఖ్యమైన టిప్*",
-        "మీ బాడీ ఆరోగ్యం కోసం!"
+        "శారీరకంగా బాగున్నా *అలసటగా* ఉందా?",
+        "మనసులోని *ఒత్తిడే* కారణం కావచ్చు!"
       ],
-      "visual_query": "healthy nutrition food",
-      "visual_concept": "Fresh vibrant healthy food on table"
+      "visual_query": "stressed woman",
+      "visual_concept": "A person sitting indoors, holding their head with a stressed and fatigued facial expression."
     },
     {
-      "telugu_speech": "మనం తీసుకునే ఆహారమే మన శరీరానికి ఔషధం లాగా పని చేస్తుంది.",
+      "telugu_speech": "మనం బాధలని భావోద్వేగాలని దాచిపెట్టినప్పుడు, శరీరంలో కార్టిసాల్ అనే స్ట్రెస్ హార్మోన్ విపరీతంగా పెరుగుతుంది.",
       "subtitles": [
-        "ఆహారమే *శరీరానికి ఔషధం*!",
-        "సరైన ఆహారం *సహజ రక్షణ*",
-        "శరీరానికి అమృతం లాంటిది"
+        "బాధలను *దాచిపెడితే*",
+        "*కార్టిసాల్* హార్మోన్ పెరుగుతుంది!"
       ],
-      "visual_query": "vegetables fresh salad",
-      "visual_concept": "Close up of fresh healthy salad preparation"
+      "visual_query": "human brain organ",
+      "visual_concept": "Conceptual visualization of brain stress patterns and fast heartbeat pulses."
     },
     {
-      "telugu_speech": "నియమబద్ధమైన అలవాట్లు పాటిస్తే రోగనిరోధక శక్తి రెట్టింపు అవుతుంది.",
+      "telugu_speech": "దీనివల్ల జీర్ణక్రియ మందగించడం, సరిగ్గా నిద్రపట్టకపోవడం మరియు రోగనిరోధక శక్తి తగ్గిపోవడం జరుగుతుంది.",
       "subtitles": [
-        "మంచి అలవాట్లు *ఇమ్యూనిటీ బూస్ట్*",
-        "యాక్టివ్ ఎనర్జీ *డబుల్ పవర్*",
-        "రోజూ క్రమం తప్పకుండా"
+        "జీర్ణక్రియ *మందగిస్తుంది*",
+        "*నిద్రలేమి* మరియు బలహీనత!"
       ],
-      "visual_query": "fitness exercise wellness",
-      "visual_concept": "Morning fitness and active movement"
+      "visual_query": "insomnia night",
+      "visual_concept": "A person struggling to sleep in bed at night, feeling restless and physically drained."
     },
     {
-      "telugu_speech": "రోజూ తగినంత నీరు తాగడం వల్ల శరీరం లోపల టాక్సిన్స్ తొలగిపోతాయి.",
+      "telugu_speech": "మంచి నిద్ర మరియు పోషకాహారంతో పాటే, మానసిక ప్రశాంతత కూడా మన ఆరోగ్యాన్ని కాపాడుతుంది.",
       "subtitles": [
-        "రోజూ *తగినంత నీరు*",
-        "శరీరంలోని *టాక్సిన్స్ అవుట్*",
-        "సహజమైన ఎనర్జీ రికవరీ"
+        "పోషకాహారంతో పాటే...",
+        "*మానసిక ప్రశాంతత* చాలా అవసరం!"
       ],
-      "visual_query": "drinking clean water glass",
-      "visual_concept": "Pouring and drinking fresh clear water"
+      "visual_query": "peaceful nature",
+      "visual_concept": "A peaceful natural setting with sunlight filtering through green trees."
     },
     {
-      "telugu_speech": "ఆరోగ్యమే మహాభాగ్యం! ఈ ఉపయోగకరమైన విషయాన్ని మీ స్నేహితులకు షేర్ చేయండి.",
+      "telugu_speech": "రోజుకు ఐదు నిమిషాలు ధ్యానం చేయండి, మీ మనసులోని భావాలను డైరీలో రాసి తేలికపడండి.",
       "subtitles": [
-        "*ఆరోగ్యమే మహాభాగ్యం*!",
-        "ఈరోజే ప్రారంభించండి *హెల్తీ హ్యాబిట్*",
-        "ఫ్రెండ్స్ కు *షేర్ చేయండి* ✨",
-        "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
+        "రోజుకు *5 నిమిషాలు* ధ్యానం చేయండి",
+        "మనసును *తేలిక పరుచుకోండి*",
+        "*మీ మనసుని ప్రేమగా చూసుకోండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "doctor consultation health",
-      "visual_concept": "Doctor smiling consultation and healthy lifestyle"
+      "visual_query": "meditation breathing",
+      "visual_concept": "A person practicing calm deep breathing in a warm sunny environment, followed by writing feelings in a journal."
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-09T14:19:23.860264"
+  "created_at": "2026-12-10T14:27:25.383573"
 }
