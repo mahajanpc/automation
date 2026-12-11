@@ -1,67 +1,67 @@
 {
-  "topic": "Importance of emotional wellbeing",
+  "topic": "Breathing exercises for relaxation",
   "category": "Mental health",
-  "hook": "Feeling constantly exhausted despite being physically healthy? Your emotional wellbeing might be suffering silently.",
-  "hook_title": "🚨 తరచూ నీసంగా అనిపిస్తోందా?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261210_142659.mp4",
-  "video_filename": "health_reel_20261210_142659.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796912843/instagram_automation/wh73rtm3dvxvncap7shd.mp4",
-  "caption": "Mee physical health entha mukhyamo, mee emotional health kooda anthe mukhyam! 🌿\n\nEkkuva stress aura persistent negative feelings mana body lo cortisol level penchi, immunity ni taggistayi. Regular mindfulness & self-care tho mee body mariyu mind ni healthy ga unchukoovachu.\n\n✨ 3 Simple Daily Habits:\n1. 5 mins deep breathing or meditation 🧘‍♀️\n2. Journaling your feelings ✍️\n3. Spending time in nature ☀️\n\nTag someone who needs to hear this today! ❤️\n\n#mentalhealth #emotionalwellbeing #teluguhealth #mindfulness #telugureels #healthytips #stressrelief #selfcare",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1796912842.png",
-  "poster_filename": "poster_1796912842.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796912844/instagram_automation/nf49bkv8rcrkxfwh9h2x.png",
-  "poster_caption": "Most people try to fix their focus and energy with supplements, ignoring the root cause: chronic emotional friction.\n\nHere is how emotional wellbeing physically transforms your brain:\n\n• Cortisol & Neurons: Unmanaged stress physically shrinks memory centers.\n• Vagal Nerve Reset: Breathwork acts as a biological remote control for calm.\n• Neuroplasticity Shift: Naming emotions instantly deactivates panic.\n\n📌 Save this guide for your daily health routine!\n\n#MentalHealth #EmotionalWellbeing #BrainHealth #NervousSystemRegulation #StressRelief #MindfulLiving #WellnessScience #Arovia360",
-  "poster_headline": "WHY STRESSED BRAINS AGE FASTER: THE EMOTIONAL WELLBEING BLUEPRINT",
+  "hook": "Instant relaxation technique for stress and anxiety relief",
+  "hook_title": "🚨 ఒత్తిడికి తక్షణ పరిష్కారం!",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261211_141159.mp4",
+  "video_filename": "health_reel_20261211_141159.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796998350/instagram_automation/lhzzzfhxqkjuipmznshr.mp4",
+  "caption": "Feeling stressed or anxious? 🧘‍♂️ Try Box Breathing: 4 seconds Inhale, 4 seconds Hold, 4 seconds Exhale. This stimulates your vagus nerve and instantly reduces cortisol levels! ✨ Save this reel for when you need a quick calm reset.\n\n#MentalHealthTelugu #StressRelief #BreathingExercises #BoxBreathing #RelaxationTechniques #TeluguHealthTips #MindfulnessTelugu #WellnessJourney",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1796998349.png",
+  "poster_filename": "poster_1796998349.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796998351/instagram_automation/hvtu5mh0k04qte1zx5be.png",
+  "poster_caption": "Feeling overwhelmed? Your breath is the fastest remote control for your nervous system.\n\nHere is how to shift out of fight-or-flight in under 3 minutes:\n• Extend your exhales to trigger the vagus nerve\n• Use box breathing to quiet mental chatter\n• Apply the physiological sigh for instant stress relief\n\n📌 Save this guide for your daily mental health routine!\n\n#MentalHealth #StressRelief #VagusNerve #Mindfulness #Breathwork #NervousSystemRegulation #DailyWellness #WellnessScience #Arovia360",
+  "poster_headline": "HIJACK YOUR NERVOUS SYSTEM: THE 3-MINUTE RESET PROTOCOL",
   "scenes": [
     {
-      "telugu_speech": "శారీరకంగా బాగున్నా, తరచూ అలసటగా నీసంగా అనిపిస్తోందా?",
+      "telugu_speech": "మీకు ఎప్పుడైనా ఉన్నట్టుండి గుండె వేగం పెరిగి, తీవ్రమైన ఒత్తిడి లేదా ఆందోళన అనిపించిందా?",
       "subtitles": [
-        "శారీరకంగా బాగున్నా *అలసటగా* ఉందా?",
-        "మనసులోని *ఒత్తిడే* కారణం కావచ్చు!"
+        "ఉన్నట్టుండి *గుండె వేగం* పెరిగిందా?",
+        "తీవ్రమైన *ఒత్తిడి* అనిపిస్తోందా?"
       ],
-      "visual_query": "stressed woman",
-      "visual_concept": "A person sitting indoors, holding their head with a stressed and fatigued facial expression."
+      "visual_query": "anxious woman",
+      "visual_concept": "A person looking stressed and overwhelmed holding their forehead"
     },
     {
-      "telugu_speech": "మనం బాధలని భావోద్వేగాలని దాచిపెట్టినప్పుడు, శరీరంలో కార్టిసాల్ అనే స్ట్రెస్ హార్మోన్ విపరీతంగా పెరుగుతుంది.",
+      "telugu_speech": "ఒత్తిడిలో ఉన్నప్పుడు మనం తెలియకుండానే తక్కువ శ్వాస తీసుకుంటాం. దాంతో శరీరంలో ఆక్సిజన్ తగ్గి, కార్టిసాల్ పెరిగిపోతుంది.",
       "subtitles": [
-        "బాధలను *దాచిపెడితే*",
-        "*కార్టిసాల్* హార్మోన్ పెరుగుతుంది!"
+        "తక్కువ శ్వాసతో *ఆక్సిజన్ తగ్గి*,",
+        "*కార్టిసాల్ హార్మోన్* పెరిగిపోతుంది!"
       ],
-      "visual_query": "human brain organ",
-      "visual_concept": "Conceptual visualization of brain stress patterns and fast heartbeat pulses."
+      "visual_query": "human lungs",
+      "visual_concept": "Visualization of human lung movement and physiological stress response"
     },
     {
-      "telugu_speech": "దీనివల్ల జీర్ణక్రియ మందగించడం, సరిగ్గా నిద్రపట్టకపోవడం మరియు రోగనిరోధక శక్తి తగ్గిపోవడం జరుగుతుంది.",
+      "telugu_speech": "ఈ కార్టిసాల్ వల్ల రక్తనాళాలు బిగుసుకుపోయి, మనసు మరింత కంగారు పడుతుంది.",
       "subtitles": [
-        "జీర్ణక్రియ *మందగిస్తుంది*",
-        "*నిద్రలేమి* మరియు బలహీనత!"
+        "నరాలు తీవ్రంగా *బిగుసుకుపోయి*,",
+        "మైండ్ మరింత *ఆందోళన పడుతుంది*!"
       ],
-      "visual_query": "insomnia night",
-      "visual_concept": "A person struggling to sleep in bed at night, feeling restless and physically drained."
+      "visual_query": "blood flow",
+      "visual_concept": "Abstract view of brain signals and tension building up"
     },
     {
-      "telugu_speech": "మంచి నిద్ర మరియు పోషకాహారంతో పాటే, మానసిక ప్రశాంతత కూడా మన ఆరోగ్యాన్ని కాపాడుతుంది.",
+      "telugu_speech": "కానీ కేవలం నాలుగు సెకన్ల దీర్ఘ శ్వాస మన వేగస్ నాడిని ఉత్తేజపరిచి, సెకన్లలో మనస్సును ప్రశాంతపరుస్తుంది!",
       "subtitles": [
-        "పోషకాహారంతో పాటే...",
-        "*మానసిక ప్రశాంతత* చాలా అవసరం!"
+        "4 సెకన్ల *దీర్ఘ శ్వాస*,",
+        "*వేగస్ నాడిని* ప్రశాంతపరుస్తుంది!"
       ],
-      "visual_query": "peaceful nature",
-      "visual_concept": "A peaceful natural setting with sunlight filtering through green trees."
+      "visual_query": "deep breathing",
+      "visual_concept": "A person taking a deep, calm breath in a tranquil natural environment"
     },
     {
-      "telugu_speech": "రోజుకు ఐదు నిమిషాలు ధ్యానం చేయండి, మీ మనసులోని భావాలను డైరీలో రాసి తేలికపడండి.",
+      "telugu_speech": "రోజూ నాలుగు సెకన్లు పీల్చి, ఆపి, వదిలే బాక్స్ బ్రీథింగ్ చేయండి. ఈ రిల్ ను సేవ్ చేసి, షేర్ చేయండి!",
       "subtitles": [
-        "రోజుకు *5 నిమిషాలు* ధ్యానం చేయండి",
-        "మనసును *తేలిక పరుచుకోండి*",
-        "*మీ మనసుని ప్రేమగా చూసుకోండి | సేవ్ & షేర్ చేయండి*"
+        "*బాక్స్ బ్రీథింగ్* సాధన చేయండి,",
+        "ఆరోగ్యంగా ఉండండి *షేర్ చేయండి*!",
+        "*ప్రశాంతంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "meditation breathing",
-      "visual_concept": "A person practicing calm deep breathing in a warm sunny environment, followed by writing feelings in a journal."
+      "visual_query": "peaceful meditation",
+      "visual_concept": "A smiling person peacefully relaxing after practicing breathwork"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-10T14:27:25.383573"
+  "created_at": "2026-12-11T14:12:32.307805"
 }
