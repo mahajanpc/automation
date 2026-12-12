@@ -1,67 +1,67 @@
 {
-  "topic": "Breathing exercises for relaxation",
+  "topic": "How physical activity supports mental health",
   "category": "Mental health",
-  "hook": "Instant relaxation technique for stress and anxiety relief",
-  "hook_title": "🚨 ఒత్తిడికి తక్షణ పరిష్కారం!",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261211_141159.mp4",
-  "video_filename": "health_reel_20261211_141159.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1796998350/instagram_automation/lhzzzfhxqkjuipmznshr.mp4",
-  "caption": "Feeling stressed or anxious? 🧘‍♂️ Try Box Breathing: 4 seconds Inhale, 4 seconds Hold, 4 seconds Exhale. This stimulates your vagus nerve and instantly reduces cortisol levels! ✨ Save this reel for when you need a quick calm reset.\n\n#MentalHealthTelugu #StressRelief #BreathingExercises #BoxBreathing #RelaxationTechniques #TeluguHealthTips #MindfulnessTelugu #WellnessJourney",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1796998349.png",
-  "poster_filename": "poster_1796998349.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1796998351/instagram_automation/hvtu5mh0k04qte1zx5be.png",
-  "poster_caption": "Feeling overwhelmed? Your breath is the fastest remote control for your nervous system.\n\nHere is how to shift out of fight-or-flight in under 3 minutes:\n• Extend your exhales to trigger the vagus nerve\n• Use box breathing to quiet mental chatter\n• Apply the physiological sigh for instant stress relief\n\n📌 Save this guide for your daily mental health routine!\n\n#MentalHealth #StressRelief #VagusNerve #Mindfulness #Breathwork #NervousSystemRegulation #DailyWellness #WellnessScience #Arovia360",
-  "poster_headline": "HIJACK YOUR NERVOUS SYSTEM: THE 3-MINUTE RESET PROTOCOL",
+  "hook": "Feeling tired and stressed all day? A simple 20-minute walk can instantly change your brain chemistry and boost your mood.",
+  "hook_title": "🚨 రోజూ ఒత్తిడితో అల్లాడిపోతున్నారా?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261212_135139.mp4",
+  "video_filename": "health_reel_20261212_135139.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797083519/instagram_automation/esuib5nncyvmpaji57qa.mp4",
+  "caption": "Roju office lo or intlo okate chota kurchuni stress feel avtunara? 🛑 Ade pani ga kurchovadam valla mental health chala debba tintundi. Adi telusa? Kani chinna solution undi! Roju kevalam 20 minutes nadiste chalu, manam brain lo happy hormones release ayyi stress antha paripotundi. 🚶‍♀️✨ \n\nEe reel meeru evariki chappalanukuntunnaro vallaki share cheyandi!\n\n#MentalHealth #WalkingBenefits #TeluguHealthTips #StressRelief #FitnessMotivation #HealthyHabits #WellnessTelugu #ActiveLifestyle",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1797083518.png",
+  "poster_filename": "poster_1797083518.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797083520/instagram_automation/jhzhwztrd9zz0nymdn30.png",
+  "poster_caption": "🧠 Feeling chronically stressed, anxious, or mentally exhausted? The fix isn't just resting—it's moving.\n\nHere is how physical activity transforms your mental health from the inside out:\n\n• BDNF Brain Fertilizer: Cardio grows new brain cells and repairs neural circuits.\n• Cortisol Buffer: Movement flushes out trapped stress hormones.\n• GABA Anxiety Brake: Strength training quiets racing, anxious thoughts.\n\n📌 Save this guide for your daily mental health routine!\n\n#MentalHealth #BrainHealth #Neuroscience #StressRelief #AnxietyRelief #DailyWellness #FitnessScience #HealthyMind",
+  "poster_headline": "ANXIOUS OR BURNED OUT: THE BRAIN MOVEMENT CURE",
   "scenes": [
     {
-      "telugu_speech": "మీకు ఎప్పుడైనా ఉన్నట్టుండి గుండె వేగం పెరిగి, తీవ్రమైన ఒత్తిడి లేదా ఆందోళన అనిపించిందా?",
+      "telugu_speech": "రోజూ ఉదయం లేవగానే విపరీతమైన *ఒత్తిడి* మరియు నీరసంగా అనిపిస్తోందా?",
       "subtitles": [
-        "ఉన్నట్టుండి *గుండె వేగం* పెరిగిందా?",
-        "తీవ్రమైన *ఒత్తిడి* అనిపిస్తోందా?"
+        "రోజూ ఉదయం *ఒత్తిడి*",
+        "విపరీతమైన *నీరసంగా* ఉందా?"
       ],
-      "visual_query": "anxious woman",
-      "visual_concept": "A person looking stressed and overwhelmed holding their forehead"
+      "visual_query": "stressed person",
+      "visual_concept": "A young person feeling tired and stressed sitting on the bed in the morning."
     },
     {
-      "telugu_speech": "ఒత్తిడిలో ఉన్నప్పుడు మనం తెలియకుండానే తక్కువ శ్వాస తీసుకుంటాం. దాంతో శరీరంలో ఆక్సిజన్ తగ్గి, కార్టిసాల్ పెరిగిపోతుంది.",
+      "telugu_speech": "అసలు కారణం రోజూ ఒకే చోట కూర్చోవడం వల్ల *మెదడుకు* అందవలసిన ఆక్సిజన్ అందకపోవడమే.",
       "subtitles": [
-        "తక్కువ శ్వాసతో *ఆక్సిజన్ తగ్గి*,",
-        "*కార్టిసాల్ హార్మోన్* పెరిగిపోతుంది!"
+        "రోజూ ఒకే చోట *కూర్చోవడం*",
+        "*మెదడుకు* ఆక్సిజన్ అందదు"
       ],
-      "visual_query": "human lungs",
-      "visual_concept": "Visualization of human lung movement and physiological stress response"
+      "visual_query": "sitting at desk",
+      "visual_concept": "Close up of someone sitting too long in front of a laptop looking exhausted."
     },
     {
-      "telugu_speech": "ఈ కార్టిసాల్ వల్ల రక్తనాళాలు బిగుసుకుపోయి, మనసు మరింత కంగారు పడుతుంది.",
+      "telugu_speech": "కానీ మీరు కేవలం ఇరవి నిమిషాలు నడిస్తే మీ మెదడులో *హ్యాపీ హార్మోన్స్* విడుదలవుతాయి.",
       "subtitles": [
-        "నరాలు తీవ్రంగా *బిగుసుకుపోయి*,",
-        "మైండ్ మరింత *ఆందోళన పడుతుంది*!"
+        "ఇరవి నిమిషాలు *నడిస్తే*",
+        "మెదడులో *హ్యాపీ హార్మోన్స్*"
       ],
-      "visual_query": "blood flow",
-      "visual_concept": "Abstract view of brain signals and tension building up"
+      "visual_query": "walking outdoors",
+      "visual_concept": "A person walking energetically in a green park with a fresh happy expression."
     },
     {
-      "telugu_speech": "కానీ కేవలం నాలుగు సెకన్ల దీర్ఘ శ్వాస మన వేగస్ నాడిని ఉత్తేజపరిచి, సెకన్లలో మనస్సును ప్రశాంతపరుస్తుంది!",
+      "telugu_speech": "ఈ చిన్న *శారీరక శ్రమ* మీ మూడ్‌ని మార్చేసి డిప్రెషన్‌ని ఇట్టే దూరం చేస్తుంది.",
       "subtitles": [
-        "4 సెకన్ల *దీర్ఘ శ్వాస*,",
-        "*వేగస్ నాడిని* ప్రశాంతపరుస్తుంది!"
+        "ఈ చిన్న *శారీరక శ్రమ*",
+        "డిప్రెషన్‌ని *దూరం చేస్తుంది*"
       ],
-      "visual_query": "deep breathing",
-      "visual_concept": "A person taking a deep, calm breath in a tranquil natural environment"
+      "visual_query": "brain neurons",
+      "visual_concept": "Bright visual representation of energy flowing through the body and brain."
     },
     {
-      "telugu_speech": "రోజూ నాలుగు సెకన్లు పీల్చి, ఆపి, వదిలే బాక్స్ బ్రీథింగ్ చేయండి. ఈ రిల్ ను సేవ్ చేసి, షేర్ చేయండి!",
+      "telugu_speech": "ఇప్పుడే మీ షూస్ వేసుకోండి, రోజూ కాసేపు నడిచి *ఆరోగ్యంగా* ఉండండి!",
       "subtitles": [
-        "*బాక్స్ బ్రీథింగ్* సాధన చేయండి,",
-        "ఆరోగ్యంగా ఉండండి *షేర్ చేయండి*!",
-        "*ప్రశాంతంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
+        "ఇప్పుడే షూస్ వేసుకోండి",
+        "రోజూ నడిచి *ఆరోగ్యంగా* ఉండండి",
+        "*రోజూ నడవండి | మీ స్నేహితులతో షేర్ చేయండి*"
       ],
-      "visual_query": "peaceful meditation",
-      "visual_concept": "A smiling person peacefully relaxing after practicing breathwork"
+      "visual_query": "running shoes",
+      "visual_concept": "Person tying running shoes cheerfully ready to step outside for a walk."
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-11T14:12:32.307805"
+  "created_at": "2026-12-12T13:52:01.261769"
 }
