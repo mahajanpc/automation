@@ -1,67 +1,67 @@
 {
-  "topic": "How physical activity supports mental health",
+  "topic": "Social media and mental wellbeing",
   "category": "Mental health",
-  "hook": "Feeling tired and stressed all day? A simple 20-minute walk can instantly change your brain chemistry and boost your mood.",
-  "hook_title": "🚨 రోజూ ఒత్తిడితో అల్లాడిపోతున్నారా?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261212_135139.mp4",
-  "video_filename": "health_reel_20261212_135139.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797083519/instagram_automation/esuib5nncyvmpaji57qa.mp4",
-  "caption": "Roju office lo or intlo okate chota kurchuni stress feel avtunara? 🛑 Ade pani ga kurchovadam valla mental health chala debba tintundi. Adi telusa? Kani chinna solution undi! Roju kevalam 20 minutes nadiste chalu, manam brain lo happy hormones release ayyi stress antha paripotundi. 🚶‍♀️✨ \n\nEe reel meeru evariki chappalanukuntunnaro vallaki share cheyandi!\n\n#MentalHealth #WalkingBenefits #TeluguHealthTips #StressRelief #FitnessMotivation #HealthyHabits #WellnessTelugu #ActiveLifestyle",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1797083518.png",
-  "poster_filename": "poster_1797083518.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797083520/instagram_automation/jhzhwztrd9zz0nymdn30.png",
-  "poster_caption": "🧠 Feeling chronically stressed, anxious, or mentally exhausted? The fix isn't just resting—it's moving.\n\nHere is how physical activity transforms your mental health from the inside out:\n\n• BDNF Brain Fertilizer: Cardio grows new brain cells and repairs neural circuits.\n• Cortisol Buffer: Movement flushes out trapped stress hormones.\n• GABA Anxiety Brake: Strength training quiets racing, anxious thoughts.\n\n📌 Save this guide for your daily mental health routine!\n\n#MentalHealth #BrainHealth #Neuroscience #StressRelief #AnxietyRelief #DailyWellness #FitnessScience #HealthyMind",
-  "poster_headline": "ANXIOUS OR BURNED OUT: THE BRAIN MOVEMENT CURE",
+  "hook": "Are you scrolling on your phone till late at night? Your brain is paying the price.",
+  "hook_title": "🚨 సోషల్ మీడియా మరియు మీ మనసు!",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261213_135515.mp4",
+  "video_filename": "health_reel_20261213_135515.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797170144/instagram_automation/gcusgcfxbdv7qip20nss.mp4",
+  "caption": "Roju ratri phone mundu pettukuni padukune alavata? Idi meeru chudalsina video! Social media manasika arogyam meeda ela prabhavam chupistundo telusukondi. Digital detox chala mukhyam. Ee reel mee friends and family ki share chesi vallaki kuda teliyajeyandi! 🌿✨\n\n#MentalHealthTelugu #SocialMediaWellness #DigitalDetox #MentalWellbeing #HealthyMind #TeluguHealthTips #SelfCareTelugu #MindfulLiving",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1797170142.png",
+  "poster_filename": "poster_1797170142.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797170145/instagram_automation/hdn2b081zrhdbdyusjgi.png",
+  "poster_caption": "Is your phone secretly draining your mental energy? \n\nHere is what happens when you scroll mindlessly:\n• Random notifications trigger addictive dopamine spikes\n• Task-switching destroys your deep focus capacity\n• Highlight reels trigger chronic comparison and stress\n\n📌 Save this guide for your daily health routine!\n\n#MentalHealth #DigitalDetox #DopamineFast #Focus #BrainHealth #Mindfulness #WellnessScience #Arovia360",
+  "poster_headline": "THE DOAMINE TRAP: DIGITAL DETOX BLUEPRINT",
   "scenes": [
     {
-      "telugu_speech": "రోజూ ఉదయం లేవగానే విపరీతమైన *ఒత్తిడి* మరియు నీరసంగా అనిపిస్తోందా?",
+      "telugu_speech": "రోజంతా ఫోన్ చూస్తూ రాత్రి పడుకునే ముందు గంటల తరబడి రీల్స్ స్క్రోల్ చేస్తున్నారా?",
       "subtitles": [
-        "రోజూ ఉదయం *ఒత్తిడి*",
-        "విపరీతమైన *నీరసంగా* ఉందా?"
+        "రోజంతా *ఫోన్ చూస్తూ*",
+        "గంటల తరబడి *రీల్స్ స్క్రోల్*"
       ],
-      "visual_query": "stressed person",
-      "visual_concept": "A young person feeling tired and stressed sitting on the bed in the morning."
+      "visual_query": "person scrolling phone",
+      "visual_concept": "A person looking at their smartphone screen in a dark room late at night."
     },
     {
-      "telugu_speech": "అసలు కారణం రోజూ ఒకే చోట కూర్చోవడం వల్ల *మెదడుకు* అందవలసిన ఆక్సిజన్ అందకపోవడమే.",
+      "telugu_speech": "ఇలా చేయడం వల్ల మీ మెదడులో డోపమైన్ హార్మోన్ అధికంగా విడుదలై, మెదడు ఎప్పటికీ విశ్రాంతి తీసుకోలేదు.",
       "subtitles": [
-        "రోజూ ఒకే చోట *కూర్చోవడం*",
-        "*మెదడుకు* ఆక్సిజన్ అందదు"
+        "మెదడులో *డోపమైన్ హార్మోన్*",
+        "ఎప్పటికీ *విశ్రాంతి లేదు*"
       ],
-      "visual_query": "sitting at desk",
-      "visual_concept": "Close up of someone sitting too long in front of a laptop looking exhausted."
+      "visual_query": "human brain anatomy",
+      "visual_concept": "Abstract 3D animation of brain activity and firing neurons."
     },
     {
-      "telugu_speech": "కానీ మీరు కేవలం ఇరవి నిమిషాలు నడిస్తే మీ మెదడులో *హ్యాపీ హార్మోన్స్* విడుదలవుతాయి.",
+      "telugu_speech": "దీనివల్ల నిద్రలేమి సమస్య పెరుగుతుంది, ఆలోచనలు చెల్లాచెదురై మానసిక ఒత్తిడి తీవ్రమవుతుంది.",
       "subtitles": [
-        "ఇరవి నిమిషాలు *నడిస్తే*",
-        "మెదడులో *హ్యాపీ హార్మోన్స్*"
+        "నిద్రలేమి *సమస్య పెరుగుతుంది*",
+        "మానసిక *ఒత్తిడి తీవ్రమవుతుంది*"
       ],
-      "visual_query": "walking outdoors",
-      "visual_concept": "A person walking energetically in a green park with a fresh happy expression."
+      "visual_query": "tired person headache",
+      "visual_concept": "A person holding their head in stress and exhaustion, sitting on a bed."
     },
     {
-      "telugu_speech": "ఈ చిన్న *శారీరక శ్రమ* మీ మూడ్‌ని మార్చేసి డిప్రెషన్‌ని ఇట్టే దూరం చేస్తుంది.",
+      "telugu_speech": "తెలుసా? సోషల్ మీడియాలో ఇతరుల జీవితాలతో మన జీవితాన్ని పోల్చుకోవడం వల్ల ఆత్మవిశ్వాసం కోల్పోతాము.",
       "subtitles": [
-        "ఈ చిన్న *శారీరక శ్రమ*",
-        "డిప్రెషన్‌ని *దూరం చేస్తుంది*"
+        "ఇతరుల జీవితాలతో *పోలిక*",
+        "ఆత్మవిశ్వాసం *కోల్పోతాము*"
       ],
-      "visual_query": "brain neurons",
-      "visual_concept": "Bright visual representation of energy flowing through the body and brain."
+      "visual_query": "sad person looking down",
+      "visual_concept": "A person looking unhappily at a smartphone screen, feeling low."
     },
     {
-      "telugu_speech": "ఇప్పుడే మీ షూస్ వేసుకోండి, రోజూ కాసేపు నడిచి *ఆరోగ్యంగా* ఉండండి!",
+      "telugu_speech": "ఈరోజు నుంచే పడుకునే గంట ముందు ఫోన్ దూరం పెట్టండి. ప్రశాంతమైన నిద్రను సొంతం చేసుకోండి!",
       "subtitles": [
-        "ఇప్పుడే షూస్ వేసుకోండి",
-        "రోజూ నడిచి *ఆరోగ్యంగా* ఉండండి",
-        "*రోజూ నడవండి | మీ స్నేహితులతో షేర్ చేయండి*"
+        "పనికి ముందు *ఫోన్ దూరం*",
+        "ప్రశాంతమైన *నిద్ర సొంతం*",
+        "*ప్రశాంతంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "running shoes",
-      "visual_concept": "Person tying running shoes cheerfully ready to step outside for a walk."
+      "visual_query": "peaceful sleep bed",
+      "visual_concept": "A peaceful bedroom setting with a person sleeping calmly without any phone nearby."
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-12T13:52:01.261769"
+  "created_at": "2026-12-13T13:55:46.135856"
 }
