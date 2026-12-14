@@ -1,67 +1,72 @@
 {
-  "topic": "Social media and mental wellbeing",
+  "topic": "Importance of social connections",
   "category": "Mental health",
-  "hook": "Are you scrolling on your phone till late at night? Your brain is paying the price.",
-  "hook_title": "🚨 సోషల్ మీడియా మరియు మీ మనసు!",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261213_135515.mp4",
-  "video_filename": "health_reel_20261213_135515.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797170144/instagram_automation/gcusgcfxbdv7qip20nss.mp4",
-  "caption": "Roju ratri phone mundu pettukuni padukune alavata? Idi meeru chudalsina video! Social media manasika arogyam meeda ela prabhavam chupistundo telusukondi. Digital detox chala mukhyam. Ee reel mee friends and family ki share chesi vallaki kuda teliyajeyandi! 🌿✨\n\n#MentalHealthTelugu #SocialMediaWellness #DigitalDetox #MentalWellbeing #HealthyMind #TeluguHealthTips #SelfCareTelugu #MindfulLiving",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1797170142.png",
-  "poster_filename": "poster_1797170142.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797170145/instagram_automation/hdn2b081zrhdbdyusjgi.png",
-  "poster_caption": "Is your phone secretly draining your mental energy? \n\nHere is what happens when you scroll mindlessly:\n• Random notifications trigger addictive dopamine spikes\n• Task-switching destroys your deep focus capacity\n• Highlight reels trigger chronic comparison and stress\n\n📌 Save this guide for your daily health routine!\n\n#MentalHealth #DigitalDetox #DopamineFast #Focus #BrainHealth #Mindfulness #WellnessScience #Arovia360",
-  "poster_headline": "THE DOAMINE TRAP: DIGITAL DETOX BLUEPRINT",
+  "hook": "Importance of social connections gurinchi doctors cheppe real facts!",
+  "hook_title": "🌿 Importance of social connections: ముఖ్యమైన విషయాలు",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261214_142745.mp4",
+  "video_filename": "health_reel_20261214_142745.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797258491/instagram_automation/dtwkapb7j2no1u5jp4lr.mp4",
+  "caption": "🌿 Importance of social connections గురించి తెలుసుకోవాల్సిన ముఖ్యమైన హెల్త్ టిప్స్:\n\nఆరోగ్యమే మహాభాగ్యం! చిన్న చిన్న ఆరోగ్యకరమైన అలవాట్లతో మీ ఆరోగ్యాన్ని పదిలంగా కాపాడుకోండి.\n\nKey takeaways:\n1. Follow balanced nutrition daily.\n2. Drink enough clean water.\n3. Consult doctor for personalized health advice.\n\n#TeluguHealth #HealthTips #Arogyam #HealthyLiving #DoctorAdvice #NutritionTips",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1797258489.png",
+  "poster_filename": "poster_1797258489.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797258492/instagram_automation/yldberiwpylfv3fpo2bx.png",
+  "poster_caption": "⚡ Importance of social connections | Essential Daily Wellness Guide\n\nSave this checklist to keep your routine on track! 📌\n\n#Arovia360 #DailyHealth #NutritionTips #WellnessRoutine #HealthyHabits",
+  "poster_headline": "THE SCIENCE OF IMPORTANCE OF SOCIAL CONNECTIONS: DAILY WELLNESS PROTOCOL",
   "scenes": [
     {
-      "telugu_speech": "రోజంతా ఫోన్ చూస్తూ రాత్రి పడుకునే ముందు గంటల తరబడి రీల్స్ స్క్రోల్ చేస్తున్నారా?",
+      "telugu_speech": "రోజూ ఉదయాన్నే Importance of social connections గురించి తెలుసుకోవడం మనందరికీ ఎంతో అవసరం.",
       "subtitles": [
-        "రోజంతా *ఫోన్ చూస్తూ*",
-        "గంటల తరబడి *రీల్స్ స్క్రోల్*"
+        "*Importance of social connections* నిజాలు!",
+        "రోజూ ఉదయాన్నే *ముఖ్యమైన టిప్*",
+        "మీ బాడీ ఆరోగ్యం కోసం!"
       ],
-      "visual_query": "person scrolling phone",
-      "visual_concept": "A person looking at their smartphone screen in a dark room late at night."
+      "visual_query": "healthy nutrition food",
+      "visual_concept": "Fresh vibrant healthy food on table"
     },
     {
-      "telugu_speech": "ఇలా చేయడం వల్ల మీ మెదడులో డోపమైన్ హార్మోన్ అధికంగా విడుదలై, మెదడు ఎప్పటికీ విశ్రాంతి తీసుకోలేదు.",
+      "telugu_speech": "మనం తీసుకునే ఆహారమే మన శరీరానికి ఔషధం లాగా పని చేస్తుంది.",
       "subtitles": [
-        "మెదడులో *డోపమైన్ హార్మోన్*",
-        "ఎప్పటికీ *విశ్రాంతి లేదు*"
+        "ఆహారమే *శరీరానికి ఔషధం*!",
+        "సరైన ఆహారం *సహజ రక్షణ*",
+        "శరీరానికి అమృతం లాంటిది"
       ],
-      "visual_query": "human brain anatomy",
-      "visual_concept": "Abstract 3D animation of brain activity and firing neurons."
+      "visual_query": "vegetables fresh salad",
+      "visual_concept": "Close up of fresh healthy salad preparation"
     },
     {
-      "telugu_speech": "దీనివల్ల నిద్రలేమి సమస్య పెరుగుతుంది, ఆలోచనలు చెల్లాచెదురై మానసిక ఒత్తిడి తీవ్రమవుతుంది.",
+      "telugu_speech": "నియమబద్ధమైన అలవాట్లు పాటిస్తే రోగనిరోధక శక్తి రెట్టింపు అవుతుంది.",
       "subtitles": [
-        "నిద్రలేమి *సమస్య పెరుగుతుంది*",
-        "మానసిక *ఒత్తిడి తీవ్రమవుతుంది*"
+        "మంచి అలవాట్లు *ఇమ్యూనిటీ బూస్ట్*",
+        "యాక్టివ్ ఎనర్జీ *డబుల్ పవర్*",
+        "రోజూ క్రమం తప్పకుండా"
       ],
-      "visual_query": "tired person headache",
-      "visual_concept": "A person holding their head in stress and exhaustion, sitting on a bed."
+      "visual_query": "fitness exercise wellness",
+      "visual_concept": "Morning fitness and active movement"
     },
     {
-      "telugu_speech": "తెలుసా? సోషల్ మీడియాలో ఇతరుల జీవితాలతో మన జీవితాన్ని పోల్చుకోవడం వల్ల ఆత్మవిశ్వాసం కోల్పోతాము.",
+      "telugu_speech": "రోజూ తగినంత నీరు తాగడం వల్ల శరీరం లోపల టాక్సిన్స్ తొలగిపోతాయి.",
       "subtitles": [
-        "ఇతరుల జీవితాలతో *పోలిక*",
-        "ఆత్మవిశ్వాసం *కోల్పోతాము*"
+        "రోజూ *తగినంత నీరు*",
+        "శరీరంలోని *టాక్సిన్స్ అవుట్*",
+        "సహజమైన ఎనర్జీ రికవరీ"
       ],
-      "visual_query": "sad person looking down",
-      "visual_concept": "A person looking unhappily at a smartphone screen, feeling low."
+      "visual_query": "drinking clean water glass",
+      "visual_concept": "Pouring and drinking fresh clear water"
     },
     {
-      "telugu_speech": "ఈరోజు నుంచే పడుకునే గంట ముందు ఫోన్ దూరం పెట్టండి. ప్రశాంతమైన నిద్రను సొంతం చేసుకోండి!",
+      "telugu_speech": "ఆరోగ్యమే మహాభాగ్యం! ఈ ఉపయోగకరమైన విషయాన్ని మీ స్నేహితులకు షేర్ చేయండి.",
       "subtitles": [
-        "పనికి ముందు *ఫోన్ దూరం*",
-        "ప్రశాంతమైన *నిద్ర సొంతం*",
-        "*ప్రశాంతంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
+        "*ఆరోగ్యమే మహాభాగ్యం*!",
+        "ఈరోజే ప్రారంభించండి *హెల్తీ హ్యాబిట్*",
+        "ఫ్రెండ్స్ కు *షేర్ చేయండి* ✨",
+        "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "peaceful sleep bed",
-      "visual_concept": "A peaceful bedroom setting with a person sleeping calmly without any phone nearby."
+      "visual_query": "doctor consultation health",
+      "visual_concept": "Doctor smiling consultation and healthy lifestyle"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-13T13:55:46.135856"
+  "created_at": "2026-12-14T14:28:13.390540"
 }
