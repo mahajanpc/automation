@@ -1,72 +1,67 @@
 {
-  "topic": "Importance of social connections",
+  "topic": "Understanding depression",
   "category": "Mental health",
-  "hook": "Importance of social connections gurinchi doctors cheppe real facts!",
-  "hook_title": "🌿 Importance of social connections: ముఖ్యమైన విషయాలు",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261214_142745.mp4",
-  "video_filename": "health_reel_20261214_142745.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797258491/instagram_automation/dtwkapb7j2no1u5jp4lr.mp4",
-  "caption": "🌿 Importance of social connections గురించి తెలుసుకోవాల్సిన ముఖ్యమైన హెల్త్ టిప్స్:\n\nఆరోగ్యమే మహాభాగ్యం! చిన్న చిన్న ఆరోగ్యకరమైన అలవాట్లతో మీ ఆరోగ్యాన్ని పదిలంగా కాపాడుకోండి.\n\nKey takeaways:\n1. Follow balanced nutrition daily.\n2. Drink enough clean water.\n3. Consult doctor for personalized health advice.\n\n#TeluguHealth #HealthTips #Arogyam #HealthyLiving #DoctorAdvice #NutritionTips",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1797258489.png",
-  "poster_filename": "poster_1797258489.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797258492/instagram_automation/yldberiwpylfv3fpo2bx.png",
-  "poster_caption": "⚡ Importance of social connections | Essential Daily Wellness Guide\n\nSave this checklist to keep your routine on track! 📌\n\n#Arovia360 #DailyHealth #NutritionTips #WellnessRoutine #HealthyHabits",
-  "poster_headline": "THE SCIENCE OF IMPORTANCE OF SOCIAL CONNECTIONS: DAILY WELLNESS PROTOCOL",
+  "hook": "Feeling constantly low without reason? Understand how depression actually affects your brain.",
+  "hook_title": "🚨 డిప్రెషన్ వెనుక దాగి ఉన్న అసలు నిజం!",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261216_060501.mp4",
+  "video_filename": "health_reel_20261216_060501.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797401130/instagram_automation/gjixdzbj3fifpwqlrrz7.mp4",
+  "caption": "Meeku epudaina anni unna edho badha ga anipinchindha? Depression anedhi mental weakness kadhu, adhi brain neuro-transmitters imbalance valla vasthundhi. Early identification and right support can change lives! Share this with someone who needs to hear this today ❤️\n\n#mentalhealth #depressionawareness #teluguhealthtips #mentalwellness #healthytips #mindset #telugureels #wellness",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1797401127.png",
+  "poster_filename": "poster_1797401127.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797401132/instagram_automation/tysjbr13afjwrdzwmiuz.png",
+  "poster_caption": "Depression is often viewed as just a psychological hurdle, but modern neuroscience proves it's deeply rooted in our biology.\n\nHere are 3 biological triggers you need to know:\n🔥 Brain Inflammation: Immune signals block key neurotransmitters.\n🦠 Gut-Brain Axis: A damaged microbiome cuts off your serotonin supply.\n⚡ Dopamine Burnout: Overstimulation desensitizes your brain's reward pathways.\n\n📌 Save this guide for your daily mental health routine!\n\n#MentalHealthAwareness #BrainScience #Neurobiology #DepressionSupport #GutBrainAxis #MentalWellness #HealthEducation #Arovia360",
+  "poster_headline": "WHY DEPRESSION IS NOT ALL IN YOUR HEAD: THE NEURO-INFLAMMATION TRAP",
   "scenes": [
     {
-      "telugu_speech": "రోజూ ఉదయాన్నే Importance of social connections గురించి తెలుసుకోవడం మనందరికీ ఎంతో అవసరం.",
+      "telugu_speech": "అన్నీ బాగానే ఉన్నా, మనసులో నిరంతరం తెలియని శూన్యం అనిపిస్తోందా?",
       "subtitles": [
-        "*Importance of social connections* నిజాలు!",
-        "రోజూ ఉదయాన్నే *ముఖ్యమైన టిప్*",
-        "మీ బాడీ ఆరోగ్యం కోసం!"
+        "మనసులో నిరంతరం *తెలియని శూన్యం*?",
+        "ఎప్పుడూ *నీరసంగా* అనిపిస్తోందా?"
       ],
-      "visual_query": "healthy nutrition food",
-      "visual_concept": "Fresh vibrant healthy food on table"
+      "visual_query": "sad person",
+      "visual_concept": "A person sitting near a window looking thoughtful and quiet"
     },
     {
-      "telugu_speech": "మనం తీసుకునే ఆహారమే మన శరీరానికి ఔషధం లాగా పని చేస్తుంది.",
+      "telugu_speech": "ఇది కేవలం మానసిక బలహీనత కాదండి! మన మెదడులోని రసాయనాల అసమతుల్యత.",
       "subtitles": [
-        "ఆహారమే *శరీరానికి ఔషధం*!",
-        "సరైన ఆహారం *సహజ రక్షణ*",
-        "శరీరానికి అమృతం లాంటిది"
+        "ఇది *మానసిక బలహీనత* కాదు!",
+        "మెదడులో *రసాయనాల అసమతుల్యత*"
       ],
-      "visual_query": "vegetables fresh salad",
-      "visual_concept": "Close up of fresh healthy salad preparation"
+      "visual_query": "human brain",
+      "visual_concept": "Visual representing human brain and neural pathways"
     },
     {
-      "telugu_speech": "నియమబద్ధమైన అలవాట్లు పాటిస్తే రోగనిరోధక శక్తి రెట్టింపు అవుతుంది.",
+      "telugu_speech": "సెరోటోనిన్ తగ్గడం వల్ల నిద్రలేమి, ఆకలి మందగించడం, తీవ్రమైన ఒత్తిడి పెరుగుతాయి.",
       "subtitles": [
-        "మంచి అలవాట్లు *ఇమ్యూనిటీ బూస్ట్*",
-        "యాక్టివ్ ఎనర్జీ *డబుల్ పవర్*",
-        "రోజూ క్రమం తప్పకుండా"
+        "*సెరోటోనిన్* తగ్గడం వల్ల",
+        "నిద్రలేమి మరియు *తీవ్రమైన ఒత్తిడి*"
       ],
-      "visual_query": "fitness exercise wellness",
-      "visual_concept": "Morning fitness and active movement"
+      "visual_query": "insomnia bedroom",
+      "visual_concept": "A person unable to sleep looking at clock in dim room"
     },
     {
-      "telugu_speech": "రోజూ తగినంత నీరు తాగడం వల్ల శరీరం లోపల టాక్సిన్స్ తొలగిపోతాయి.",
+      "telugu_speech": "డిప్రెషన్ అనేది జ్వరం లాంటి ఒక నిజమైన శారీరక వ్యాధి. సర్దుకుంటుందిలే అని వదిలేయకండి.",
       "subtitles": [
-        "రోజూ *తగినంత నీరు*",
-        "శరీరంలోని *టాక్సిన్స్ అవుట్*",
-        "సహజమైన ఎనర్జీ రికవరీ"
+        "డిప్రెషన్ ఒక *నిజమైన శారీరక వ్యాధి*",
+        "*సర్దుకుంటుందిలే* అని వదిలేయకండి"
       ],
-      "visual_query": "drinking clean water glass",
-      "visual_concept": "Pouring and drinking fresh clear water"
+      "visual_query": "doctor consultation",
+      "visual_concept": "A supportive medical expert explaining health concepts gently"
     },
     {
-      "telugu_speech": "ఆరోగ్యమే మహాభాగ్యం! ఈ ఉపయోగకరమైన విషయాన్ని మీ స్నేహితులకు షేర్ చేయండి.",
+      "telugu_speech": "ప్రతిరోజూ కొద్దిసేపు ఎండలో నడవడం, థెరపిస్ట్ సలహా తీసుకోవడం వల్ల కొత్త జీవితం పొందవచ్చు!",
       "subtitles": [
-        "*ఆరోగ్యమే మహాభాగ్యం*!",
-        "ఈరోజే ప్రారంభించండి *హెల్తీ హ్యాబిట్*",
-        "ఫ్రెండ్స్ కు *షేర్ చేయండి* ✨",
-        "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
+        "రోజూ కొద్దిసేపు *ఎండలో నడవండి*",
+        "వైద్యుని సలహాతో *కొత్త జీవితం* పొందండి",
+        "*మానసిక ఆరోగ్యాన్ని రక్షించుకోండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "doctor consultation health",
-      "visual_concept": "Doctor smiling consultation and healthy lifestyle"
+      "visual_query": "walking sunlight",
+      "visual_concept": "Person walking happily in bright morning sunlight"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-14T14:28:13.390540"
+  "created_at": "2026-12-16T06:05:33.215164"
 }
