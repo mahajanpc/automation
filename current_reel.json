@@ -1,67 +1,67 @@
 {
-  "topic": "Understanding depression",
+  "topic": "When to seek mental health support",
   "category": "Mental health",
-  "hook": "Feeling constantly low without reason? Understand how depression actually affects your brain.",
-  "hook_title": "🚨 డిప్రెషన్ వెనుక దాగి ఉన్న అసలు నిజం!",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261216_060501.mp4",
-  "video_filename": "health_reel_20261216_060501.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797401130/instagram_automation/gjixdzbj3fifpwqlrrz7.mp4",
-  "caption": "Meeku epudaina anni unna edho badha ga anipinchindha? Depression anedhi mental weakness kadhu, adhi brain neuro-transmitters imbalance valla vasthundhi. Early identification and right support can change lives! Share this with someone who needs to hear this today ❤️\n\n#mentalhealth #depressionawareness #teluguhealthtips #mentalwellness #healthytips #mindset #telugureels #wellness",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1797401127.png",
-  "poster_filename": "poster_1797401127.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797401132/instagram_automation/tysjbr13afjwrdzwmiuz.png",
-  "poster_caption": "Depression is often viewed as just a psychological hurdle, but modern neuroscience proves it's deeply rooted in our biology.\n\nHere are 3 biological triggers you need to know:\n🔥 Brain Inflammation: Immune signals block key neurotransmitters.\n🦠 Gut-Brain Axis: A damaged microbiome cuts off your serotonin supply.\n⚡ Dopamine Burnout: Overstimulation desensitizes your brain's reward pathways.\n\n📌 Save this guide for your daily mental health routine!\n\n#MentalHealthAwareness #BrainScience #Neurobiology #DepressionSupport #GutBrainAxis #MentalWellness #HealthEducation #Arovia360",
-  "poster_headline": "WHY DEPRESSION IS NOT ALL IN YOUR HEAD: THE NEURO-INFLAMMATION TRAP",
+  "hook": "When is it actually time to seek professional mental health support?",
+  "hook_title": "🚨 మానసిక ఆరోగ్యం: ఎప్పుడు డాక్టర్‌ను కలవాలి?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261216_211949.mp4",
+  "video_filename": "health_reel_20261216_211949.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797456009/instagram_automation/jdpwtaefznaq9plxbbfz.mp4",
+  "caption": "Manasika arogyam chala mukhyam! Rojuware jeevithamlo alasyam lekunda eppudu thagunna sahayam koralo telusukondi. Sahayam adagadam durbalata kadu, goppa balam! Share this with someone who needs to hear this today. 💙\n\n#MentalHealthTelugu #AnxietySupport #TherapyMatters #EmotionalWellbeing #SelfCareTelugu #MentalHealthAwareness #TeluguReels #MindfulLiving",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1797456008.png",
+  "poster_filename": "poster_1797456008.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797456010/instagram_automation/kwlsgppyrbuttm9vhzud.png",
+  "poster_caption": "Navigating tough times alone isn't a badge of honor—sometimes the bravest thing you can do is ask for an outside perspective.\n\nHere is when everyday stress crosses the line into clinical support:\n• Daily life disruption impacting your job or relationships\n• Persistent anhedonia (the total loss of joy or interest)\n• Escalating reliance on unhealthy coping mechanisms like numbing or isolation\n\nYou don't have to wait for rock bottom to start healing.\n\n📌 Save this guide for your daily health routine!\n\n#MentalHealthSupport #TherapyWorks #EmotionalWellness #SelfCareMatters #MentalHealthAwareness #HealingJourney #MindfulLiving #Arovia360",
+  "poster_headline": "WHEN TO SEEK PROFESSIONAL HELP: THE MENTAL HEALTH BOUNDARY",
   "scenes": [
     {
-      "telugu_speech": "అన్నీ బాగానే ఉన్నా, మనసులో నిరంతరం తెలియని శూన్యం అనిపిస్తోందా?",
+      "telugu_speech": "రోజూ జరిగే చిన్న చిన్న అలసటలే మనసును నింపేస్తున్నాయా?",
       "subtitles": [
-        "మనసులో నిరంతరం *తెలియని శూన్యం*?",
-        "ఎప్పుడూ *నీరసంగా* అనిపిస్తోందా?"
+        "రోజూ జరిగే *చిన్న అలసటలే*",
+        "మనసును పూర్తిగా *నింపేస్తున్నాయా*?"
       ],
-      "visual_query": "sad person",
-      "visual_concept": "A person sitting near a window looking thoughtful and quiet"
+      "visual_query": "stressed person",
+      "visual_concept": "A person looking thoughtful and stressed near a window"
     },
     {
-      "telugu_speech": "ఇది కేవలం మానసిక బలహీనత కాదండి! మన మెదడులోని రసాయనాల అసమతుల్యత.",
+      "telugu_speech": "ఈ భారం కేవలం మూడ్ స్వింగ్ కాదు, లోపల జరుగుతున్న మానసిక పోరాటం.",
       "subtitles": [
-        "ఇది *మానసిక బలహీనత* కాదు!",
-        "మెదడులో *రసాయనాల అసమతుల్యత*"
+        "ఇది కేవలం *మూడ్ స్వింగ్* కాదు",
+        "లోపల జరుగుతున్న *మానసిక పోరాటం*"
       ],
-      "visual_query": "human brain",
-      "visual_concept": "Visual representing human brain and neural pathways"
+      "visual_query": "mental pressure",
+      "visual_concept": "Close up of hands holding head in stress"
     },
     {
-      "telugu_speech": "సెరోటోనిన్ తగ్గడం వల్ల నిద్రలేమి, ఆకలి మందగించడం, తీవ్రమైన ఒత్తిడి పెరుగుతాయి.",
+      "telugu_speech": "నిద్రలేమి, ఒంటరితనం మీ రోజువారీ జీవితాన్ని ప్రభావితం చేస్తున్నాయా?",
       "subtitles": [
-        "*సెరోటోనిన్* తగ్గడం వల్ల",
-        "నిద్రలేమి మరియు *తీవ్రమైన ఒత్తిడి*"
+        "నిద్రలేమి మరియు *ఒంటరితనం*",
+        "జీవితాన్ని ఎలా *ప్రభావితం చేస్తున్నాయి*"
       ],
-      "visual_query": "insomnia bedroom",
-      "visual_concept": "A person unable to sleep looking at clock in dim room"
+      "visual_query": "insomnia night",
+      "visual_concept": "Person looking at phone in dark room unable to sleep"
     },
     {
-      "telugu_speech": "డిప్రెషన్ అనేది జ్వరం లాంటి ఒక నిజమైన శారీరక వ్యాధి. సర్దుకుంటుందిలే అని వదిలేయకండి.",
+      "telugu_speech": "శారీరక నొప్పుల్లాగే, మనసు నొప్పులకు కూడా వైద్య సహాయం అవసరం.",
       "subtitles": [
-        "డిప్రెషన్ ఒక *నిజమైన శారీరక వ్యాధి*",
-        "*సర్దుకుంటుందిలే* అని వదిలేయకండి"
+        "శారీరక నొప్పుల్లాగే *మనసు నొప్పులకు*",
+        "డాక్టర్ *సహాయం అవసరం*"
       ],
-      "visual_query": "doctor consultation",
-      "visual_concept": "A supportive medical expert explaining health concepts gently"
+      "visual_query": "therapy session",
+      "visual_concept": "Calm atmosphere in a therapist office or supportive talk"
     },
     {
-      "telugu_speech": "ప్రతిరోజూ కొద్దిసేపు ఎండలో నడవడం, థెరపిస్ట్ సలహా తీసుకోవడం వల్ల కొత్త జీవితం పొందవచ్చు!",
+      "telugu_speech": "సహాయం కోరడం బలహీనత కాదు, మీ బలానికి మొదటి అడుగు. ఈరోజే మాట్లాడండి.",
       "subtitles": [
-        "రోజూ కొద్దిసేపు *ఎండలో నడవండి*",
-        "వైద్యుని సలహాతో *కొత్త జీవితం* పొందండి",
-        "*మానసిక ఆరోగ్యాన్ని రక్షించుకోండి | సేవ్ & షేర్ చేయండి*"
+        "సహాయం కోరడం *బలహీనత కాదు*",
+        "మీ బలానికి *మొదటి అడుగు*",
+        "*మీ ఆరోగ్యం ముఖ్యం | సహాయం కోరడం ధైర్యం*"
       ],
-      "visual_query": "walking sunlight",
-      "visual_concept": "Person walking happily in bright morning sunlight"
+      "visual_query": "mental health support",
+      "visual_concept": "Smiling person feeling relieved and hopeful outdoors"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-16T06:05:33.215164"
+  "created_at": "2026-12-16T21:20:11.312759"
 }
