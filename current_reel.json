@@ -1,67 +1,67 @@
 {
-  "topic": "When to seek mental health support",
-  "category": "Mental health",
-  "hook": "When is it actually time to seek professional mental health support?",
-  "hook_title": "🚨 మానసిక ఆరోగ్యం: ఎప్పుడు డాక్టర్‌ను కలవాలి?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261216_211949.mp4",
-  "video_filename": "health_reel_20261216_211949.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797456009/instagram_automation/jdpwtaefznaq9plxbbfz.mp4",
-  "caption": "Manasika arogyam chala mukhyam! Rojuware jeevithamlo alasyam lekunda eppudu thagunna sahayam koralo telusukondi. Sahayam adagadam durbalata kadu, goppa balam! Share this with someone who needs to hear this today. 💙\n\n#MentalHealthTelugu #AnxietySupport #TherapyMatters #EmotionalWellbeing #SelfCareTelugu #MentalHealthAwareness #TeluguReels #MindfulLiving",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1797456008.png",
-  "poster_filename": "poster_1797456008.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797456010/instagram_automation/kwlsgppyrbuttm9vhzud.png",
-  "poster_caption": "Navigating tough times alone isn't a badge of honor—sometimes the bravest thing you can do is ask for an outside perspective.\n\nHere is when everyday stress crosses the line into clinical support:\n• Daily life disruption impacting your job or relationships\n• Persistent anhedonia (the total loss of joy or interest)\n• Escalating reliance on unhealthy coping mechanisms like numbing or isolation\n\nYou don't have to wait for rock bottom to start healing.\n\n📌 Save this guide for your daily health routine!\n\n#MentalHealthSupport #TherapyWorks #EmotionalWellness #SelfCareMatters #MentalHealthAwareness #HealingJourney #MindfulLiving #Arovia360",
-  "poster_headline": "WHEN TO SEEK PROFESSIONAL HELP: THE MENTAL HEALTH BOUNDARY",
+  "topic": "Understanding blood pressure",
+  "category": "Heart and circulation",
+  "hook": "Do you know what high blood pressure does to your arteries silently?",
+  "hook_title": "🚨 రక్తపోటు గురించి మీకు తెలుసా?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261217_180058.mp4",
+  "video_filename": "health_reel_20261217_180058.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797530493/instagram_automation/agjzrojwaamcaj5upiwn.mp4",
+  "caption": "Raktapotu manam chala sarlu ignore chestam, kani adi lopala entha effect chupistundo telusa? Share this with your loved ones to keep their hearts safe! ❤️✨\n\n#BloodPressureAwareness #HeartHealth #TeluguHealthTips #HealthyHeart #WellnessTelugu #BloodPressureCheck #StayHealthy #FitTelugu",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1797530491.png",
+  "poster_filename": "poster_1797530491.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797530495/instagram_automation/uqc49dfzmhwxborwjad2.png",
+  "poster_caption": "Most people only check their blood pressure at the doctor's office, missing the daily fluctuations that truly matter for long-term heart health.\n\nHere is how to understand your numbers:\n• Systolic: The force when your heart beats\n• Diastolic: The pressure when your heart rests\n• Sodium: The fluid regulator that drives arterial strain\n\n📌 Save this guide for your daily health routine!\n\n#BloodPressure #HeartHealth #CardiovascularWellness #HealthScience #BloodCirculation #WellnessTips #HealthyHabits #Arovia360",
+  "poster_headline": "DECODE YOUR NUMBERS: THE BLOOD PRESSURE GUIDE",
   "scenes": [
     {
-      "telugu_speech": "రోజూ జరిగే చిన్న చిన్న అలసటలే మనసును నింపేస్తున్నాయా?",
+      "telugu_speech": "రోజూ మీ బీపీ నార్మల్ గానే ఉందని అనుకుంటున్నారా? కానీ మీ లోపల ఏం జరుగుతుందో తెలుసా?",
       "subtitles": [
-        "రోజూ జరిగే *చిన్న అలసటలే*",
-        "మనసును పూర్తిగా *నింపేస్తున్నాయా*?"
+        "రోజూ మీ *బీపీ నార్మల్*",
+        "లోపల ఏం జరుగుతోంది?"
       ],
-      "visual_query": "stressed person",
-      "visual_concept": "A person looking thoughtful and stressed near a window"
+      "visual_query": "blood pressure check",
+      "visual_concept": "A person checking blood pressure machine at home with a concerned expression."
     },
     {
-      "telugu_speech": "ఈ భారం కేవలం మూడ్ స్వింగ్ కాదు, లోపల జరుగుతున్న మానసిక పోరాటం.",
+      "telugu_speech": "రక్తనాళాల గోడలపై ఒత్తిడి పెరిగినప్పుడు, రక్తం ప్రయాణించడం కష్టమౌతుంది.",
       "subtitles": [
-        "ఇది కేవలం *మూడ్ స్వింగ్* కాదు",
-        "లోపల జరుగుతున్న *మానసిక పోరాటం*"
+        "రక్తనాళాలపై *అధిక ఒత్తిడి*",
+        "రక్తం ప్రయాణం *కష్టం*"
       ],
-      "visual_query": "mental pressure",
-      "visual_concept": "Close up of hands holding head in stress"
+      "visual_query": "blood vessels",
+      "visual_concept": "Animation or visual representation of blood vessels under pressure."
     },
     {
-      "telugu_speech": "నిద్రలేమి, ఒంటరితనం మీ రోజువారీ జీవితాన్ని ప్రభావితం చేస్తున్నాయా?",
+      "telugu_speech": "దీనివల్ల గుండెపై భారం విపరీతంగా పెరిగి, ప్రమాదకరమైన పరిస్థితులు రావచ్చు.",
       "subtitles": [
-        "నిద్రలేమి మరియు *ఒంటరితనం*",
-        "జీవితాన్ని ఎలా *ప్రభావితం చేస్తున్నాయి*"
+        "గుండెపై *భారం పెరుగుతుంది*",
+        "ప్రమాదకరమైన *పరిస్థితులు*"
       ],
-      "visual_query": "insomnia night",
-      "visual_concept": "Person looking at phone in dark room unable to sleep"
+      "visual_query": "heart beating fast",
+      "visual_concept": "Close up shot emphasizing heart health and stress on cardiovascular system."
     },
     {
-      "telugu_speech": "శారీరక నొప్పుల్లాగే, మనసు నొప్పులకు కూడా వైద్య సహాయం అవసరం.",
+      "telugu_speech": "చాలామందికి లక్షణాలు కనిపించవు కాబట్టి దీనిని సైలెంట్ కిల్లర్ అంటారు!",
       "subtitles": [
-        "శారీరక నొప్పుల్లాగే *మనసు నొప్పులకు*",
-        "డాక్టర్ *సహాయం అవసరం*"
+        "లక్షణాలు *కనిపించవు*",
+        "ఇది ఒక *సైలెంట్ కిల్లర్*"
       ],
-      "visual_query": "therapy session",
-      "visual_concept": "Calm atmosphere in a therapist office or supportive talk"
+      "visual_query": "tired person",
+      "visual_concept": "Thoughtful person touching their head, representing silent health issues."
     },
     {
-      "telugu_speech": "సహాయం కోరడం బలహీనత కాదు, మీ బలానికి మొదటి అడుగు. ఈరోజే మాట్లాడండి.",
+      "telugu_speech": "ప్రతిరోజూ వ్యాయామం, ఉప్పు తగ్గించడం వల్ల మీ గుండెను సురక్షితంగా ఉంచుకోవచ్చు!",
       "subtitles": [
-        "సహాయం కోరడం *బలహీనత కాదు*",
-        "మీ బలానికి *మొదటి అడుగు*",
-        "*మీ ఆరోగ్యం ముఖ్యం | సహాయం కోరడం ధైర్యం*"
+        "రోజూ *వ్యాయామం చేయండి*",
+        "ఉప్పు తగ్గಿಸಿ *గుండెను కాపాడుకోండి*",
+        "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "mental health support",
-      "visual_concept": "Smiling person feeling relieved and hopeful outdoors"
+      "visual_query": "healthy lifestyle walking",
+      "visual_concept": "Person smiling and walking in a park, representing a healthy active lifestyle."
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-16T21:20:11.312759"
+  "created_at": "2026-12-17T18:01:36.531283"
 }
