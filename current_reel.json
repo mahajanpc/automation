@@ -1,67 +1,67 @@
 {
-  "topic": "Cholesterol explained",
+  "topic": "How smoking affects the heart",
   "category": "Heart and circulation",
-  "hook": "Do you know how cholesterol builds up secretly in your blood vessels?",
-  "hook_title": "🚨 కొలెస్ట్రాల్ నిజాలు తెలుసా?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261219_171420.mp4",
-  "video_filename": "health_reel_20261219_171420.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797700522/instagram_automation/keoqvjv3oqaw454rwadn.mp4",
-  "caption": "Cholesterol gurinchi manam chala sarlu vintamu, kani asalu em jarugutundo telusa? Oily food ekkuva tinale, healthy fats ni choose chesukondi! Regular exercise tho mee heart ni safe ga unchukondi. 🩺✨\n\nSave this reel and share it with your family members to keep everyone heart-healthy! ❤️\n\n#CholesterolAwareness #HeartHealth #TeluguHealthTips #HealthyHeart #FitnessTelugu #WellnessJourney #HealthyLifestyle #CareForYourHeart",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1797700522.png",
-  "poster_filename": "poster_1797700522.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797700524/instagram_automation/aqmyuwlb9zj3ca8qmits.png",
-  "poster_caption": "Most people panic when they see their cholesterol numbers, but total cholesterol only tells part of the story. True cardiovascular health is about particle quality, inflammation, and metabolic balance.\n\nHere is what you need to master:\n• HDL & LDL: Understand the cleanup vs. transport dynamic\n• The Inflammation Trap: Focus on preventing LDL oxidation\n• Triglycerides: Manage your blood sugar to protect your arteries\n\n📌 Save this guide for your next lipid panel review!\n\n#CholesterolExplained #HeartHealth #CardiovascularHealth #NutritionScience #Biohacking #HealthEducation #DailyWellness #WellnessTips",
-  "poster_headline": "STOP FEARING YOUR CHOLESTEROL: THE ARTERY CLEARING GUIDE",
+  "hook": "Do you know what one cigarette does to your heart instantly?",
+  "hook_title": "🚨 సిగరెట్ గుండెను ఎలా మారుస్తుంది?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261220_172803.mp4",
+  "video_filename": "health_reel_20261220_172803.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797787708/instagram_automation/ozcenuqqotd9uk7lbv5g.mp4",
+  "caption": "Poga tagese alavatu gurinchi eppudaina alochinchara? Oka cigarette mana gundeni entala prabhavitam chestundo telusa? Rakthanalaalu kunchinchukupoyi, heart attack risk peruguthundi. Kani meeru eeroje ee alavatu maneste, mee gunde malli korukovadam modalavuthundi! Mana aarogyam mana chetullone undi. Ee reel ni meeru telisina variki share cheyandi, vala pranalanu kapadandi. 🌿❤️\n\n#HeartHealth #QuitSmoking #HealthyHeart #TeluguHealth #StopSmoking #WellnessTips #HealthyLifestyle #CareForHeart",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1797787706.png",
+  "poster_filename": "poster_1797787706.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797787709/instagram_automation/qlpqyxqz6x9plbzpwypg.png",
+  "poster_caption": "Did you know every single cigarette inflicts immediate, measurable stress on your cardiovascular system? 💔\n\nHere is what happens beneath the surface:\n• Instant spikes in blood pressure and heart rate\n• Accelerated arterial plaque accumulation\n• Severe reduction in cellular oxygen delivery\n\nUnderstanding the science is the first step toward lasting heart health and cellular renewal.\n\n📌 Save this guide for your daily health routine!\n\n#HeartHealth #Cardiology #QuitSmoking #BloodPressure #VascularHealth #HealthScience #WellnessTips #Arovia360",
+  "poster_headline": "WHAT SMOKING DOES: TO YOUR HEART",
   "scenes": [
     {
-      "telugu_speech": "మనం తినే నూనె పదార్థాలు మన గుండెపై ఎలాంటి ప్రభావం చూపుతాయో మీకు తెలుసా?",
+      "telugu_speech": "మీరు రోజూ పొగ తాగే అలవాటు గురించి ఎప్పుడైనా ఆలోచించారా?",
       "subtitles": [
-        "నూనె పదార్థాలు తింటున్నారా?",
-        "గుండెపై *ప్రభావం* తెలుసా?"
+        "పొగతాగే అలవాటు గురించి *ఆలోచించారా*?",
+        "*గుండెపై* దీని ప్రభావం ఏమిటి?"
       ],
-      "visual_query": "junk food eating",
-      "visual_concept": "Close up shot of eating greasy fried food with heavy oil reflection."
+      "visual_query": "smoking cigarette",
+      "visual_concept": "A close up of a lit cigarette with smoke curling up in a dark background"
     },
     {
-      "telugu_speech": "మనం తీసుకునే అనారోగ్యకరమైన కొవ్వు రక్తనాళాల్లో మెల్లగా నిల్వ అవ్వడం మొదలవుతుంది.",
+      "telugu_speech": "మీరు సిగరెట్ ముట్టగానే, ఆ పొగ నేరుగా మీ రక్తంలోకి చేరుతుంది.",
       "subtitles": [
-        "కొవ్వు రక్తనాళాల్లో *నిల్వ*",
-        "మెల్లగా పెరుగుతుంది"
+        "పొగ పీల్చగానే *రక్తంలోకి* విషం",
+        "*కణాలు* ఆక్సిజన్ కోల్పోతాయి"
       ],
-      "visual_query": "blood cells microscopic",
-      "visual_concept": "Visual depiction of fatty buildup inside blood vessels."
+      "visual_query": "blood cells",
+      "visual_concept": "Close up animation of red blood cells flowing through vessels with smoke particles"
     },
     {
-      "telugu_speech": "దీనివల్ల రక్తం ప్రయాణించడానికి చాలా ఇబ్బంది ఏర్పడి రక్తపోటు పెరుగుతుంది.",
+      "telugu_speech": "దీనివల్ల రక్తనాళాలు కుంచించుకుపోయి, గుండె రక్తం పంప్ చేయడానికి చాలా కష్టపడాలి.",
       "subtitles": [
-        "రక్త ప్రసరణలో *అడ్డంకులు*",
-        "రక్తపోటు *పెరుగుతుంది*"
+        "రక్తనాళాలు *కుంచించుకుపోతాయి*",
+        "గుండెపై విపరీతమైన *భారం*"
       ],
-      "visual_query": "heart pressure check",
-      "visual_concept": "Visualization of restricted blood flow causing tension in the body."
+      "visual_query": "heart attack",
+      "visual_concept": "Stylized medical visual of narrowed blood vessels and a stressed heart pumping"
     },
     {
-      "telugu_speech": "కానీ కొలెస్ట్రాల్ అంతా చెడ్డది కాదు, మన శరీరానికి మంచి కొలెస్ట్రాల్ కూడా అవసరమే!",
+      "telugu_speech": "ఆశ్చర్యకరమైన విషయం ఏమిటంటే, సిగరెట్ మానేసిన కొద్ది నిమిషాల్లోనే మీ గుండె కోలుకోవడం మొదలుపెడుతుంది!",
       "subtitles": [
-        "అన్ని కొవ్వులు *చెడ్డవి కావు*",
-        "మంచి కొలెస్ట్రాల్ *అవసరం*"
+        "సిగరెట్ మానేస్తే *అద్భుతం*",
+        "గుండె మళ్లీ *కోలుకుంటుంది*"
       ],
-      "visual_query": "avocado healthy fat",
-      "visual_concept": "Display of healthy fats like avocados and nuts."
+      "visual_query": "healthy heart",
+      "visual_concept": "Bright, uplifting shot of a person breathing fresh air outdoors, smiling"
     },
     {
-      "telugu_speech": "ప్రతిరోజూ వ్యాయామం చేస్తూ, పీచు పదార్థాలు తింటే మీ గుండె ఎప్పటికీ పదిలంగా ఉంటుంది.",
+      "telugu_speech": "ఈరోజే ఈ అలవాటును వదిలేయండి, మీ గుండెను సురక్షితంగా ఉంచుకోండి!",
       "subtitles": [
-        "ప్రతిరోజూ *వ్యాయామం*",
-        "గుండెకు *భద్రత*",
+        "ఈరోజే *మానేయండి*",
+        "మీ గుండెను *కాపాడుకోండి*",
         "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "morning jogging path",
-      "visual_concept": "A person walking outdoors in the morning for heart health."
+      "visual_query": "healthy lifestyle",
+      "visual_concept": "A healthy person walking in a park during sunrise, glowing with vitality"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-19T17:15:24.397217"
+  "created_at": "2026-12-20T17:28:29.483849"
 }
