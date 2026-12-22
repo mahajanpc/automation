@@ -1,67 +1,72 @@
 {
-  "topic": "Salt intake and blood pressure",
+  "topic": "Benefits of regular physical activity",
   "category": "Heart and circulation",
-  "hook": "Do you add extra salt to your food without tasting it first?",
-  "hook_title": "🚨 ఉప్పు ఎక్కువగా తింటున్నారా?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261221_211319.mp4",
-  "video_filename": "health_reel_20261221_211319.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797887616/instagram_automation/pausvgeeg4skheaflhwd.mp4",
-  "caption": "Chala mandi food lo salt ekkuva ga vestuntaru. Idhi chala danger! Excess salt valla blood pressure perigi, gunde meedha prabhavam paduthundi. Daily WHO guidelines prakaram 5 grams kanna takkuva salt teskovali. Indulo chinna marpu techukondi, health ni kapadukondi! 🌿❤️\n\nSave chesi mee family tho share cheyandi!\n\n#BloodPressure #SaltIntake #HeartHealth #TeluguHealthTips #HealthyLiving #WellnessTelugu #EatHealthy #FitIndia",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1797887615.png",
-  "poster_filename": "poster_1797887615.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797887621/instagram_automation/yzphybxt97v2z2uw6fbu.png",
-  "poster_caption": "Are you falling into the silent sodium trap? 🛑 Most people consume double their daily limit without ever touching a salt shaker.\n\nHere is what happens inside your cardiovascular system:\n• Fluid overload forces your heart to work harder\n• Potassium works as your ultimate cellular counterbalance\n• Processed foods hide 75% of your total intake\n\n📌 Save this guide for your daily health routine!\n\n#HeartHealth #BloodPressure #NutritionScience #DailyWellness #CardioHealth #HealthyHabits #WellnessTips #Arovia360",
-  "poster_headline": "THE SILENT PRESSURE TRAP: SALT AND BLOOD PRESSURE GUIDE",
+  "hook": "Benefits of regular physical activity gurinchi doctors cheppe real facts!",
+  "hook_title": "🌿 Benefits of regular physical activity: ముఖ్యమైన విషయాలు",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261222_193237.mp4",
+  "video_filename": "health_reel_20261222_193237.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797967979/instagram_automation/hcwjalmonhu9n1kj5bfl.mp4",
+  "caption": "🌿 Benefits of regular physical activity గురించి తెలుసుకోవాల్సిన ముఖ్యమైన హెల్త్ టిప్స్:\n\nఆరోగ్యమే మహాభాగ్యం! చిన్న చిన్న ఆరోగ్యకరమైన అలవాట్లతో మీ ఆరోగ్యాన్ని పదిలంగా కాపాడుకోండి.\n\nKey takeaways:\n1. Follow balanced nutrition daily.\n2. Drink enough clean water.\n3. Consult doctor for personalized health advice.\n\n#TeluguHealth #HealthTips #Arogyam #HealthyLiving #DoctorAdvice #NutritionTips",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1797967977.png",
+  "poster_filename": "poster_1797967977.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797967981/instagram_automation/jhect2by2ir522zh9wxx.png",
+  "poster_caption": "Did you know your cardiovascular system is entirely adaptable? Stop letting a sedentary routine slowly stiffen your arteries. 🫀✨\n\nHere is how regular movement upgrades your health:\n• Builds new capillaries for better oxygen delivery\n• Lowers resting heart rate and boosts cardiac efficiency\n• Clears arterial plaque and reduces inflammation\n\n📌 Save this guide for your daily health routine!\n\n#HeartHealth #CardioWorkout #LongevityScience #BloodCirculation #FitnessTips #HealthyHeart #WellnessDaily #Arovia360",
+  "poster_headline": "WHY YOUR HEART AGES FAST: THE CARDIOVASCULAR LONGEVITY BLUEPRINT",
   "scenes": [
     {
-      "telugu_speech": "మీరు రోజూ తినే ఆహారంలో *ఉప్పు* మోతాదు ఎక్కువగా ఉంటోందా?",
+      "telugu_speech": "రోజూ ఉదయాన్నే Benefits of regular physical activity గురించి తెలుసుకోవడం మనందరికీ ఎంతో అవసరం.",
       "subtitles": [
-        "రోజూ తినే ఆహారంలో",
-        "*ఉప్పు* మోతాదు ఎక్కువగా ఉందా?"
+        "*Benefits of regular physical activity* నిజాలు!",
+        "రోజూ ఉదయాన్నే *ముఖ్యమైన టిప్*",
+        "మీ బాడీ ఆరోగ్యం కోసం!"
       ],
-      "visual_query": "adding salt food",
-      "visual_concept": "Close up of someone generously sprinkling white salt over a freshly prepared dish in a modern kitchen."
+      "visual_query": "healthy nutrition food",
+      "visual_concept": "Fresh vibrant healthy food on table"
     },
     {
-      "telugu_speech": "అలా తిన్నప్పుడు, అదనపు ఉప్పు నేరుగా మీ *రక్తనాళాల్లోకి* చేరుతుంది.",
+      "telugu_speech": "మనం తీసుకునే ఆహారమే మన శరీరానికి ఔషధం లాగా పని చేస్తుంది.",
       "subtitles": [
-        "అదనపు ఉప్పు నేరుగా",
-        "*రక్తనాళాల్లోకి* చేరుతుంది"
+        "ఆహారమే *శరీరానికి ఔషధం*!",
+        "సరైన ఆహారం *సహజ రక్షణ*",
+        "శరీరానికి అమృతం లాంటిది"
       ],
-      "visual_query": "blood vessels",
-      "visual_concept": "Visual representation or clinical animation showing sodium particles mixing into the bloodstream."
+      "visual_query": "vegetables fresh salad",
+      "visual_concept": "Close up of fresh healthy salad preparation"
     },
     {
-      "telugu_speech": "దీనివల్ల రక్తం ఎక్కువ నీటిని పీల్చుకుని, *పీడనం* ఒక్కసారిగా పెరుగుతుంది.",
+      "telugu_speech": "నియమబద్ధమైన అలవాట్లు పాటిస్తే రోగనిరోధక శక్తి రెట్టింపు అవుతుంది.",
       "subtitles": [
-        "రక్తం నీటిని పీల్చుకుని",
-        "*పీడనం* ఒక్కసారిగా పెరుగుతుంది"
+        "మంచి అలవాట్లు *ఇమ్యూనిటీ బూస్ట్*",
+        "యాక్టివ్ ఎనర్జీ *డబుల్ పవర్*",
+        "రోజూ క్రమం తప్పకుండా"
       ],
-      "visual_query": "blood pressure monitor",
-      "visual_concept": "A digital blood pressure monitor showing high reading values on the screen with a worried person in the background."
+      "visual_query": "fitness exercise wellness",
+      "visual_concept": "Morning fitness and active movement"
     },
     {
-      "telugu_speech": "నిపుణుల ప్రకారం, ప్రపంచ ఆరోగ్య సంస్థ రోజుకు *ఐదు గ్రాముల* కన్నా తక్కువ ఉప్పు తినాలని చెబుతోంది.",
+      "telugu_speech": "రోజూ తగినంత నీరు తాగడం వల్ల శరీరం లోపల టాక్సిన్స్ తొలగిపోతాయి.",
       "subtitles": [
-        "ప్రపంచ ఆరోగ్య సంస్థ సూచన",
-        "రోజుకు *ఐదు గ్రాములు* మాత్రమే"
+        "రోజూ *తగినంత నీరు*",
+        "శరీరంలోని *టాక్సిన్స్ అవుట్*",
+        "సహజమైన ఎనర్జీ రికవరీ"
       ],
-      "visual_query": "healthy food spoon",
-      "visual_concept": "A tiny spoon holding a measured small amount of salt, representing the daily safe limit clearly."
+      "visual_query": "drinking clean water glass",
+      "visual_concept": "Pouring and drinking fresh clear water"
     },
     {
-      "telugu_speech": "కనుక వంటల్లో ఉప్పు తగ్గించి, *పొటాషియం* ఉన్న తాజా కూరగాయలు ఎక్కువగా తీసుకోండి!",
+      "telugu_speech": "ఆరోగ్యమే మహాభాగ్యం! ఈ ఉపయోగకరమైన విషయాన్ని మీ స్నేహితులకు షేర్ చేయండి.",
       "subtitles": [
-        "వంటల్లో ఉప్పు తగ్గించండి",
-        "*తాజా కూరగాయలు* తీసుకోండి",
+        "*ఆరోగ్యమే మహాభాగ్యం*!",
+        "ఈరోజే ప్రారంభించండి *హెల్తీ హ్యాబిట్*",
+        "ఫ్రెండ్స్ కు *షేర్ చేయండి* ✨",
         "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "fresh vegetables salad",
-      "visual_concept": "A vibrant bowl of fresh colorful salad and vegetables, highlighting healthy eating habits."
+      "visual_query": "doctor consultation health",
+      "visual_concept": "Doctor smiling consultation and healthy lifestyle"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-21T21:13:42.293456"
+  "created_at": "2026-12-22T19:33:01.711031"
 }
