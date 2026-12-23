@@ -1,72 +1,67 @@
 {
-  "topic": "Benefits of regular physical activity",
+  "topic": "Understanding resting heart rate",
   "category": "Heart and circulation",
-  "hook": "Benefits of regular physical activity gurinchi doctors cheppe real facts!",
-  "hook_title": "🌿 Benefits of regular physical activity: ముఖ్యమైన విషయాలు",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261222_193237.mp4",
-  "video_filename": "health_reel_20261222_193237.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1797967979/instagram_automation/hcwjalmonhu9n1kj5bfl.mp4",
-  "caption": "🌿 Benefits of regular physical activity గురించి తెలుసుకోవాల్సిన ముఖ్యమైన హెల్త్ టిప్స్:\n\nఆరోగ్యమే మహాభాగ్యం! చిన్న చిన్న ఆరోగ్యకరమైన అలవాట్లతో మీ ఆరోగ్యాన్ని పదిలంగా కాపాడుకోండి.\n\nKey takeaways:\n1. Follow balanced nutrition daily.\n2. Drink enough clean water.\n3. Consult doctor for personalized health advice.\n\n#TeluguHealth #HealthTips #Arogyam #HealthyLiving #DoctorAdvice #NutritionTips",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1797967977.png",
-  "poster_filename": "poster_1797967977.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1797967981/instagram_automation/jhect2by2ir522zh9wxx.png",
-  "poster_caption": "Did you know your cardiovascular system is entirely adaptable? Stop letting a sedentary routine slowly stiffen your arteries. 🫀✨\n\nHere is how regular movement upgrades your health:\n• Builds new capillaries for better oxygen delivery\n• Lowers resting heart rate and boosts cardiac efficiency\n• Clears arterial plaque and reduces inflammation\n\n📌 Save this guide for your daily health routine!\n\n#HeartHealth #CardioWorkout #LongevityScience #BloodCirculation #FitnessTips #HealthyHeart #WellnessDaily #Arovia360",
-  "poster_headline": "WHY YOUR HEART AGES FAST: THE CARDIOVASCULAR LONGEVITY BLUEPRINT",
+  "hook": "Do you know what your resting heart rate is actually telling you about your health?",
+  "hook_title": "🚨 మీ గుండె వేగం ఏమి చెబుతోంది?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261223_191357.mp4",
+  "video_filename": "health_reel_20261223_191357.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798053260/instagram_automation/wtzqqq54masswdlsohof.mp4",
+  "caption": "Meeru eppudaina mee resting heart rate gurinchi alochinchaara? 🤔 Resting heart rate ante manam relax ga unnappudu gundelu kottukune speed! Idi mana overall health ki oka pedda indicator. Normal ga idi 60 to 100 beats per minute undali. Ekkkuva unte stress, lack of sleep, or dehydration valla kavachu. Regular walking, healthy diet tho deenini control lo pettukovachu! \n\nSave chesukondi, meeru eppudana check chesaara? Comments lo cheppandi! 👇✨\n\n#HeartHealth #RestingHeartRate #TeluguHealth #WellnessTips #HealthyHeart #FitnessTelugu #SelfCare #StayHealthy",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1798053258.png",
+  "poster_filename": "poster_1798053258.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798053261/instagram_automation/xdbgmzf4eystkezxtduk.png",
+  "poster_caption": "Did you know your resting heart rate is one of the most powerful predictors of overall health and longevity? 🫀\n\nHere is what you need to know:\n• Normal range sits between 60-100 beats per minute for most adults.\n• Elevated rates can signal hidden stress, overtraining, or poor recovery.\n• Regular cardiovascular training builds a stronger heart muscle over time.\n\n📌 Save this guide for your daily health routine!\n\n#HeartHealth #RestingHeartRate #CardioFitness #LongevityScience #HealthTips #DailyWellness #Biohacking #HeartRateRecovery",
+  "poster_headline": "WHAT YOUR HEART SAYS: RESTING HEART RATE GUIDE",
   "scenes": [
     {
-      "telugu_speech": "రోజూ ఉదయాన్నే Benefits of regular physical activity గురించి తెలుసుకోవడం మనందరికీ ఎంతో అవసరం.",
+      "telugu_speech": "మీరు కూర్చుని విశ్రాంతి తీసుకుంటున్నప్పుడు, మీ గుండె నిమిషానికి ఎన్నిసార్లు కొట్టుకుంటుందో ఎప్పుడైనా గమనించారా?",
       "subtitles": [
-        "*Benefits of regular physical activity* నిజాలు!",
-        "రోజూ ఉదయాన్నే *ముఖ్యమైన టిప్*",
-        "మీ బాడీ ఆరోగ్యం కోసం!"
+        "విశ్రాంతి సమయంలో *గుండె వేగం*",
+        "ఎప్పుడైనా *గమనించారా*?"
       ],
-      "visual_query": "healthy nutrition food",
-      "visual_concept": "Fresh vibrant healthy food on table"
+      "visual_query": "resting person",
+      "visual_concept": "A person sitting peacefully on a couch checking their smartwatch pulse"
     },
     {
-      "telugu_speech": "మనం తీసుకునే ఆహారమే మన శరీరానికి ఔషధం లాగా పని చేస్తుంది.",
+      "telugu_speech": "సాధారణంగా ఆరోగ్యకరమైన పెద్దవారిలో విశ్రాంతి గుండె వేగం నిమిషానికి అరవై నుంచి నూరు బీట్ల మధ్య ఉండాలి.",
       "subtitles": [
-        "ఆహారమే *శరీరానికి ఔషధం*!",
-        "సరైన ఆహారం *సహజ రక్షణ*",
-        "శరీరానికి అమృతం లాంటిది"
+        "ఆరోగ్యకరమైన *గుండె వేగం*",
+        "అరవై నుండి *నూరు బీట్లు*"
       ],
-      "visual_query": "vegetables fresh salad",
-      "visual_concept": "Close up of fresh healthy salad preparation"
+      "visual_query": "heartbeat animation",
+      "visual_concept": "Clean medical monitor showing a stable, calm heartbeat rhythm"
     },
     {
-      "telugu_speech": "నియమబద్ధమైన అలవాట్లు పాటిస్తే రోగనిరోధక శక్తి రెట్టింపు అవుతుంది.",
+      "telugu_speech": "అయితే ఈ వేగం ఎనభై లేదా తొంబై దాటితే, మీ శరీరం లోపల ఏదో ఒత్తిడి లేదా అలసట ఉందని అర్థం.",
       "subtitles": [
-        "మంచి అలవాట్లు *ఇమ్యూనిటీ బూస్ట్*",
-        "యాక్టివ్ ఎనర్జీ *డబుల్ పవర్*",
-        "రోజూ క్రమం తప్పకుండా"
+        "వేగం ఎనభై దాటితే *శరీరంలో ఒత్తిడి*",
+        "అలసట ఉందని *అర్థం*"
       ],
-      "visual_query": "fitness exercise wellness",
-      "visual_concept": "Morning fitness and active movement"
+      "visual_query": "stressed person",
+      "visual_concept": "A person looking stressed while working at a desk, touching their forehead"
     },
     {
-      "telugu_speech": "రోజూ తగినంత నీరు తాగడం వల్ల శరీరం లోపల టాక్సిన్స్ తొలగిపోతాయి.",
+      "telugu_speech": "నిపుణుల పరిశోధన ప్రకారం, రోజూ వ్యాయామం చేసేవారిలో గుండె కండరం బలంగా ఉండి వేగం చాలా తక్కువగా ఉంటుంది.",
       "subtitles": [
-        "రోజూ *తగినంత నీరు*",
-        "శరీరంలోని *టాక్సిన్స్ అవుట్*",
-        "సహజమైన ఎనర్జీ రికవరీ"
+        "వ్యాయామం చేస్తే *గుండె బలం*",
+        "వేగం చాలా *తక్కువగా ఉంటుంది*"
       ],
-      "visual_query": "drinking clean water glass",
-      "visual_concept": "Pouring and drinking fresh clear water"
+      "visual_query": "healthy lifestyle walking",
+      "visual_concept": "A calm person walking outdoors in a green park during morning sunlight"
     },
     {
-      "telugu_speech": "ఆరోగ్యమే మహాభాగ్యం! ఈ ఉపయోగకరమైన విషయాన్ని మీ స్నేహితులకు షేర్ చేయండి.",
+      "telugu_speech": "మంచి నిద్ర, సరైన ఆహారం మరియు క్రమం తప్పని నడకతో మీ గుండెను ఆరోగ్యంగా కాపాడుకోండి.",
       "subtitles": [
-        "*ఆరోగ్యమే మహాభాగ్యం*!",
-        "ఈరోజే ప్రారంభించండి *హెల్తీ హ్యాబిట్*",
-        "ఫ్రెండ్స్ కు *షేర్ చేయండి* ✨",
+        "మంచి నిద్ర మరియు *సరైన ఆహారం*",
+        "గుండెను *ఆరోగ్యంగా కాపాడుకోండి*",
         "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "doctor consultation health",
-      "visual_concept": "Doctor smiling consultation and healthy lifestyle"
+      "visual_query": "fresh vegetables salad",
+      "visual_concept": "A glass of fresh water and a bowl of healthy salad on a clean wooden table"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-22T19:33:01.711031"
+  "created_at": "2026-12-23T19:14:21.706782"
 }
