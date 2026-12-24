@@ -1,67 +1,72 @@
 {
-  "topic": "Understanding resting heart rate",
+  "topic": "What is a stroke?",
   "category": "Heart and circulation",
-  "hook": "Do you know what your resting heart rate is actually telling you about your health?",
-  "hook_title": "🚨 మీ గుండె వేగం ఏమి చెబుతోంది?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261223_191357.mp4",
-  "video_filename": "health_reel_20261223_191357.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798053260/instagram_automation/wtzqqq54masswdlsohof.mp4",
-  "caption": "Meeru eppudaina mee resting heart rate gurinchi alochinchaara? 🤔 Resting heart rate ante manam relax ga unnappudu gundelu kottukune speed! Idi mana overall health ki oka pedda indicator. Normal ga idi 60 to 100 beats per minute undali. Ekkkuva unte stress, lack of sleep, or dehydration valla kavachu. Regular walking, healthy diet tho deenini control lo pettukovachu! \n\nSave chesukondi, meeru eppudana check chesaara? Comments lo cheppandi! 👇✨\n\n#HeartHealth #RestingHeartRate #TeluguHealth #WellnessTips #HealthyHeart #FitnessTelugu #SelfCare #StayHealthy",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1798053258.png",
-  "poster_filename": "poster_1798053258.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798053261/instagram_automation/xdbgmzf4eystkezxtduk.png",
-  "poster_caption": "Did you know your resting heart rate is one of the most powerful predictors of overall health and longevity? 🫀\n\nHere is what you need to know:\n• Normal range sits between 60-100 beats per minute for most adults.\n• Elevated rates can signal hidden stress, overtraining, or poor recovery.\n• Regular cardiovascular training builds a stronger heart muscle over time.\n\n📌 Save this guide for your daily health routine!\n\n#HeartHealth #RestingHeartRate #CardioFitness #LongevityScience #HealthTips #DailyWellness #Biohacking #HeartRateRecovery",
-  "poster_headline": "WHAT YOUR HEART SAYS: RESTING HEART RATE GUIDE",
+  "hook": "Do you know what actually happens during a stroke? Learn the early warning signs and save a life!",
+  "hook_title": "🧠 స్ట్రోక్ సంకేతాలు తెలుసుకోండి!",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261224_190619.mp4",
+  "video_filename": "health_reel_20261224_190619.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798139204/instagram_automation/bdzild6qnz9knewxrntz.mp4",
+  "caption": "Stroke ante enti? Brain ki blood supply aagipoyinappudu stroke vasthundhi. FAST rule gurthunchukondi: Face drooping, Arm weakness, Speech difficulty, Time to call hospital. BP mariyu Sugar control lo unchadam dwara stroke risk thagginchavachhu! Save and share this life-saving health video today. ❤️\n\n#strokeawareness #brainhealth #teluguhealthtips #heartandcirculation #strokewarning #preventiveteam #healthybody #telugureels",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1798139203.png",
+  "poster_filename": "poster_1798139203.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798139204/instagram_automation/wf8yae7f7lgypvyrj2n5.png",
+  "poster_caption": "Brain health is vascular health! Understanding strokes can literally save a life.\n\nHere is what you need to know:\n• 87% of strokes are ischemic (blocked blood flow)\n• Remember the FAST acronym for early detection\n• Up to 80% of strokes are preventable through lifestyle\n\n📌 Save this guide for your daily health routine!\n\n#StrokeAwareness #BrainHealth #HeartAndCirculation #VascularHealth #HealthTips #WellnessScience #PreventativeHealth #Arovia360",
+  "poster_headline": "SECONDS COUNT DURING: THE STROKE SURVIVAL GUIDE",
   "scenes": [
     {
-      "telugu_speech": "మీరు కూర్చుని విశ్రాంతి తీసుకుంటున్నప్పుడు, మీ గుండె నిమిషానికి ఎన్నిసార్లు కొట్టుకుంటుందో ఎప్పుడైనా గమనించారా?",
+      "telugu_speech": "చేయి తిమ్మిరి రావడం లేదా మాట తడబడటం ఎప్పుడైనా గమనించారా? ఇది కేవలం అలసట కాదు!",
       "subtitles": [
-        "విశ్రాంతి సమయంలో *గుండె వేగం*",
-        "ఎప్పుడైనా *గమనించారా*?"
+        "చేయి *తిమ్మిరి* రావడం",
+        "మాట *తడబడటం* గమనించారా?",
+        "ఇది కేవలం *అలసట కాదు*"
       ],
-      "visual_query": "resting person",
-      "visual_concept": "A person sitting peacefully on a couch checking their smartwatch pulse"
+      "visual_query": "person head pain",
+      "visual_concept": "A person feeling sudden numbness or mild confusion holding their head"
     },
     {
-      "telugu_speech": "సాధారణంగా ఆరోగ్యకరమైన పెద్దవారిలో విశ్రాంతి గుండె వేగం నిమిషానికి అరవై నుంచి నూరు బీట్ల మధ్య ఉండాలి.",
+      "telugu_speech": "మన మెదడుకి రక్త ప్రసరణ ఆగిపోయినప్పుడు లేదా రక్తనాళం పగిలిపోయినప్పుడు స్ట్రోక్ వస్తుంది.",
       "subtitles": [
-        "ఆరోగ్యకరమైన *గుండె వేగం*",
-        "అరవై నుండి *నూరు బీట్లు*"
+        "మెదడుకి *రక్త ప్రసరణ*",
+        "రక్తనాళం *పగిలినప్పుడు*",
+        "వచ్చే ప్రమాదమే *స్ట్రోక్*"
       ],
-      "visual_query": "heartbeat animation",
-      "visual_concept": "Clean medical monitor showing a stable, calm heartbeat rhythm"
+      "visual_query": "brain anatomy",
+      "visual_concept": "Visualizing blood flow in the brain stopping due to a blood clot"
     },
     {
-      "telugu_speech": "అయితే ఈ వేగం ఎనభై లేదా తొంబై దాటితే, మీ శరీరం లోపల ఏదో ఒత్తిడి లేదా అలసట ఉందని అర్థం.",
+      "telugu_speech": "ఆక్సిజన్ అందక ప్రతి నిమిషానికి దాదాపు ఇరవై లక్షల మెదడు కణాలు చనిపోతాయి.",
       "subtitles": [
-        "వేగం ఎనభై దాటితే *శరీరంలో ఒత్తిడి*",
-        "అలసట ఉందని *అర్థం*"
+        "ఆక్సిజన్ *అందక*",
+        "ప్రతి *నిమిషానికి*",
+        "లక్షలాది *కణాలు నాశనం*"
       ],
-      "visual_query": "stressed person",
-      "visual_concept": "A person looking stressed while working at a desk, touching their forehead"
+      "visual_query": "microscope cells",
+      "visual_concept": "Close-up showing brain cells suffering lack of oxygen flow"
     },
     {
-      "telugu_speech": "నిపుణుల పరిశోధన ప్రకారం, రోజూ వ్యాయామం చేసేవారిలో గుండె కండరం బలంగా ఉండి వేగం చాలా తక్కువగా ఉంటుంది.",
+      "telugu_speech": "మూతి వంకర పోవడం, చేయి బలహీనపడటం, మాట మారడం చూస్తే వెంటనే ఆసుపత్రికి వెళ్ళాలి.",
       "subtitles": [
-        "వ్యాయామం చేస్తే *గుండె బలం*",
-        "వేగం చాలా *తక్కువగా ఉంటుంది*"
+        "మూతి *వంకర పోవడం*",
+        "చేయి *బలహీనపడటం*",
+        "వెంటనే *ఆసుపత్రికి వెళ్ళాలి*"
       ],
-      "visual_query": "healthy lifestyle walking",
-      "visual_concept": "A calm person walking outdoors in a green park during morning sunlight"
+      "visual_query": "doctor hospital emergency",
+      "visual_concept": "Recognizing stroke symptoms using the FAST emergency protocol"
     },
     {
-      "telugu_speech": "మంచి నిద్ర, సరైన ఆహారం మరియు క్రమం తప్పని నడకతో మీ గుండెను ఆరోగ్యంగా కాపాడుకోండి.",
+      "telugu_speech": "బీపీ, షుగర్ అదుపులో ఉంచుకుని రోజు వ్యాయామం చేయండి. ఈ సమాచారాన్ని అందరికీ షేర్ చేయండి!",
       "subtitles": [
-        "మంచి నిద్ర మరియు *సరైన ఆహారం*",
-        "గుండెను *ఆరోగ్యంగా కాపాడుకోండి*",
-        "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
+        "బీపీ షుగర్ *అదుపులో*",
+        "రోజువారి *వ్యాయామం*",
+        "అందరికీ *షేర్ చేయండి*",
+        "*మీ మెదడును కాపాడుకోండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "fresh vegetables salad",
-      "visual_concept": "A glass of fresh water and a bowl of healthy salad on a clean wooden table"
+      "visual_query": "healthy living walk",
+      "visual_concept": "A doctor offering friendly preventive advice on lifestyle and health monitoring"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-23T19:14:21.706782"
+  "created_at": "2026-12-24T19:06:45.374796"
 }
