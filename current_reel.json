@@ -1,72 +1,67 @@
 {
-  "topic": "What is a stroke?",
+  "topic": "Heart health and family history",
   "category": "Heart and circulation",
-  "hook": "Do you know what actually happens during a stroke? Learn the early warning signs and save a life!",
-  "hook_title": "🧠 స్ట్రోక్ సంకేతాలు తెలుసుకోండి!",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261224_190619.mp4",
-  "video_filename": "health_reel_20261224_190619.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798139204/instagram_automation/bdzild6qnz9knewxrntz.mp4",
-  "caption": "Stroke ante enti? Brain ki blood supply aagipoyinappudu stroke vasthundhi. FAST rule gurthunchukondi: Face drooping, Arm weakness, Speech difficulty, Time to call hospital. BP mariyu Sugar control lo unchadam dwara stroke risk thagginchavachhu! Save and share this life-saving health video today. ❤️\n\n#strokeawareness #brainhealth #teluguhealthtips #heartandcirculation #strokewarning #preventiveteam #healthybody #telugureels",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1798139203.png",
-  "poster_filename": "poster_1798139203.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798139204/instagram_automation/wf8yae7f7lgypvyrj2n5.png",
-  "poster_caption": "Brain health is vascular health! Understanding strokes can literally save a life.\n\nHere is what you need to know:\n• 87% of strokes are ischemic (blocked blood flow)\n• Remember the FAST acronym for early detection\n• Up to 80% of strokes are preventable through lifestyle\n\n📌 Save this guide for your daily health routine!\n\n#StrokeAwareness #BrainHealth #HeartAndCirculation #VascularHealth #HealthTips #WellnessScience #PreventativeHealth #Arovia360",
-  "poster_headline": "SECONDS COUNT DURING: THE STROKE SURVIVAL GUIDE",
+  "hook": "Family history of heart disease? Don't panic, know your risk!",
+  "hook_title": "🚨 గుండె ఆరోగ్యం & వంశపారంపర్యత!",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261225_185505.mp4",
+  "video_filename": "health_reel_20261225_185505.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798224927/instagram_automation/rjdah6imrs099uxk578x.mp4",
+  "caption": "Family history of heart problems unna vaariki idi chala important! 🩺 Vamsaparamparanga vache risks ni manam early ga గుర్తించి, correct lifestyle changes tho control cheyochu. Regular checkups, good diet, and active living are key! Share this with your loved ones to keep their hearts safe. ❤️\n\n#HeartHealth #TeluguHealth #FamilyHistory #HealthyHeart #WellnessTelugu #HeartCare #FitIndia #HealthTipsTelugu",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1798224927.png",
+  "poster_filename": "poster_1798224927.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798224928/instagram_automation/iisos8zfscrtxtm1lfbt.png",
+  "poster_caption": "⚠️ Having a family history of heart disease doesn't mean it's your destiny. Epigenetics proves your daily habits can override your genes!\n\nHere is how to take control:\n• Map Your History: Identify exact conditions in close relatives\n• Vascular Inflammation: Lower arterial stress with omega-3s\n• Advanced Lipid Panel: Track ApoB and Lp(a), not just basic cholesterol\n\n📌 Save this guide for your daily health routine!\n\n#HeartHealth #Cardiology #PreventativeMedicine #Genetics #HealthTips #WellnessScience #HealthyHeart #Longevity",
+  "poster_headline": "OUTSMART YOUR GENETICS: HEART HEALTH BLUEPRINT",
   "scenes": [
     {
-      "telugu_speech": "చేయి తిమ్మిరి రావడం లేదా మాట తడబడటం ఎప్పుడైనా గమనించారా? ఇది కేవలం అలసట కాదు!",
+      "telugu_speech": "మీ కుటుంబంలో ఎవరికైనా గుండె జబ్బులు ఉన్నాయా? అయితే మీరు ఈ విషయం తప్పక తెలుసుకోవాలి!",
       "subtitles": [
-        "చేయి *తిమ్మిరి* రావడం",
-        "మాట *తడబడటం* గమనించారా?",
-        "ఇది కేవలం *అలసట కాదు*"
+        "కుటుంబంలో గుండె జబ్బులా?",
+        "*భయపడకండి* జాగ్రత్త వహించండి"
       ],
-      "visual_query": "person head pain",
-      "visual_concept": "A person feeling sudden numbness or mild confusion holding their head"
+      "visual_query": "family medical history",
+      "visual_concept": "A person looking thoughtfully at a family photo album"
     },
     {
-      "telugu_speech": "మన మెదడుకి రక్త ప్రసరణ ఆగిపోయినప్పుడు లేదా రక్తనాళం పగిలిపోయినప్పుడు స్ట్రోక్ వస్తుంది.",
+      "telugu_speech": "వంశపారంపర్యంగా వచ్చే సమస్యలు మీ రక్తనాళాలపై నిశ్శబ్దంగా ప్రభావం చూపుతాయి.",
       "subtitles": [
-        "మెదడుకి *రక్త ప్రసరణ*",
-        "రక్తనాళం *పగిలినప్పుడు*",
-        "వచ్చే ప్రమాదమే *స్ట్రోక్*"
+        "రక్తనాళాలపై *నిశ్శబ్ద ప్రభావం*",
+        "ముందే గుర్తించడం ముఖ్యం"
       ],
-      "visual_query": "brain anatomy",
-      "visual_concept": "Visualizing blood flow in the brain stopping due to a blood clot"
+      "visual_query": "blood vessels",
+      "visual_concept": "Close up of medical animation showing blood flow in arteries"
     },
     {
-      "telugu_speech": "ఆక్సిజన్ అందక ప్రతి నిమిషానికి దాదాపు ఇరవై లక్షల మెదడు కణాలు చనిపోతాయి.",
+      "telugu_speech": "దీనివల్ల కొలెస్ట్రాల్ పేరుకుపోయి, గుండెపై అదనపు భారం పడుతుంది.",
       "subtitles": [
-        "ఆక్సిజన్ *అందక*",
-        "ప్రతి *నిమిషానికి*",
-        "లక్షలాది *కణాలు నాశనం*"
+        "పెరుకుపోయే *కొలెస్ట్రాల్*",
+        "గుండెపై *అదనపు భారం*"
       ],
-      "visual_query": "microscope cells",
-      "visual_concept": "Close-up showing brain cells suffering lack of oxygen flow"
+      "visual_query": "fatty plaque artery",
+      "visual_concept": "Visualization of cholesterol accumulation in blood vessels"
     },
     {
-      "telugu_speech": "మూతి వంకర పోవడం, చేయి బలహీనపడటం, మాట మారడం చూస్తే వెంటనే ఆసుపత్రికి వెళ్ళాలి.",
+      "telugu_speech": "అయితే, సరైన జీవనశైలితో ఈ రిస్క్ ని చాలా వరకు తగ్గించవచ్చని సైన్స్ చెబుతోంది!",
       "subtitles": [
-        "మూతి *వంకర పోవడం*",
-        "చేయి *బలహీనపడటం*",
-        "వెంటనే *ఆసుపత్రికి వెళ్ళాలి*"
+        "జీవనశైలి మార్పులతో *రిస్క్ తగ్గింపు*",
+        "సైన్స్ చెబుతున్న నిజం"
       ],
-      "visual_query": "doctor hospital emergency",
-      "visual_concept": "Recognizing stroke symptoms using the FAST emergency protocol"
+      "visual_query": "healthy lifestyle walking",
+      "visual_concept": "An active person walking in a park, smiling and healthy"
     },
     {
-      "telugu_speech": "బీపీ, షుగర్ అదుపులో ఉంచుకుని రోజు వ్యాయామం చేయండి. ఈ సమాచారాన్ని అందరికీ షేర్ చేయండి!",
+      "telugu_speech": "ఇప్పుడే మీ ఆరోగ్య పరీక్షలు చేయించుకోండి. ఆరోగ్యకరమైన ఆహారం తీసుకోండి, గుండెను కాపాడుకోండి!",
       "subtitles": [
-        "బీపీ షుగర్ *అదుపులో*",
-        "రోజువారి *వ్యాయామం*",
-        "అందరికీ *షేర్ చేయండి*",
-        "*మీ మెదడును కాపాడుకోండి | సేవ్ & షేర్ చేయండి*"
+        "క్రమం తప్పకుండా *ఆరోగ్య పరీక్షలు*",
+        "గుండెను *కాపాడుకోండి*",
+        "*గుండెను కాపాడుకోండి | ఆరోగ్యంగా ఉండండి*"
       ],
-      "visual_query": "healthy living walk",
-      "visual_concept": "A doctor offering friendly preventive advice on lifestyle and health monitoring"
+      "visual_query": "health checkup",
+      "visual_concept": "A doctor giving reassuring advice to a patient in a clinic"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-24T19:06:45.374796"
+  "created_at": "2026-12-25T18:55:29.062312"
 }
