@@ -1,67 +1,67 @@
 {
-  "topic": "Heart health and family history",
+  "topic": "Importance of preventive checkups",
   "category": "Heart and circulation",
-  "hook": "Family history of heart disease? Don't panic, know your risk!",
-  "hook_title": "🚨 గుండె ఆరోగ్యం & వంశపారంపర్యత!",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261225_185505.mp4",
-  "video_filename": "health_reel_20261225_185505.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798224927/instagram_automation/rjdah6imrs099uxk578x.mp4",
-  "caption": "Family history of heart problems unna vaariki idi chala important! 🩺 Vamsaparamparanga vache risks ni manam early ga గుర్తించి, correct lifestyle changes tho control cheyochu. Regular checkups, good diet, and active living are key! Share this with your loved ones to keep their hearts safe. ❤️\n\n#HeartHealth #TeluguHealth #FamilyHistory #HealthyHeart #WellnessTelugu #HeartCare #FitIndia #HealthTipsTelugu",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1798224927.png",
-  "poster_filename": "poster_1798224927.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798224928/instagram_automation/iisos8zfscrtxtm1lfbt.png",
-  "poster_caption": "⚠️ Having a family history of heart disease doesn't mean it's your destiny. Epigenetics proves your daily habits can override your genes!\n\nHere is how to take control:\n• Map Your History: Identify exact conditions in close relatives\n• Vascular Inflammation: Lower arterial stress with omega-3s\n• Advanced Lipid Panel: Track ApoB and Lp(a), not just basic cholesterol\n\n📌 Save this guide for your daily health routine!\n\n#HeartHealth #Cardiology #PreventativeMedicine #Genetics #HealthTips #WellnessScience #HealthyHeart #Longevity",
-  "poster_headline": "OUTSMART YOUR GENETICS: HEART HEALTH BLUEPRINT",
+  "hook": "Do you feel completely healthy? Here is why silent heart checkups save lives.",
+  "hook_title": "🚨 మీ గుండె సురక్షితంగా ఉందా?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261226_174812.mp4",
+  "video_filename": "health_reel_20261226_174812.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798307322/instagram_automation/eczlmyol7nfuvddlskou.mp4",
+  "caption": "Chala sarlu manam active ga unnam kadha ani preventive heart checkups neglect chestam! 💔 But high BP and cholesterol often have NO visible early symptoms.\n\n✨ Simple yearly preventive checkups can protect your heart before any trouble starts:\n1️⃣ Yearly Lipid Profile Test\n2️⃣ Regular Blood Pressure Screening\n3️⃣ Annual Fasting Blood Sugar Checkup\n\nTake care of your heart today! 🌿 Save this reel & share it with your family and loved ones.\n\n#HeartHealth #PreventiveHealth #TeluguWellness #TeluguHealthTips #HealthyLiving #HeartCare #LipidProfile #CardioHealth",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1798307321.png",
+  "poster_filename": "poster_1798307321.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798307324/instagram_automation/wilohabf2wumabxbpbeb.png",
+  "poster_caption": "Most cardiovascular events happen without warning—unless you catch them first. 🩺\n\nHere is why routine preventive checkups are your ultimate life insurance:\n• Uncovering silent arterial plaque before emergencies strike\n• Going beyond basic cholesterol with advanced lipid panels\n• Measuring true endothelial elasticity and vascular age\n\n📌 Save this guide for your daily health routine!\n\n#HeartHealth #PreventiveMedicine #Cardiology #HealthyHeart #Longevity #BloodPressure #WellnessCheck #Arovia360",
+  "poster_headline": "SILENT ARTERY DAMAGE: THE PREVENTIVE CHECKUP GUIDE",
   "scenes": [
     {
-      "telugu_speech": "మీ కుటుంబంలో ఎవరికైనా గుండె జబ్బులు ఉన్నాయా? అయితే మీరు ఈ విషయం తప్పక తెలుసుకోవాలి!",
+      "telugu_speech": "మీకు ఎలాంటి అలసట లేకపోయినా, మీ గుండె ఎంత బలంగా ఉందో మీకు తెలుసా?",
       "subtitles": [
-        "కుటుంబంలో గుండె జబ్బులా?",
-        "*భయపడకండి* జాగ్రత్త వహించండి"
+        "*అలసట లేకపోయినా*",
+        "మీ *గుండె బలంగా* ఉందా?"
       ],
-      "visual_query": "family medical history",
-      "visual_concept": "A person looking thoughtfully at a family photo album"
+      "visual_query": "active healthy person",
+      "visual_concept": "Fit young adult jogging happily in a sunny park feeling fully healthy"
     },
     {
-      "telugu_speech": "వంశపారంపర్యంగా వచ్చే సమస్యలు మీ రక్తనాళాలపై నిశ్శబ్దంగా ప్రభావం చూపుతాయి.",
+      "telugu_speech": "అధిక రక్తపోటు మరియు కొలెస్ట్రాల్ ఎటువంటి లక్షణాలు లేకుండా లోపల నిశ్శబ్దంగా పెరుగుతాయి.",
       "subtitles": [
-        "రక్తనాళాలపై *నిశ్శబ్ద ప్రభావం*",
-        "ముందే గుర్తించడం ముఖ్యం"
+        "*రక్తపోటు మరియు కొలెస్ట్రాల్*",
+        "*లక్షణాలు లేకుండా* పెరుగుతాయి!"
       ],
-      "visual_query": "blood vessels",
-      "visual_concept": "Close up of medical animation showing blood flow in arteries"
+      "visual_query": "blood pressure monitor",
+      "visual_concept": "Doctor checking blood pressure of a patient during a routine clinical checkup"
     },
     {
-      "telugu_speech": "దీనివల్ల కొలెస్ట్రాల్ పేరుకుపోయి, గుండెపై అదనపు భారం పడుతుంది.",
+      "telugu_speech": "దీనివల్ల ధమనుల్లో కొవ్వు పేరుకుపోయి, గుండె పంపింగ్ పై విపరీతమైన ఒత్తిడి పెరుగుతుంది.",
       "subtitles": [
-        "పెరుకుపోయే *కొలెస్ట్రాల్*",
-        "గుండెపై *అదనపు భారం*"
+        "*ధమనుల్లో కొవ్వు* పేరుకుపోయి",
+        "గుండెపై *ఒత్తిడి పెరుగుతుంది*"
       ],
-      "visual_query": "fatty plaque artery",
-      "visual_concept": "Visualization of cholesterol accumulation in blood vessels"
+      "visual_query": "blood cells",
+      "visual_concept": "Conceptual visualization of red blood cells moving smoothly through clear blood vessels"
     },
     {
-      "telugu_speech": "అయితే, సరైన జీవనశైలితో ఈ రిస్క్ ని చాలా వరకు తగ్గించవచ్చని సైన్స్ చెబుతోంది!",
+      "telugu_speech": "నిజానికి, సాధారణ తనిఖీల ద్వారా ఎనభై శాతం గుండె సమస్యలను ముందుగానే అరికట్టవచ్చు.",
       "subtitles": [
-        "జీవనశైలి మార్పులతో *రిస్క్ తగ్గింపు*",
-        "సైన్స్ చెబుతున్న నిజం"
+        "*80 శాతం సమస్యలను*",
+        "*ముందుగానే అరికట్టవచ్చు*!"
       ],
-      "visual_query": "healthy lifestyle walking",
-      "visual_concept": "An active person walking in a park, smiling and healthy"
+      "visual_query": "medical report laboratory",
+      "visual_concept": "Doctor pointing happily at clear preventative health check results on a tablet screen"
     },
     {
-      "telugu_speech": "ఇప్పుడే మీ ఆరోగ్య పరీక్షలు చేయించుకోండి. ఆరోగ్యకరమైన ఆహారం తీసుకోండి, గుండెను కాపాడుకోండి!",
+      "telugu_speech": "సంవత్సరానికి ఒకసారి రక్తపోటు, లిపిడ్ ప్రోఫైల్ పరీక్షలు చేసుకోండి. ఈ సమాచారాన్ని మీ కుటుంబానికి షేర్ చేయండి.",
       "subtitles": [
-        "క్రమం తప్పకుండా *ఆరోగ్య పరీక్షలు*",
-        "గుండెను *కాపాడుకోండి*",
-        "*గుండెను కాపాడుకోండి | ఆరోగ్యంగా ఉండండి*"
+        "ఏడాదికి ఒకసారి *లిపిడ్ ప్రోఫైల్*",
+        "మీ కుటుంబంతో *షేర్ చేయండి*!",
+        "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "health checkup",
-      "visual_concept": "A doctor giving reassuring advice to a patient in a clinic"
+      "visual_query": "happy active family",
+      "visual_concept": "Happy healthy family laughing together outdoors enjoying good health and peace of mind"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-25T18:55:29.062312"
+  "created_at": "2026-12-26T17:48:44.486414"
 }
