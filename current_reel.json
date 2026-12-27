@@ -1,67 +1,67 @@
 {
-  "topic": "Importance of preventive checkups",
-  "category": "Heart and circulation",
-  "hook": "Do you feel completely healthy? Here is why silent heart checkups save lives.",
-  "hook_title": "🚨 మీ గుండె సురక్షితంగా ఉందా?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261226_174812.mp4",
-  "video_filename": "health_reel_20261226_174812.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798307322/instagram_automation/eczlmyol7nfuvddlskou.mp4",
-  "caption": "Chala sarlu manam active ga unnam kadha ani preventive heart checkups neglect chestam! 💔 But high BP and cholesterol often have NO visible early symptoms.\n\n✨ Simple yearly preventive checkups can protect your heart before any trouble starts:\n1️⃣ Yearly Lipid Profile Test\n2️⃣ Regular Blood Pressure Screening\n3️⃣ Annual Fasting Blood Sugar Checkup\n\nTake care of your heart today! 🌿 Save this reel & share it with your family and loved ones.\n\n#HeartHealth #PreventiveHealth #TeluguWellness #TeluguHealthTips #HealthyLiving #HeartCare #LipidProfile #CardioHealth",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1798307321.png",
-  "poster_filename": "poster_1798307321.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798307324/instagram_automation/wilohabf2wumabxbpbeb.png",
-  "poster_caption": "Most cardiovascular events happen without warning—unless you catch them first. 🩺\n\nHere is why routine preventive checkups are your ultimate life insurance:\n• Uncovering silent arterial plaque before emergencies strike\n• Going beyond basic cholesterol with advanced lipid panels\n• Measuring true endothelial elasticity and vascular age\n\n📌 Save this guide for your daily health routine!\n\n#HeartHealth #PreventiveMedicine #Cardiology #HealthyHeart #Longevity #BloodPressure #WellnessCheck #Arovia360",
-  "poster_headline": "SILENT ARTERY DAMAGE: THE PREVENTIVE CHECKUP GUIDE",
+  "topic": "Early signs of type 2 diabetes",
+  "category": "Diabetes and metabolism",
+  "hook": "Do you feel constantly tired or thirsty? Watch out for early diabetes signs!",
+  "hook_title": "🚨 మధుమేహం ముందస్తు హెచ్చరికలు!",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261227_181142.mp4",
+  "video_filename": "health_reel_20261227_181142.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798395124/instagram_automation/oqg9vuf47triz83scqud.mp4",
+  "caption": "రోజూ విపరీతమైన అలసట, తరచూ దాహం వేస్తోందా? ఇవి టైప్ 2 డయాబెటిస్ ప్రారంభ సంకేతాలు కావచ్చు! 🛑 మీ శరీరం ఇచ్చే ఈ హెచ్చరికలను నిర్లక్ష్యం చేయకండి. ఆరోగ్యకరమైన ఆహారం, క్రమం తప్పని వ్యాయామంతో షుగర్ లెవెల్స్‌ని అదుపులో ఉంచుకోండి. 🌿\n\nSave చేసి మీవారితో షేర్ చేయండి! ✨\n\n#DiabetesAwareness #HealthTipsTelugu #Type2Diabetes #WellnessTelugu #HealthyHabits #HealthCare #TeluguHealth #FitIndia",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1798395121.png",
+  "poster_filename": "poster_1798395121.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798395125/instagram_automation/hnpz6oj5m1qppwoj064e.png",
+  "poster_caption": "⚠️ Most people miss the early whispers of insulin resistance until it's too late.\n\nYour body gives you clues long before blood sugar levels officially cross into pre-diabetes. Here are 3 silent signs to watch out for:\n\n• Constant Brain Fog: Cells are starving for glucose due to insulin resistance.\n• Intense Sugar Cravings: Unstable blood sugar triggers hormonal hunger alarms.\n• Unexplained Thirst: Kidneys work overtime to flush out excess circulating sugar.\n\nCatching these early gives you the power to reverse course naturally through simple dietary shifts and daily movement.\n\n📌 Save this guide for your daily health routine!\n\n#BloodSugarBalance #InsulinResistance #Type2Diabetes #MetabolicHealth #WellnessTips #HealthScience #HealthyHabits #Arovia360",
+  "poster_headline": "YOUR BODY IS WARNING YOU: EARLY DIABETES SIGNS",
   "scenes": [
     {
-      "telugu_speech": "మీకు ఎలాంటి అలసట లేకపోయినా, మీ గుండె ఎంత బలంగా ఉందో మీకు తెలుసా?",
+      "telugu_speech": "రోజూ అలసటగా అనిపిస్తోందా? చిన్న పనులకే నీరసం వస్తోందా?",
       "subtitles": [
-        "*అలసట లేకపోయినా*",
-        "మీ *గుండె బలంగా* ఉందా?"
+        "రోజూ *అలసటగా* అనిపిస్తోందా?",
+        "చిన్న పనులకే *నీరసం* వస్తోందా?"
       ],
-      "visual_query": "active healthy person",
-      "visual_concept": "Fit young adult jogging happily in a sunny park feeling fully healthy"
+      "visual_query": "tired woman",
+      "visual_concept": "Tired woman sitting on couch feeling exhausted and sleepy"
     },
     {
-      "telugu_speech": "అధిక రక్తపోటు మరియు కొలెస్ట్రాల్ ఎటువంటి లక్షణాలు లేకుండా లోపల నిశ్శబ్దంగా పెరుగుతాయి.",
+      "telugu_speech": "ఇది కేవలం బలహీనత కాదు, మీ శరీరంలో షుగర్ లెవెల్స్ మారుతున్న సంకేతం.",
       "subtitles": [
-        "*రక్తపోటు మరియు కొలెస్ట్రాల్*",
-        "*లక్షణాలు లేకుండా* పెరుగుతాయి!"
+        "ఇది కేవలం *బలహీనత* కాదు,",
+        "షుగర్ లెవెల్స్ *మారుతున్న* సంకేతం."
       ],
-      "visual_query": "blood pressure monitor",
-      "visual_concept": "Doctor checking blood pressure of a patient during a routine clinical checkup"
+      "visual_query": "blood test",
+      "visual_concept": "Close up of a person checking blood sugar levels with a glucometer"
     },
     {
-      "telugu_speech": "దీనివల్ల ధమనుల్లో కొవ్వు పేరుకుపోయి, గుండె పంపింగ్ పై విపరీతమైన ఒత్తిడి పెరుగుతుంది.",
+      "telugu_speech": "రక్తంలో గ్లూకోజ్ పెరిగితే, కణాలు శక్తిని కోల్పోయి మిమ్మల్ని ఎప్పుడూ అలసిపోయేలా చేస్తాయి.",
       "subtitles": [
-        "*ధమనుల్లో కొవ్వు* పేరుకుపోయి",
-        "గుండెపై *ఒత్తిడి పెరుగుతుంది*"
+        "రక్తంలో *గ్లూకోజ్* పెరిగితే,",
+        "కణాలు *శక్తిని* కోల్పోతాయి."
       ],
       "visual_query": "blood cells",
-      "visual_concept": "Conceptual visualization of red blood cells moving smoothly through clear blood vessels"
+      "visual_concept": "Scientific visualization of blood circulation and cells"
     },
     {
-      "telugu_speech": "నిజానికి, సాధారణ తనిఖీల ద్వారా ఎనభై శాతం గుండె సమస్యలను ముందుగానే అరికట్టవచ్చు.",
+      "telugu_speech": "తరచూ దాహం వేయడం, రాత్రిపూట वारंवार మూత్రానికి వెళ్లడం దీని ప్రధాన లక్షణాలు.",
       "subtitles": [
-        "*80 శాతం సమస్యలను*",
-        "*ముందుగానే అరికట్టవచ్చు*!"
+        "తరచూ *దాహం* వేయడం,",
+        "రాత్రిపూట *మూత్రానికి* వెళ్లడం."
       ],
-      "visual_query": "medical report laboratory",
-      "visual_concept": "Doctor pointing happily at clear preventative health check results on a tablet screen"
+      "visual_query": "drinking water glass",
+      "visual_concept": "Person drinking water from a glass feeling extremely thirsty"
     },
     {
-      "telugu_speech": "సంవత్సరానికి ఒకసారి రక్తపోటు, లిపిడ్ ప్రోఫైల్ పరీక్షలు చేసుకోండి. ఈ సమాచారాన్ని మీ కుటుంబానికి షేర్ చేయండి.",
+      "telugu_speech": "ప్రారంభంలోనే జీవనశైలి మార్చుకుంటే, టైప్ టూ డయాబెటిస్‌ను సులభంగా అడ్డుకోవచ్చు!",
       "subtitles": [
-        "ఏడాదికి ఒకసారి *లిపిడ్ ప్రోఫైల్*",
-        "మీ కుటుంబంతో *షేర్ చేయండి*!",
-        "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
+        "జీవనశైలి *మార్చుకుంటే*,",
+        "*డయాబెటిస్‌ను* అడ్డుకోవచ్చు!",
+        "*ఆరోగ్యాన్ని కాపాడుకోండి | షేర్ చేయండి*"
       ],
-      "visual_query": "happy active family",
-      "visual_concept": "Happy healthy family laughing together outdoors enjoying good health and peace of mind"
+      "visual_query": "healthy lifestyle walking",
+      "visual_concept": "Happy person walking outdoors in a park practicing healthy habits"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-26T17:48:44.486414"
+  "created_at": "2026-12-27T18:12:05.597242"
 }
