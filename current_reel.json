@@ -1,67 +1,67 @@
 {
-  "topic": "Early signs of type 2 diabetes",
+  "topic": "Understanding blood glucose",
   "category": "Diabetes and metabolism",
-  "hook": "Do you feel constantly tired or thirsty? Watch out for early diabetes signs!",
-  "hook_title": "🚨 మధుమేహం ముందస్తు హెచ్చరికలు!",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261227_181142.mp4",
-  "video_filename": "health_reel_20261227_181142.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798395124/instagram_automation/oqg9vuf47triz83scqud.mp4",
-  "caption": "రోజూ విపరీతమైన అలసట, తరచూ దాహం వేస్తోందా? ఇవి టైప్ 2 డయాబెటిస్ ప్రారంభ సంకేతాలు కావచ్చు! 🛑 మీ శరీరం ఇచ్చే ఈ హెచ్చరికలను నిర్లక్ష్యం చేయకండి. ఆరోగ్యకరమైన ఆహారం, క్రమం తప్పని వ్యాయామంతో షుగర్ లెవెల్స్‌ని అదుపులో ఉంచుకోండి. 🌿\n\nSave చేసి మీవారితో షేర్ చేయండి! ✨\n\n#DiabetesAwareness #HealthTipsTelugu #Type2Diabetes #WellnessTelugu #HealthyHabits #HealthCare #TeluguHealth #FitIndia",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1798395121.png",
-  "poster_filename": "poster_1798395121.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798395125/instagram_automation/hnpz6oj5m1qppwoj064e.png",
-  "poster_caption": "⚠️ Most people miss the early whispers of insulin resistance until it's too late.\n\nYour body gives you clues long before blood sugar levels officially cross into pre-diabetes. Here are 3 silent signs to watch out for:\n\n• Constant Brain Fog: Cells are starving for glucose due to insulin resistance.\n• Intense Sugar Cravings: Unstable blood sugar triggers hormonal hunger alarms.\n• Unexplained Thirst: Kidneys work overtime to flush out excess circulating sugar.\n\nCatching these early gives you the power to reverse course naturally through simple dietary shifts and daily movement.\n\n📌 Save this guide for your daily health routine!\n\n#BloodSugarBalance #InsulinResistance #Type2Diabetes #MetabolicHealth #WellnessTips #HealthScience #HealthyHabits #Arovia360",
-  "poster_headline": "YOUR BODY IS WARNING YOU: EARLY DIABETES SIGNS",
+  "hook": "Do you know what happens to your blood sugar after eating sweets?",
+  "hook_title": "🚨 రక్తంలో చక్కెర స్థాయిలు!",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261228_225059.mp4",
+  "video_filename": "health_reel_20261228_225059.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798498282/instagram_automation/lmqsiffbmekbvcvigjdn.mp4",
+  "caption": "Meeru roju tinesi foods mee blood sugar meeda ela prabhavam chupistunayo telusa? Sudden ga sugar spikes ravatam valla body lo insulin resistance perige anduku chances ekkuva untayi. Ee chinna marpu tho mee metabolism ni balance cheyandi! 🌱\n\nSave chesi mee vallandarki share cheyandi ✨\n\n#BloodSugar #MetabolismHealth #TeluguHealthTips #HealthyLiving #DiabetesAwareness #WellnessTelugu #EatSmart #HealthCare",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1798498281.png",
+  "poster_filename": "poster_1798498281.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798498283/instagram_automation/m19ibfgtpf3zazpwxers.png",
+  "poster_caption": "Ever wonder why you crash hard at 3 PM? 📉 It's not a lack of willpower—it's your blood glucose roller coaster.\n\nHere is how to take control of your metabolism:\n• Build a fiber mesh by eating veggies first\n• Activate your muscles with a post-meal walk\n• Never eat 'naked carbs' without protein or fat\n\n📌 Save this guide for your daily health routine!\n\n#BloodSugarBalance #GlucoseGoddess #MetabolicHealth #NutritionScience #HealthyHabits #WellnessTips #Biohacking #Arovia360",
+  "poster_headline": "STOP THE BLOOD SUGAR SPIKES: GLUCOSE STABILITY GUIDE",
   "scenes": [
     {
-      "telugu_speech": "రోజూ అలసటగా అనిపిస్తోందా? చిన్న పనులకే నీరసం వస్తోందా?",
+      "telugu_speech": "మీరు రోజూ ఇష్టంగా తినే స్వీట్స్ లేదా అన్నం తిన్న వెంటనే మీ రక్తంలో ఏం జరుగుతుందో మీకు తెలుసా?",
       "subtitles": [
-        "రోజూ *అలసటగా* అనిపిస్తోందా?",
-        "చిన్న పనులకే *నీరసం* వస్తోందా?"
+        "స్వీట్స్ తిన్న *వెంటనే*",
+        "రక్తంలో ఏం *జరుగుతుంది*?"
       ],
-      "visual_query": "tired woman",
-      "visual_concept": "Tired woman sitting on couch feeling exhausted and sleepy"
+      "visual_query": "sweet dessert",
+      "visual_concept": "A close up shot of traditional Indian sweets and refined carbohydrates on a plate."
     },
     {
-      "telugu_speech": "ఇది కేవలం బలహీనత కాదు, మీ శరీరంలో షుగర్ లెవెల్స్ మారుతున్న సంకేతం.",
+      "telugu_speech": "మనం తిన్న ఆహారం గ్లూకోజ్ గా మారి, క్షణాల్లో వేగంగా రక్తంలోకి దూసుకెళ్తుంది.",
       "subtitles": [
-        "ఇది కేవలం *బలహీనత* కాదు,",
-        "షుగర్ లెవెల్స్ *మారుతున్న* సంకేతం."
-      ],
-      "visual_query": "blood test",
-      "visual_concept": "Close up of a person checking blood sugar levels with a glucometer"
-    },
-    {
-      "telugu_speech": "రక్తంలో గ్లూకోజ్ పెరిగితే, కణాలు శక్తిని కోల్పోయి మిమ్మల్ని ఎప్పుడూ అలసిపోయేలా చేస్తాయి.",
-      "subtitles": [
-        "రక్తంలో *గ్లూకోజ్* పెరిగితే,",
-        "కణాలు *శక్తిని* కోల్పోతాయి."
+        "ఆహారం గ్లూకోజ్ గా మారి",
+        "*రక్తంలోకి* దూసుకెళ్తుంది"
       ],
       "visual_query": "blood cells",
-      "visual_concept": "Scientific visualization of blood circulation and cells"
+      "visual_concept": "Visual representation or motion graphic of glucose molecules moving quickly through blood vessels."
     },
     {
-      "telugu_speech": "తరచూ దాహం వేయడం, రాత్రిపూట वारंवार మూత్రానికి వెళ్లడం దీని ప్రధాన లక్షణాలు.",
+      "telugu_speech": "అలా అకస్మాత్తుగా షుగర్ లెవెల్స్ పెరిగినప్పుడు, మీ ప్యాంక్రియాస్ ఇన్సులిన్ ని అత్యవసరంగా విడుదల చేస్తుంది.",
       "subtitles": [
-        "తరచూ *దాహం* వేయడం,",
-        "రాత్రిపూట *మూత్రానికి* వెళ్లడం."
+        "షూగర్ లెవెల్స్ *పెరిగినప్పుడు*",
+        "*ఇన్సులిన్* విడుదల"
       ],
-      "visual_query": "drinking water glass",
-      "visual_concept": "Person drinking water from a glass feeling extremely thirsty"
+      "visual_query": "stomach anatomy",
+      "visual_concept": "Animation showing internal body reaction and organ response to sudden sugar spike."
     },
     {
-      "telugu_speech": "ప్రారంభంలోనే జీవనశైలి మార్చుకుంటే, టైప్ టూ డయాబెటిస్‌ను సులభంగా అడ్డుకోవచ్చు!",
+      "telugu_speech": "ప్రతిసారీ ఇలాగే జరిగితే, శరీరం ఇన్సులిన్ కి స్పందించడం మానేసి ఇన్సులిన్ రెసిస్టెన్స్ వస్తుంది.",
       "subtitles": [
-        "జీవనశైలి *మార్చుకుంటే*,",
-        "*డయాబెటిస్‌ను* అడ్డుకోవచ్చు!",
-        "*ఆరోగ్యాన్ని కాపాడుకోండి | షేర్ చేయండి*"
+        "శరీరం స్పందించడం *మానేసి*",
+        "*ఇన్సులిన్* రెసిస్టెన్స్"
       ],
-      "visual_query": "healthy lifestyle walking",
-      "visual_concept": "Happy person walking outdoors in a park practicing healthy habits"
+      "visual_query": "tired person",
+      "visual_concept": "A person feeling sudden fatigue, lethargy, and energy crash after a heavy carb meal."
+    },
+    {
+      "telugu_speech": "అందుకే ఫైబర్ ఉన్న కూరగాయలు ముందుగా తిని, షుగర్ స్పైక్స్ ని సులభంగా అడ్డుకోండి!",
+      "subtitles": [
+        "ఫైబర్ ఉన్న *కూరగాయలు*",
+        "*షుగర్ స్పైక్స్* అడ్డుకోండి",
+        "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
+      ],
+      "visual_query": "fresh vegetables salad",
+      "visual_concept": "A vibrant bowl of fresh green salad and fibrous vegetables being served healthily."
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-27T18:12:05.597242"
+  "created_at": "2026-12-28T22:51:23.957514"
 }
