@@ -1,67 +1,67 @@
 {
-  "topic": "Understanding blood glucose",
+  "topic": "HbA1c explained",
   "category": "Diabetes and metabolism",
-  "hook": "Do you know what happens to your blood sugar after eating sweets?",
-  "hook_title": "🚨 రక్తంలో చక్కెర స్థాయిలు!",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261228_225059.mp4",
-  "video_filename": "health_reel_20261228_225059.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798498282/instagram_automation/lmqsiffbmekbvcvigjdn.mp4",
-  "caption": "Meeru roju tinesi foods mee blood sugar meeda ela prabhavam chupistunayo telusa? Sudden ga sugar spikes ravatam valla body lo insulin resistance perige anduku chances ekkuva untayi. Ee chinna marpu tho mee metabolism ni balance cheyandi! 🌱\n\nSave chesi mee vallandarki share cheyandi ✨\n\n#BloodSugar #MetabolismHealth #TeluguHealthTips #HealthyLiving #DiabetesAwareness #WellnessTelugu #EatSmart #HealthCare",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1798498281.png",
-  "poster_filename": "poster_1798498281.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798498283/instagram_automation/m19ibfgtpf3zazpwxers.png",
-  "poster_caption": "Ever wonder why you crash hard at 3 PM? 📉 It's not a lack of willpower—it's your blood glucose roller coaster.\n\nHere is how to take control of your metabolism:\n• Build a fiber mesh by eating veggies first\n• Activate your muscles with a post-meal walk\n• Never eat 'naked carbs' without protein or fat\n\n📌 Save this guide for your daily health routine!\n\n#BloodSugarBalance #GlucoseGoddess #MetabolicHealth #NutritionScience #HealthyHabits #WellnessTips #Biohacking #Arovia360",
-  "poster_headline": "STOP THE BLOOD SUGAR SPIKES: GLUCOSE STABILITY GUIDE",
+  "hook": "Do you know what your HbA1c really means for your daily energy and health?",
+  "hook_title": "🚨 హెచ్‌బిఏ1సి (HbA1c) అసలు రహస్యం!",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261229_201735.mp4",
+  "video_filename": "health_reel_20261229_201735.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798575486/instagram_automation/l5tzrnzy3epikaao8qwt.mp4",
+  "caption": "Meeru eppudaina alochinchaara, roju check chese sugar test ki, HbA1c ki teda enti ani? 🤔\n\nRojevaru chese sugar test aa roju sthiti chupisthe, HbA1c manaki gatha 3 nelala sagatu sugar sthayilni teliyajesthundi! Idi diabetes control lo unnado ledo telusukovadaniki chala mukhyam.\n\nPrati 3 nelalaku okasari ee test cheyinchukovadam chala manchidi. Ee vishayam telisi mi friends ki share cheyandi! 👇✨\n\n#HbA1c #DiabetesAwareness #HealthTelugu #SugarTest #HealthyLiving #WellnessTips #TeluguReels #FitIndia",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1798575485.png",
+  "poster_filename": "poster_1798575485.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798575487/instagram_automation/ue80jkhcfrwkwuhrcup1.png",
+  "poster_caption": "Stop guessing your metabolic health. Here is what your HbA1c actually means:\n\n🩸 HbA1c measures glucose-coated red blood cells over a 90-day window.\n⚠️ Values above 5.7% indicate a slide toward insulin resistance.\n⚡ Flat glucose curves prevent rapid glycation and protect your organs.\n\n📌 Save this guide for your next metabolic health checkup!\n\n#HbA1c #BloodSugarBalance #MetabolicHealth #GlucoseGoddess #InsulinResistance #LongevityScience #HealthOptimization #Arovia360",
+  "poster_headline": "THE HIDDEN SUGAR TRAP: HBA1C MASTERCLASS GUIDE",
   "scenes": [
     {
-      "telugu_speech": "మీరు రోజూ ఇష్టంగా తినే స్వీట్స్ లేదా అన్నం తిన్న వెంటనే మీ రక్తంలో ఏం జరుగుతుందో మీకు తెలుసా?",
+      "telugu_speech": "మీరు ఎప్పుడైనా గమనించారా, రోజూ బాగానే తింటున్నా సాయంత్రం అయ్యేసరికి శక్తి అంతా అయిపోయినట్లు ఎందుకు అనిపిస్తుంది?",
       "subtitles": [
-        "స్వీట్స్ తిన్న *వెంటనే*",
-        "రక్తంలో ఏం *జరుగుతుంది*?"
-      ],
-      "visual_query": "sweet dessert",
-      "visual_concept": "A close up shot of traditional Indian sweets and refined carbohydrates on a plate."
-    },
-    {
-      "telugu_speech": "మనం తిన్న ఆహారం గ్లూకోజ్ గా మారి, క్షణాల్లో వేగంగా రక్తంలోకి దూసుకెళ్తుంది.",
-      "subtitles": [
-        "ఆహారం గ్లూకోజ్ గా మారి",
-        "*రక్తంలోకి* దూసుకెళ్తుంది"
-      ],
-      "visual_query": "blood cells",
-      "visual_concept": "Visual representation or motion graphic of glucose molecules moving quickly through blood vessels."
-    },
-    {
-      "telugu_speech": "అలా అకస్మాత్తుగా షుగర్ లెవెల్స్ పెరిగినప్పుడు, మీ ప్యాంక్రియాస్ ఇన్సులిన్ ని అత్యవసరంగా విడుదల చేస్తుంది.",
-      "subtitles": [
-        "షూగర్ లెవెల్స్ *పెరిగినప్పుడు*",
-        "*ఇన్సులిన్* విడుదల"
-      ],
-      "visual_query": "stomach anatomy",
-      "visual_concept": "Animation showing internal body reaction and organ response to sudden sugar spike."
-    },
-    {
-      "telugu_speech": "ప్రతిసారీ ఇలాగే జరిగితే, శరీరం ఇన్సులిన్ కి స్పందించడం మానేసి ఇన్సులిన్ రెసిస్టెన్స్ వస్తుంది.",
-      "subtitles": [
-        "శరీరం స్పందించడం *మానేసి*",
-        "*ఇన్సులిన్* రెసిస్టెన్స్"
+        "శక్తి అంతా *అయిపోతుందా*",
+        "అసలు కారణం *తెలుసా*?"
       ],
       "visual_query": "tired person",
-      "visual_concept": "A person feeling sudden fatigue, lethargy, and energy crash after a heavy carb meal."
+      "visual_concept": "A person feeling tired and rubbing their forehead in the afternoon."
     },
     {
-      "telugu_speech": "అందుకే ఫైబర్ ఉన్న కూరగాయలు ముందుగా తిని, షుగర్ స్పైక్స్ ని సులభంగా అడ్డుకోండి!",
+      "telugu_speech": "మన శరీరంలో రక్తంలోని గ్లూకోజ్, ఎర్ర రక్త కణాల్లోని హిమోగ్లోబిన్‌తో కలిసి మెల్లగా పేరుకుపోతుంది.",
       "subtitles": [
-        "ఫైబర్ ఉన్న *కూరగాయలు*",
-        "*షుగర్ స్పైక్స్* అడ్డుకోండి",
-        "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
+        "రక్తంలో *గ్లూకోజ్*",
+        "కణాలతో *కలవడం*"
       ],
-      "visual_query": "fresh vegetables salad",
-      "visual_concept": "A vibrant bowl of fresh green salad and fibrous vegetables being served healthily."
+      "visual_query": "blood cells",
+      "visual_concept": "Microscopic view of red blood cells carrying oxygen and sugar molecules."
+    },
+    {
+      "telugu_speech": "ఇలా చక్కెర కణాలకు అతుక్కుపోవడం వల్ల, గత మూడు నెలల సగటు చక్కెర స్థాయి మనకు అర్థమవుతుంది.",
+      "subtitles": [
+        "గత మూడు నెలల *సగటు*",
+        "చక్కెర *స్థాయిలు*"
+      ],
+      "visual_query": "medical report",
+      "visual_concept": "A doctor reviewing a blood test report on a tablet with a patient."
+    },
+    {
+      "telugu_speech": "చాలామంది రోజూ తీసుకునే షుగర్ టెస్ట్ కేవలం ఆరోజు పరిస్థితి మాత్రమే చెబుతుంది, కానీ హెచ్‌బిఏ1సి అలా కాదు.",
+      "subtitles": [
+        "రోజూ చేసే *టెస్ట్*",
+        "అసలు నిజం *ఇదే*"
+      ],
+      "visual_query": "glucometer test",
+      "visual_concept": "Close up of a glucometer displaying blood sugar readings."
+    },
+    {
+      "telugu_speech": "అందుకే ప్రతి మూడు నెలలకు ఒకసారి ఈ టెస్ట్ చేయించుకుని, మీ జీవనశైలిని మార్చుకోండి. ఆరోగ్యంగా ఉండండి!",
+      "subtitles": [
+        "మూడు నెలలకు *ఒకసారి*",
+        "ఆరోగ్యంగా *ఉండండి*",
+        "*ఆరోగ్యాన్ని కాపాడుకోండి | షేర్ చేయండి*"
+      ],
+      "visual_query": "healthy lifestyle",
+      "visual_concept": "A smiling person walking in a green park, enjoying fresh air and good health."
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-28T22:51:23.957514"
+  "created_at": "2026-12-29T20:18:08.218034"
 }
