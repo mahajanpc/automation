@@ -1,67 +1,67 @@
 {
-  "topic": "HbA1c explained",
+  "topic": "Insulin resistance explained",
   "category": "Diabetes and metabolism",
-  "hook": "Do you know what your HbA1c really means for your daily energy and health?",
-  "hook_title": "🚨 హెచ్‌బిఏ1సి (HbA1c) అసలు రహస్యం!",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261229_201735.mp4",
-  "video_filename": "health_reel_20261229_201735.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798575486/instagram_automation/l5tzrnzy3epikaao8qwt.mp4",
-  "caption": "Meeru eppudaina alochinchaara, roju check chese sugar test ki, HbA1c ki teda enti ani? 🤔\n\nRojevaru chese sugar test aa roju sthiti chupisthe, HbA1c manaki gatha 3 nelala sagatu sugar sthayilni teliyajesthundi! Idi diabetes control lo unnado ledo telusukovadaniki chala mukhyam.\n\nPrati 3 nelalaku okasari ee test cheyinchukovadam chala manchidi. Ee vishayam telisi mi friends ki share cheyandi! 👇✨\n\n#HbA1c #DiabetesAwareness #HealthTelugu #SugarTest #HealthyLiving #WellnessTips #TeluguReels #FitIndia",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1798575485.png",
-  "poster_filename": "poster_1798575485.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798575487/instagram_automation/ue80jkhcfrwkwuhrcup1.png",
-  "poster_caption": "Stop guessing your metabolic health. Here is what your HbA1c actually means:\n\n🩸 HbA1c measures glucose-coated red blood cells over a 90-day window.\n⚠️ Values above 5.7% indicate a slide toward insulin resistance.\n⚡ Flat glucose curves prevent rapid glycation and protect your organs.\n\n📌 Save this guide for your next metabolic health checkup!\n\n#HbA1c #BloodSugarBalance #MetabolicHealth #GlucoseGoddess #InsulinResistance #LongevityScience #HealthOptimization #Arovia360",
-  "poster_headline": "THE HIDDEN SUGAR TRAP: HBA1C MASTERCLASS GUIDE",
+  "hook": "Why you feel tired even after eating healthy? The hidden insulin resistance trap!",
+  "hook_title": "🚨 రోజూ అలసటగా ఉంటోందా?",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261230_233419.mp4",
+  "video_filename": "health_reel_20261230_233419.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798673687/instagram_automation/fbtvt2vslatgasub8ihz.mp4",
+  "caption": "రోజూ అలసటగా ఉండి, తిన్న వెంటనే మళ్ళీ ఆకలి వేస్తోందా? ఇది మీ కణాలు ఇన్సులిన్‌కు స్పందించకపోవడం వల్ల జరగొచ్చు! దీన్ని ఇన్సులిన్ రెసిస్టెన్స్ అంటారు. సరైన జీవనశైలి మార్పులతో దీన్ని సులభంగా తగ్గించుకోవచ్చు. ఈ వీడియో మీకు నచ్చితే సేవ్ చేసుకొని మీవారితో షేర్ చేయండి! 🌿✨\n\n#InsulinResistance #TeluguHealth #Metabolism #DiabetesAwareness #HealthyLiving #FitnessTelugu #WellnessTips #HealthCareTelugu",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1798673685.png",
+  "poster_filename": "poster_1798673685.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798673688/instagram_automation/exionrxzhyspdqhoztnb.png",
+  "poster_caption": "🔥 Feeling constantly fatigued after meals? You might be experiencing the hidden effects of insulin resistance.\n\nHere is what is happening inside your body:\n• Constant glucose spikes force your pancreas into overdrive\n• Cellular receptors become deaf to insulin's signals\n• Strategic food sequencing heals your metabolism\n\n📌 Save this guide for your daily health routine!\n\n#InsulinResistance #BloodSugarBalance #MetabolicHealth #NutritionScience #HealthyHabits #GlucoseControl #WellnessTips #Arovia360",
+  "poster_headline": "WHY YOU'RE ALWAYS TIRED: INSULIN RESISTANCE UNLOCKED",
   "scenes": [
     {
-      "telugu_speech": "మీరు ఎప్పుడైనా గమనించారా, రోజూ బాగానే తింటున్నా సాయంత్రం అయ్యేసరికి శక్తి అంతా అయిపోయినట్లు ఎందుకు అనిపిస్తుంది?",
+      "telugu_speech": "రోజంతా విపరీతమైన *అలసట* మరియు తిన్న వెంటనే మళ్ళీ ఆకలి వేస్తోందా? ఇది మామూలు విషయం కాదు!",
       "subtitles": [
-        "శక్తి అంతా *అయిపోతుందా*",
-        "అసలు కారణం *తెలుసా*?"
+        "విపరీతమైన *అలసట* ఉంటోందా?",
+        "తిన్న వెంటనే *ఆకలి* వేస్తోందా?"
       ],
-      "visual_query": "tired person",
-      "visual_concept": "A person feeling tired and rubbing their forehead in the afternoon."
+      "visual_query": "tired woman",
+      "visual_concept": "A tired person sitting at a desk rubbing their forehead in exhaustion."
     },
     {
-      "telugu_speech": "మన శరీరంలో రక్తంలోని గ్లూకోజ్, ఎర్ర రక్త కణాల్లోని హిమోగ్లోబిన్‌తో కలిసి మెల్లగా పేరుకుపోతుంది.",
+      "telugu_speech": "మనం తిన్న ఆహారమంతా గ్లూకోజ్‌లా మారి రక్తంలోకి వెళ్తుంది. కానీ మీ కణాలు దీన్ని లోపలికి రానివ్వడం లేదు.",
       "subtitles": [
-        "రక్తంలో *గ్లూకోజ్*",
-        "కణాలతో *కలవడం*"
+        "ఆహారం అంతా *గ్లూకోజ్*",
+        "కణాలు లోపలికి *రానివ్వడం లేదు*"
       ],
-      "visual_query": "blood cells",
-      "visual_concept": "Microscopic view of red blood cells carrying oxygen and sugar molecules."
+      "visual_query": "blood sugar",
+      "visual_concept": "Animation or visual representation of food turning into sugar in the bloodstream."
     },
     {
-      "telugu_speech": "ఇలా చక్కెర కణాలకు అతుక్కుపోవడం వల్ల, గత మూడు నెలల సగటు చక్కెర స్థాయి మనకు అర్థమవుతుంది.",
+      "telugu_speech": "దీనివల్ల ప్యాంక్రియాస్ మరింత *ఇన్సులిన్* తయారు చేస్తుంది. కానీ కణాల తలుపులు మూసుకుపోయి ఉంటాయి!",
       "subtitles": [
-        "గత మూడు నెలల *సగటు*",
-        "చక్కెర *స్థాయిలు*"
+        "ఎక్కువగా *ఇన్సులిన్* విడుదల",
+        "కణాల తలుపులు *మూసుకుపోయి*"
       ],
-      "visual_query": "medical report",
-      "visual_concept": "A doctor reviewing a blood test report on a tablet with a patient."
+      "visual_query": "medical animation",
+      "visual_concept": "Close up of cellular activity and hormone response."
     },
     {
-      "telugu_speech": "చాలామంది రోజూ తీసుకునే షుగర్ టెస్ట్ కేవలం ఆరోజు పరిస్థితి మాత్రమే చెబుతుంది, కానీ హెచ్‌బిఏ1సి అలా కాదు.",
+      "telugu_speech": "ఇదే ఇన్సులిన్ రెసిస్టెన్స్! దీనివల్ల శరీరంలో కొవ్వు పేరుకుపోయి, బరువు పెరుగుతారు, మధుమేహం వస్తుంది.",
       "subtitles": [
-        "రోజూ చేసే *టెస్ట్*",
-        "అసలు నిజం *ఇదే*"
+        "ఇదే *ఇన్సులిన్ రెసిస్టెన్స్*",
+        "శరీరంలో *కొవ్వు* పేరుకుపోతుంది"
       ],
-      "visual_query": "glucometer test",
-      "visual_concept": "Close up of a glucometer displaying blood sugar readings."
+      "visual_query": "weight gain",
+      "visual_concept": "Visualization of fat storage and metabolic slowdown."
     },
     {
-      "telugu_speech": "అందుకే ప్రతి మూడు నెలలకు ఒకసారి ఈ టెస్ట్ చేయించుకుని, మీ జీవనశైలిని మార్చుకోండి. ఆరోగ్యంగా ఉండండి!",
+      "telugu_speech": "భయపడకండి! చక్కటి నిద్ర, వ్యాయామం, మరియు ఫైబర్ ఉన్న ఆహారంతో దీన్ని పూర్తిగా రివర్స్ చేయవచ్చు.",
       "subtitles": [
-        "మూడు నెలలకు *ఒకసారి*",
-        "ఆరోగ్యంగా *ఉండండి*",
-        "*ఆరోగ్యాన్ని కాపాడుకోండి | షేర్ చేయండి*"
+        "సరైన *ఆహారం* మరియు వ్యాయాయం",
+        "ఇన్సులిన్ రెసిస్టెన్స్ *రివర్స్*",
+        "*ఆరోగ్యంగా ఉండండి | సేవ్ & షేర్ చేయండి*"
       ],
-      "visual_query": "healthy lifestyle",
-      "visual_concept": "A smiling person walking in a green park, enjoying fresh air and good health."
+      "visual_query": "healthy food salad",
+      "visual_concept": "A person preparing a healthy salad and smiling happily."
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-29T20:18:08.218034"
+  "created_at": "2026-12-30T23:34:48.833887"
 }
