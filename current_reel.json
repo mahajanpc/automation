@@ -1,67 +1,67 @@
 {
-  "topic": "Prediabetes: what it means",
+  "topic": "Diabetes and eye health",
   "category": "Diabetes and metabolism",
-  "hook": "Pre-diabetes ante sugar vachinatte na?",
-  "hook_title": "🚨 ప్రీ-డయాబెటిస్ అంటే ఏంటి?",
-  "video_path": "/home/runner/work/automation/automation/output/health_reel_20261231_200351.mp4",
-  "video_filename": "health_reel_20261231_200351.mp4",
-  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798747460/instagram_automation/ehz8ledktxux5exiiw2q.mp4",
-  "caption": "Pre-diabetes ante pedda shock la anipinchocchu, kani idi oka warning sign matrame! Manam time ki lifestyle marchukunte diabetes rకుండా kapadukovachhu. 🥗🚶‍♂️ \n\nEm cheyyali?\n1. Sugar & refined carbs tagginchali\n2. Rojuki 30 mins nadavali\n3. Sleep and stress control lo undali\n\nEe information chala mandi ki teliyali, ventane share cheyandi! ✨\n\n#PrediabetesAwareness #TeluguHealth #SugarControl #HealthyLifestyle #DiabetesPrevention #TeluguReels #FitTelugu #HealthTipsTelugu",
-  "poster_path": "/home/runner/work/automation/automation/output/poster_1798747460.png",
-  "poster_filename": "poster_1798747460.png",
-  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798747462/instagram_automation/fmh3umov1akwv71tvfok.png",
-  "poster_caption": "Did you know that over 1 out of 3 adults has prediabetes, and most have no idea? 🩸\n\nPrediabetes isn't just a label—it's your body's early warning system telling you your metabolism needs support.\n\nHere is what you need to know:\n• The Insulin Resistance Trap: Your cells stop responding to insulin properly.\n• The Danger Threshold: HbA1c levels sit between 5.7% and 6.4%.\n• Reversal Is Possible: Simple daily habits can completely restore insulin sensitivity.\n\n📌 Save this guide for your daily health routine!\n\n#Prediabetes #BloodSugarBalance #MetabolicHealth #GlucoseGoddess #HealthyMetabolism #WellnessTips #NutritionScience #InsulinResistance",
-  "poster_headline": "THE SILENT BLOOD SUGAR: PREDIABETES REVERSAL GUIDE",
+  "hook": "Sugar levels fluctuating? Your eyes might be quietly warning you!",
+  "hook_title": "🚨 మధుమేహం & కంటి చూపు!",
+  "video_path": "/home/runner/work/automation/automation/output/health_reel_20270101_201525.mp4",
+  "video_filename": "health_reel_20270101_201525.mp4",
+  "cloudinary_url": "https://res.cloudinary.com/boe4lcof/video/upload/v1798834545/instagram_automation/p0dmluequyjrtux8oorq.mp4",
+  "caption": "Madhumeham (Diabetes) mana kannula me ela prabhavam chupistundo telusa? High blood sugar konni sarlu kanti naralanu debba teesi, retinopathy ki daritistundi. Alasyam cheyakunda prathi 6 nelalaku oka sari eye checkup cheinchukondi! \n\nShare this with your family members who need to see this! 👇\n\n#DiabetesAwareness #EyeHealth #TeluguHealth #SugarControl #Retinopathy #HealthyEyes #DoctorAdvice #TeluguReels",
+  "poster_path": "/home/runner/work/automation/automation/output/poster_1798834544.png",
+  "poster_filename": "poster_1798834544.png",
+  "poster_cloudinary_url": "https://res.cloudinary.com/boe4lcof/image/upload/v1798834547/instagram_automation/gmjrijwopaxfmpnvtnru.png",
+  "poster_caption": "Did you know that type 2 diabetes is a leading cause of vision loss? High blood sugar silently destroys the tiny blood vessels in your eyes.\n\nProtect your sight with these 3 key steps:\n• Prevent capillary destruction from chronic glucose spikes\n• Stabilize daily blood sugar to starve oxidative retinal stress\n• Nourish your eyes with targeted antioxidants like lutein\n\n📌 Save this guide for your daily health routine!\n\n#DiabetesCare #EyeHealth #BloodSugarBalance #MetabolicHealth #VisionProtection #HealthyHabits #NutritionScience #Arovia360",
+  "poster_headline": "DIABETES STEALS YOUR SIGHT: THE VISION PROTECTION PROTOCOL",
   "scenes": [
     {
-      "telugu_speech": "మీకు ఎప్పుడైనా మీ రక్తంలో షుగర్ లెవెల్స్ కాస్త ఎక్కువగా ఉన్నాయని డాక్టర్ చెప్పారా?",
+      "telugu_speech": "షుగర్ లెవల్స్ ఎక్కువ ఉన్నప్పుడు, మీ కళ్ళకు ఏమవుతుందో ఎప్పుడైనా ఆలోచించారా?",
       "subtitles": [
-        "బ్లడ్ రిపోర్ట్ చూసి *భయపడుతున్నారా*?",
-        "షుగర్ లెవెల్స్ *ఎక్కువగా ఉన్నాయా*?"
+        "*షుగర్ లెవల్స్* ఎక్కువైతే",
+        "*కళ్ళకు* ఏమవుతుంది?"
       ],
-      "visual_query": "blood test report",
-      "visual_concept": "A worried person looking at a medical report with lab values"
+      "visual_query": "blurry vision",
+      "visual_concept": "Close up of worried person rubbing eyes or blurry vision visual effect"
     },
     {
-      "telugu_speech": "అదే ప్రీ-డయాబెటిస్. అంటే పూర్తిగా షుగర్ వచ్చినట్లు కాదు, కానీ ప్రమాద ఘంటికలు మోగుతున్నట్లే!",
+      "telugu_speech": "రక్తంలో గ్లూకోజ్ పెరిగినప్పుడు, కంటి లోపలి సూక్ష్మ రక్తనాళాలు దెబ్బతింటాయి.",
       "subtitles": [
-        "ఇదే అసలైన *ప్రీ డయాబెటిస్*",
-        "పూర్తిగా షుగర్ *కాదు సుమా*!"
+        "రక్తంలో *గ్లూకోజ్* పెరిగితే",
+        "*రక్తనాళాలు* దెబ్బతింటాయి"
       ],
-      "visual_query": "sugar check",
-      "visual_concept": "Close up of a blood glucose meter showing a borderline reading"
+      "visual_query": "blood vessels",
+      "visual_concept": "Medical animation showing blood circulation and tiny vessels"
     },
     {
-      "telugu_speech": "మన శరీరంలో ఇన్సులిన్ సరిగ్గా పనిచేయక, గ్లూకోజ్ కణాల్లోకి వెళ్లకుండా రక్తంలోనే పేరుకుపోతుంది.",
+      "telugu_speech": "దీనివల్ల కంటిలోని రెటినాకు ఆక్సిజన్ అందక, చూపు క్రమంగా మందగించడం మొదలవుతుంది.",
       "subtitles": [
-        "శరీరంలో ఇన్సులిన్ *నిరోధకం*",
-        "రక్తంలోనే పేరుకుపోయే *గ్లూకోజ్*"
+        "*రెటినాకు* ఆక్సిజన్ అందక",
+        "*చూపు* మందగిస్తుంది"
       ],
-      "visual_query": "blood cells",
-      "visual_concept": "Animated or microscopic view of sugar molecules building up in the bloodstream"
+      "visual_query": "eye doctor",
+      "visual_concept": "Optometrist examining a patient's eyes with modern equipment"
     },
     {
-      "telugu_speech": "నిజానికి, చాలామందికి తమకు ఈ సమస్య ఉందనే విషయమే అస్సలు తెలియదు!",
+      "telugu_speech": "చాలామంది మధుమేహ బాధితులు చూపు తగ్గే వరకు దీన్ని గమనించలేరు, ఇదే అసలు ప్రమాదం!",
       "subtitles": [
-        "చాలామందికి ఈ నిజం *అస్సలు తెలియదు*",
-        "ఎటువంటి లక్షణాలు *కనిపించవు*"
+        "చూపు తగ్గే వరకు *గుర్తించలేరు*",
+        "ఇదే అసలు *ప్రమాదం*"
       ],
-      "visual_query": "tired person",
-      "visual_concept": "A tired person sitting at a desk feeling fatigued during work hours"
+      "visual_query": "reading glasses",
+      "visual_concept": "Person struggling to read a book or smartphone due to blurry vision"
     },
     {
-      "telugu_speech": "కానీ చింతించకండి! సరైన ఆహారం, వ్యాయామంతో దీన్ని పూర్తిగా రివర్స్ చేయవచ్చు.",
+      "telugu_speech": "ప్రతి ఆరు నెలలకు కంటి పరీక్ష చేయించుకోండి. షుగర్ కంట్రోల్ లో ఉంచుకుంటూ చూపును కాపాడుకోండి!",
       "subtitles": [
-        "మంచి ఆహారం *వ్యాయామం*",
-        "దీన్ని పూర్తిగా *రివర్స్ చేయవచ్చు*",
-        "*ఆరోగ్యంగా ఉండండి | షేర్ చేయండి*"
+        "ప్రతి ఆరు నెలలకు *కంటి పరీక్ష*",
+        "*షుగర్ కంట్రోల్* ముఖ్యం",
+        "*ఆరోగ్యాన్ని కాపాడుకోండి | షేర్ చేయండి*"
       ],
       "visual_query": "healthy lifestyle walking",
-      "visual_concept": "A person smiling while eating a healthy green salad and drinking fresh water"
+      "visual_concept": "Smiling doctor giving positive advice to a patient in a clinic"
     }
   ],
   "status": "ready_for_review",
   "published_post_id": null,
   "poster_published_post_id": null,
-  "created_at": "2026-12-31T20:04:22.688040"
+  "created_at": "2027-01-01T20:15:47.648628"
 }
